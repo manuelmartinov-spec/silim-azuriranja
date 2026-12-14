@@ -1,28 +1,27 @@
 {
 	"apk_url": "",
-	"build": 8,
+	"build": 9,
 	"files": {
 		"android": {
-			"file": "silim-8-android.bin",
-			"sha256": "ece30261a516ed308e57dc696d5e9cc674654f8502870b20d6d96181f8286c7f",
-			"size": 226144
+			"file": "silim-9-android.bin",
+			"sha256": "d526dda51dabbe1dc40539d013f1be427a350cd2d061ccf996d031575f14d3dd",
+			"size": 227152
 		},
 		"windows": {
-			"file": "silim-8-windows.bin",
-			"sha256": "35dad207fd449cccf7cd18cf85062c51c0d8eaba4e880be8158bb5a6bd727680",
-			"size": 226144
+			"file": "silim-9-windows.bin",
+			"sha256": "51e4c19b46c26c3e1dce36ebe64518de61b48ee367a9101d2218fcb84b33e06e",
+			"size": 227152
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Prey levels: every prey has a level each night (LV 1 to 3, shown above it). A higher level prey is tougher (more health, harder hits, runs faster) and its blood is richer: LV 1 Plain, LV 2 Good, LV 3 Rich. Being seen drinking still costs one step. Chickens are always LV 1.",
-		"Level-ups: finishing off creatures and biting them (claw hits) in the mill gives experience. Every level-up offers 1 of 3 powers from your blood, picked when the room is clear.",
-		"24 blood powers, 3 for every blood, each in a slot (weapon, claws, special, dash, change or passive); one power per slot, passives need none. The numbers depend on your blood: Plain, Good or Rich. Once your blood's 3 are taken, level-ups offer powers any blood can get: Thick Blood, Hot Blood, Quick Blood, Hunger.",
-		"The blood card: after drinking, a card shows the blood, its quality, its power and what level-ups can bring. Tap or press to go on.",
-		"The panel shows your level, an experience bar and your powers; the end screen too.",
-		"Being hit or a slow hunt no longer makes the blood worse (the prey's level decides now)."
+		"The big box at the top (\"UPDATE 0.6.0 - tap UPD\") could not be tapped, only the small UPD circle. Now the box is a button too.",
+		"A game left open in the background never looked for updates again: the 5-minute limit counted game time, which stands still while the phone keeps the game in the background. It now counts real time, and the game looks again when you come back to it.",
+		"The phone pause menu had no update button. Now it always has one: CHECK FOR UPDATE (looks right away), then UPDATE TO 0.x.x.",
+		"The update notice only shows where you can act on it (playing or paused), never over a pick screen or the end screen.",
+		"New checks for all of this: real taps on the box, on UPD and in the pause menu; every phone size; the button text fits for every update state; real time instead of game time; looking again after the background, but not more often than every 5 minutes."
 	],
-	"sig": "O+GsOZQXr9CCcysFCGgti85KG0HquLnuKRXwPP5qaumQZxKTVUzUUnfYaa7yQzqFZoLffiHJohmjO91qGQCsNPKaVmYTaqCm9SlfXdl0WESdmcriFYtlLEq5gcnu4hx+0PHvT4zLvv6UFgMeQ2GTaz7wqoFfqY1rDLNlrgSO3YZuaUCS14hMANA94vVu/ob/RQ2G9wVYqOyPZkBhvLwfDHLdNrO8GWLgYW2diVvMokw6G3CEuQJcHMI2aHfhZq7P9pBenbrgpY4QThYeALXbB+IOBSBoajrEeKm/hxpiJi6q66plRlUV1UXMNMvqZmvPDZ55usgR6+2leazZHAMh3g==",
-	"version": "0.6.0"
+	"sig": "tRGYM3K1H2VFdqIprkT0hY5teh16GspPZyijqcwTB/uIK9KPolCzkz46/h2fVk3+oWtESQA2W/dXGBsRWsnZYLqDZo9giQ02sbsOVH3fi/aO5menOPzoTyYVW62kxcOWoqAjbYend7COqyhU7lXiUfjipfLARkEqmKcjNUZZZIuaLMhiajdUJVxQzX3NrlpXNaZowv0wRZGwV6sE9uOBkg1/n2zlY1uR89aGkETmfYW/pMOOqphAOdreY0k2/I+9tuhOPeUM1N58ECdATCMORTTURD0/MgmjyRLaGJLuxN6VzOwNirV0EOsHWjSCir0xa2wNhV+zf6plawrpIDF/Tg==",
+	"version": "0.6.1"
 }
