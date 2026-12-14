@@ -1,28 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 12,
+	"build": 13,
 	"files": {
 		"android": {
-			"file": "silim-12-android.bin",
-			"sha256": "d83ade2a1a0d4eda94fa61c777e3900e5e09a71f8d8a5bc82bb0c2f950970e08",
-			"size": 319136
+			"file": "silim-13-android.bin",
+			"sha256": "19943f7cc407a9679b99c37c46db9cc9b15087dc1d7f6defc28b1326235c06b2",
+			"size": 348416
 		},
 		"windows": {
-			"file": "silim-12-windows.bin",
-			"sha256": "edb0f9ab3088f2058dcb46b8386fb4b5647f24dd2922cc8e35ac44a70f177386",
-			"size": 319136
+			"file": "silim-13-windows.bin",
+			"sha256": "a879c405d169199c1eb0cc59dfd5057cdd23cfe55bf1d570f2feaf9b26c84fcc",
+			"size": 348416
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Online co-op for up to 4 phones (Manuel: \"add co-op like in the knapsack game\"). Pause (II), tap ONLINE: HOST A GAME shows a 4-letter code; friends tap JOIN WITH A CODE and type it. INVITE copies the code and the install link to send. The host taps START.",
-		"The host's phone runs the game (#92); every phone plays the same run in step. If a phone drifts apart, every phone reloads the room from the host. A friend who leaves is dropped and the others play on; if the host leaves, everyone plays alone again.",
-		"Direct links (#91): with the new app the phones connect straight to the host's phone (faster). If that does not work (some mobile networks block it) or a link breaks, the game goes through the internet servers by itself, and the host tries a new direct link. The lobby shows \"direct\" or \"via servers\" for each friend.",
-		"Phones that took this as an in-game update play through the servers; install the new app from the link for direct links. Everyone needs the same version (the host tells a friend to update).",
-		"In an online game the pause menu has LEAVE GAME (tap twice) instead of TUNING; everyone plays with the host's settings.",
-		"New checks: the messages and packets, the lobby (wrong code, other version, full game), 4 phones in step, a drifted phone brought back, a player dropped, the host leaving, lost messages, every online screen on every phone, direct links (new and old app together, a broken link and a new one), and runs of 2 to 4 separate games over a local server."
+		"The outside is about 5 times bigger (#101) and the camera follows you. Roads, a market square, a rice field, a vegetable garden.",
+		"5 houses you can walk into (#100): the roof fades while you are inside. Inside, nobody outside sees you. Lola's house is safe; Lola sleeps there.",
+		"Sleepers, farmers and sellers (#102): villagers asleep on their mats (a drink or a fight may wake the family), farmers working the fields, and a fish, fruit and rice cake seller at market stalls calling out.",
+		"After you drink, nobody disappears (#99): the barrio goes on and you can drink another to swap your blood. A frightened villager runs home and hides inside.",
+		"People start well apart. An arrow points to the mill gate once it is open.",
+		"New checks: every house (door, walls, roof, see-through walls), sight through houses, hiding, sleepers and waking, farmers, sellers, running home, spacing, Lola, finding the way, the gate arrow, blood swap."
 	],
-	"sig": "LuEHAuu//qouVq5vGiI13riW8g/tpFKTsU63ViD70bybe8m2DrnnjmYwyi+YVpU8NxfKbU4GdRKFI4zrYKMuCDlCsK1adQRfFeWIkbZ/XbKZaGebMKEOZqiTlhxFk7IqQkKnr6912T3UrAniAr4F5f/ZMbzzSnKll1BZNQbJAzDtVkTwEPt6CSlUOwllSXVJ3IHnCe2P0hpwoFr3aY50zZH6Hsy+5sGnnokF75RtmWFj83vIFSVvN23p5HAjVWH33tyRe6gFqiG4ALiQ0hc9P/PQdKb4iFeduma858WkDza9ZFE/4kyzFVraz5NtEh+8FnqGojxlCQYunRmiAdrm1w==",
-	"version": "0.8.0"
+	"sig": "AG/s6BpPnLrjhpo1Xg+SL/0nVhSzj6kEnDabH4zWfCEYGt//m/fEF+Mg2lvgQx5bem+2cqv+GqcnHCCLzQrgg9M14ZPrUfcioDx282hKGiG7JOBaYq0jro5MNBikAzGtOtOZ/nDMEMESG6i7NAw6Bt9TjCV942yIdF0Zigg86SBkWYFjqYNWTi10fgM4Kc27xlNaxH/9vZSHAv8kwADEzBKWk35fGOQOLzZEQP4pPe82UXKS+N5+Bkn7BM6bLZrgu+CFz4KX+mws/OKlkQK0qHoQrlNiuGvIGoXoTdU4nuhukXDZBnb5zleyafu6NYXiWa0DCqMr5aJT6sJfP54OaQ==",
+	"version": "0.9.0"
 }
