@@ -1,0 +1,27 @@
+{
+	"apk_url": "",
+	"build": 6,
+	"files": {
+		"android": {
+			"file": "silim-6-android.bin",
+			"sha256": "198558c4e2e172ef26f534d440e1769c1ea60435231063ba02a6ee6187e1585c",
+			"size": 178208
+		},
+		"windows": {
+			"file": "silim-6-windows.bin",
+			"sha256": "aa682d26baa619352aebe7fc8c6f1e6f3af6caeb621c93c721ea395ca958f1cc",
+			"size": 178208
+		}
+	},
+	"format": "silim-update-1",
+	"min_app_build": 6,
+	"notes": [
+		"Update in the game: when a new version is out, a box at the top offers it; tap UPD (PC: press U, controller: X in the pause menu). It downloads, installs and restarts. No more installing APKs by hand.",
+		"Updates are signed with the Martinov Design key and checked before they are used; a broken update is removed by itself and the game falls back to the installed version.",
+		"The game checks for a new version when it starts and when you pause (at most every 5 minutes), and says \"UPDATED TO ...\" after an update.",
+		"The Android app may now use the internet (needed for updates). App version 0.4.1 (code 6).",
+		"New checks: signature on every manifest field, package scrambling, the full download-and-install flow, broken or changed downloads, start-up loading and fallback, the UPD button and notice on every phone size, and that no game script uses a name that clashes with an engine method (fault found while building this)."
+	],
+	"sig": "rwgontmKkNbKcg39KNNeZKizs8PuTDZts7UQJV7BLTITNMiNHy+9AVTriM7HHr+V9ncCfcrvYB7sUqTG1VjjPST9IV8omxn+0SDjyLcyqu0wd4sNiVD1XAdrhFMw7YLdc2XybBUqgRr/NbYOcBL1ckgv2pN+KG15sKIn4sRqQqVo8lCBeZKlXQZfexJmcuJrAtu8e7XcLUtB7R4AhrpSzvlWeVz3GpymzBP7pn7mTv8+OsLnccC7b/a8iaw/1Sh5B7hxON9wP7krXnBLszrox34B8NLMzftD/K85nKpx+kvXDkbZH0aeL6eoJPwhAU/vAP+UitgygZYJYQAWJ36rTQ==",
+	"version": "0.4.1"
+}
