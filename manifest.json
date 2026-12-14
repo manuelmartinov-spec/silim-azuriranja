@@ -1,28 +1,25 @@
 {
 	"apk_url": "",
-	"build": 10,
+	"build": 11,
 	"files": {
 		"android": {
-			"file": "silim-10-android.bin",
-			"sha256": "20d17c6f4ba35f6b004180fcfbb945dc84f92198f9ce4fedfe783d0d8e2596ae",
-			"size": 267984
+			"file": "silim-11-android.bin",
+			"sha256": "22e9aca09a85814728eb61e994aa62465a4e0c40d41be0a98839fd925f2d6a9b",
+			"size": 267856
 		},
 		"windows": {
-			"file": "silim-10-windows.bin",
-			"sha256": "78958f904b0b70f13c551d6c25450c8b97e72400fb49dd385f9bdcca28409494",
-			"size": 267984
+			"file": "silim-11-windows.bin",
+			"sha256": "71bf249f1001be5078bb5985cd7b23790d18d38bb089199cba589eb3fcff847b",
+			"size": 267856
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"6 weapons at the start (#87): the rack outside is now one stand per weapon. Walk up to a stand: its name and what it is good at show; USE takes it. New: Sibat (spear, longest reach, a lunge finisher), Panabas (heavy chopper, two huge swings), Tirador (slingshot: stones fly 330 px, a 3-stone finisher, Big Stone goes through two creatures), Buntot (stingray-tail whip: cracks slow, Lash pulls a creature to you). Each has its own transform combos both ways.",
-		"New creatures (#80): Tigas, a dead Silim that never passed on its seed: it turns slowly and charges in a straight line; step aside and it slams into a wall, stuck and easy to hurt. It knocks other creatures out of its way. Halakhak, a one-eyed brute: when its swing hits you, or when you swing at nothing near it, it laughs so hard its lip covers its eye; then hits on its back deal double.",
-		"More levels (#86): a fourth mill room (Cane Yard), then the mill's new boss, Lola Iska (#84), Lola's sister who never passed on her Binhi: stiff charges, she falls over like a felled tree, and raises Tigas. After her, a door leads to a new area, the Great Balete: 3 rooms with roots and moss (tougher creatures) and the Paligaw as the final boss in the Heart of the Balete.",
-		"Outside: dogs at the huts bark at the beast and wake the villagers (#81a: never prey; a cry sends them off to look). Palit comes for downed prey and swaps them for a banana trunk unless you drink first (#82). A monitor lizard raids the chicken coop and whips you with its tail. A balut vendor walks the barrio calling \"Baluuut!\", and the drunk sways about; nobody believes him, so he is never a witness (#83).",
-		"New bloods: monitor lizard (Kaliskis: less damage), balut vendor (Sigaw: finishers stun), the drunk (Lasing: hits deal anywhere from 70% to 200%), each with 3 level-up powers.",
-		"The room title now says the area: \"SUGAR MILL 2 / 4\", \"GREAT TREE 1 / 3\"."
+		"Manuel: \"remove the text that's overlaying while I'm playing\". The help lines at the bottom (what to do, the phone tips, the PC controls) are gone while you play. They are now in the pause menu (II on the phone, Esc on PC): what to do right now, then the controls (on phones one tip at a time, they change every 4 s). Names over prey, room banners and the update box stay; they show only for a moment or where you stand.",
+		"The win screen said \"THE MILL IS QUIET\", but the run now ends in the Great Balete: it names the last area now.",
+		"New checks: no hint text in play; the help fits between PAUSED and the buttons on every phone size, and on PC; every tip shows in turn; every line fits; the win title names the last area."
 	],
-	"sig": "ji94vMQD2jipXcTH30Uz24vqMg3f0wrKZe70VG/NtYdFlhv7MohV5O+gjw1XaalSrp8w+DchdJksbvRXi9KhwddN9LRIMmVpGqW1NgJ0Qryy8uYEbUmgxzp9KJyhGnMWDF4JHpFoOhYwPUqsorsweMMKgZTYkjtZhJeUi7X97HAez+67DawbRc6GP8pfcljLi6X1VQ5EsDX5tuDRLrE3QmltlGHEkuZpG9AKOLgf/32CoFcQfobJlzDv1WTk+zvriZorLa9xqs0BXfdCV3eqaq99ccpqJPJUfxsOp7/1lSzr/EAAE+YhAFr7Preu9mPenGK1zy+m/EIhIx3HC4K/4g==",
-	"version": "0.7.0"
+	"sig": "gbxJPKyhyTjCD+Nl9ezpArIGaqrrdh1Wt/mdRGf9IbwECXdrFxsjI9H69AIZEQbC7gjNO3sxPHWveihFfTuHgdvddWfWuRp4DubP7lrcfJD0u+3CLGMBJZz/nlk0JLXQY1zNk2WUL1rlJ+Fqq8E4Mn6ydLP8PRMgRBLSQDDc3s/7s4wPSyOwHdYhO4KxzbNrzN+7VOOsLLBDB1thPQ/AVq4Z7tkFuXNwkxOcNZ7kBIqwltyVpKpLqPNwe8EXrGl8dPwey3QiLcA0rc8eNgqC/NklAIQ34575H3Ln3GZVanepr27EjUUdzZ8TBcUwwJysv40mLXNVxAup7wb+9SXGWA==",
+	"version": "0.7.1"
 }
