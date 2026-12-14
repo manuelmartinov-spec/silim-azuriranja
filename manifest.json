@@ -1,27 +1,28 @@
 {
 	"apk_url": "",
-	"build": 9,
+	"build": 10,
 	"files": {
 		"android": {
-			"file": "silim-9-android.bin",
-			"sha256": "d526dda51dabbe1dc40539d013f1be427a350cd2d061ccf996d031575f14d3dd",
-			"size": 227152
+			"file": "silim-10-android.bin",
+			"sha256": "20d17c6f4ba35f6b004180fcfbb945dc84f92198f9ce4fedfe783d0d8e2596ae",
+			"size": 267984
 		},
 		"windows": {
-			"file": "silim-9-windows.bin",
-			"sha256": "51e4c19b46c26c3e1dce36ebe64518de61b48ee367a9101d2218fcb84b33e06e",
-			"size": 227152
+			"file": "silim-10-windows.bin",
+			"sha256": "78958f904b0b70f13c551d6c25450c8b97e72400fb49dd385f9bdcca28409494",
+			"size": 267984
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The big box at the top (\"UPDATE 0.6.0 - tap UPD\") could not be tapped, only the small UPD circle. Now the box is a button too.",
-		"A game left open in the background never looked for updates again: the 5-minute limit counted game time, which stands still while the phone keeps the game in the background. It now counts real time, and the game looks again when you come back to it.",
-		"The phone pause menu had no update button. Now it always has one: CHECK FOR UPDATE (looks right away), then UPDATE TO 0.x.x.",
-		"The update notice only shows where you can act on it (playing or paused), never over a pick screen or the end screen.",
-		"New checks for all of this: real taps on the box, on UPD and in the pause menu; every phone size; the button text fits for every update state; real time instead of game time; looking again after the background, but not more often than every 5 minutes."
+		"6 weapons at the start (#87): the rack outside is now one stand per weapon. Walk up to a stand: its name and what it is good at show; USE takes it. New: Sibat (spear, longest reach, a lunge finisher), Panabas (heavy chopper, two huge swings), Tirador (slingshot: stones fly 330 px, a 3-stone finisher, Big Stone goes through two creatures), Buntot (stingray-tail whip: cracks slow, Lash pulls a creature to you). Each has its own transform combos both ways.",
+		"New creatures (#80): Tigas, a dead Silim that never passed on its seed: it turns slowly and charges in a straight line; step aside and it slams into a wall, stuck and easy to hurt. It knocks other creatures out of its way. Halakhak, a one-eyed brute: when its swing hits you, or when you swing at nothing near it, it laughs so hard its lip covers its eye; then hits on its back deal double.",
+		"More levels (#86): a fourth mill room (Cane Yard), then the mill's new boss, Lola Iska (#84), Lola's sister who never passed on her Binhi: stiff charges, she falls over like a felled tree, and raises Tigas. After her, a door leads to a new area, the Great Balete: 3 rooms with roots and moss (tougher creatures) and the Paligaw as the final boss in the Heart of the Balete.",
+		"Outside: dogs at the huts bark at the beast and wake the villagers (#81a: never prey; a cry sends them off to look). Palit comes for downed prey and swaps them for a banana trunk unless you drink first (#82). A monitor lizard raids the chicken coop and whips you with its tail. A balut vendor walks the barrio calling \"Baluuut!\", and the drunk sways about; nobody believes him, so he is never a witness (#83).",
+		"New bloods: monitor lizard (Kaliskis: less damage), balut vendor (Sigaw: finishers stun), the drunk (Lasing: hits deal anywhere from 70% to 200%), each with 3 level-up powers.",
+		"The room title now says the area: \"SUGAR MILL 2 / 4\", \"GREAT TREE 1 / 3\"."
 	],
-	"sig": "tRGYM3K1H2VFdqIprkT0hY5teh16GspPZyijqcwTB/uIK9KPolCzkz46/h2fVk3+oWtESQA2W/dXGBsRWsnZYLqDZo9giQ02sbsOVH3fi/aO5menOPzoTyYVW62kxcOWoqAjbYend7COqyhU7lXiUfjipfLARkEqmKcjNUZZZIuaLMhiajdUJVxQzX3NrlpXNaZowv0wRZGwV6sE9uOBkg1/n2zlY1uR89aGkETmfYW/pMOOqphAOdreY0k2/I+9tuhOPeUM1N58ECdATCMORTTURD0/MgmjyRLaGJLuxN6VzOwNirV0EOsHWjSCir0xa2wNhV+zf6plawrpIDF/Tg==",
-	"version": "0.6.1"
+	"sig": "ji94vMQD2jipXcTH30Uz24vqMg3f0wrKZe70VG/NtYdFlhv7MohV5O+gjw1XaalSrp8w+DchdJksbvRXi9KhwddN9LRIMmVpGqW1NgJ0Qryy8uYEbUmgxzp9KJyhGnMWDF4JHpFoOhYwPUqsorsweMMKgZTYkjtZhJeUi7X97HAez+67DawbRc6GP8pfcljLi6X1VQ5EsDX5tuDRLrE3QmltlGHEkuZpG9AKOLgf/32CoFcQfobJlzDv1WTk+zvriZorLa9xqs0BXfdCV3eqaq99ccpqJPJUfxsOp7/1lSzr/EAAE+YhAFr7Preu9mPenGK1zy+m/EIhIx3HC4K/4g==",
+	"version": "0.7.0"
 }
