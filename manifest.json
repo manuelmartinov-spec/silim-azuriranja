@@ -1,27 +1,28 @@
 {
 	"apk_url": "",
-	"build": 6,
+	"build": 7,
 	"files": {
 		"android": {
-			"file": "silim-6-android.bin",
-			"sha256": "198558c4e2e172ef26f534d440e1769c1ea60435231063ba02a6ee6187e1585c",
-			"size": 178208
+			"file": "silim-7-android.bin",
+			"sha256": "43ef8c32edeceebcfd8f2bdd304c83de7390d78d2d2b7397bd6967c21504d89b",
+			"size": 210176
 		},
 		"windows": {
-			"file": "silim-6-windows.bin",
-			"sha256": "aa682d26baa619352aebe7fc8c6f1e6f3af6caeb621c93c721ea395ca958f1cc",
-			"size": 178208
+			"file": "silim-7-windows.bin",
+			"sha256": "e8e76cebc2f4f4d280533d19ab97838c67255b7dcb6a683b7cd4ab150c838ef9",
+			"size": 210176
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Update in the game: when a new version is out, a box at the top offers it; tap UPD (PC: press U, controller: X in the pause menu). It downloads, installs and restarts. No more installing APKs by hand.",
-		"Updates are signed with the Martinov Design key and checked before they are used; a broken update is removed by itself and the game falls back to the installed version.",
-		"The game checks for a new version when it starts and when you pause (at most every 5 minutes), and says \"UPDATED TO ...\" after an update.",
-		"The Android app may now use the internet (needed for updates). App version 0.4.1 (code 6).",
-		"New checks: signature on every manifest field, package scrambling, the full download-and-install flow, broken or changed downloads, start-up loading and fallback, the UPD button and notice on every phone size, and that no game script uses a name that clashes with an engine method (fault found while building this)."
+		"The dusk hunt outside the mill: the three creatures (Iyakin, Kalahati, Buga), two villagers walking home late (a rice farmer and a tuba gatherer) and farm animals (two chickens, a pig, a carabao). Bring one down and press USE to drink its blood.",
+		"Every blood gives its own power right away: Iyak (back hits), Hati (legs left behind as a decoy), Usok (smoke), Takbo (chicken: a bit faster), Taba (pig: more health), Suwag (carabao: dash rams), Sipag (farmer: stronger weapon hits), Hinay (tuba gatherer: the beast drains slower).",
+		"One blood per run: the mill gate stays shut until you have drunk; then the other prey leave.",
+		"Blood quality Plain, Good or Rich: not hit, under 50 seconds and unseen gives Rich. Human blood is always Rich unless someone saw it; chicken blood is always Plain.",
+		"Villagers: they greet you in human form, run home screaming when they see the beast or a fight nearby, and faint from any hit. Anyone who sees you drink runs home. A villager you drink is gone for that run.",
+		"Creatures lurk, run when you come close, turn and fight when cornered or hit, and try to escape when they are losing. Animals: chickens stay in the coop, the pig runs and squeals (villagers hear it), the carabao charges whoever hits it."
 	],
-	"sig": "rwgontmKkNbKcg39KNNeZKizs8PuTDZts7UQJV7BLTITNMiNHy+9AVTriM7HHr+V9ncCfcrvYB7sUqTG1VjjPST9IV8omxn+0SDjyLcyqu0wd4sNiVD1XAdrhFMw7YLdc2XybBUqgRr/NbYOcBL1ckgv2pN+KG15sKIn4sRqQqVo8lCBeZKlXQZfexJmcuJrAtu8e7XcLUtB7R4AhrpSzvlWeVz3GpymzBP7pn7mTv8+OsLnccC7b/a8iaw/1Sh5B7hxON9wP7krXnBLszrox34B8NLMzftD/K85nKpx+kvXDkbZH0aeL6eoJPwhAU/vAP+UitgygZYJYQAWJ36rTQ==",
-	"version": "0.4.1"
+	"sig": "vvwzE8RQ7Yoaf82bhKa5a0wr0KvQAB/3Xv+oSURQvTWxtNDupIWuf739b80u5/6BMBOB01viNzQmN5mzN1VVSQdr9SfGbb47eFOqG4qjBXEaDL3f1G9TXSOZhoJ85mPQEysp+lv77ZWsW+lzyqkwapD2sPiQkml+1zIhq0OE5hNYPrNVf/xC6UvwJxvwqpgL7cfy6fW2CZl6U0PbmIYE0YXc30YiziQON4iiurpYwTi5bxHC2BALOs0o2U9L/f0Tvo3230sFTSt3AT9cYUFk0PjGrEgIEVuxDiw/jfcfSWWrxX5Umw+7hEw4XwI/kcP6Ta7egxts7/ytuewNMmGQeA==",
+	"version": "0.5.0"
 }
