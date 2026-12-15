@@ -1,24 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 18,
+	"build": 19,
 	"files": {
 		"android": {
-			"file": "silim-18-android.bin",
-			"sha256": "7c159eee54d2cdd7a91fbde36d2bdfc6a4e896e8f6cfd232453a0f53ff664eec",
-			"size": 866208
+			"file": "silim-19-android.bin",
+			"sha256": "6093b9498951d026f76629a459036176638e7c37249d20ac2435aaffb5fb0e02",
+			"size": 958256
 		},
 		"windows": {
-			"file": "silim-18-windows.bin",
-			"sha256": "56c98f84224d73108b1f25cdfc2aeed6cefe350a084eb8194b15f576f73b76c9",
-			"size": 866208
+			"file": "silim-19-windows.bin",
+			"sha256": "00a300e91db6f95d0bdc70522c61cdce97537a59ee247f6c7f81399150125090",
+			"size": 958256
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The first mill room is really dark now, with real shadows (T012): away from the lanterns it is close to black. Posts throw long shadows, and everyone's own shadow falls away from the lanterns near them. You carry a faint light, creatures in the dark show a thin cold rim, and every warning, wind-up, name, door and reward stays at full brightness. The left floor lantern stands a little further up.",
-		"New updates show up sooner: when you pause or come back to the game it looks again after a minute, not five (Manuel did not see 0.11.1 and 0.11.2 at once)."
+		"Every run is different now (T004): 5 rooms per area, picked from 20 hand-made layouts, some left and right swapped. Creatures, traps and rewards change with every run.",
+		"Choose your path: 2 or 3 doors after each room show what you get (part, power, healing, coins) and what is inside: a fight, an ELITE, an ALPHA, a healing spring, a shop or a mystery.",
+		"Coins: won in fights, one purse for the whole team, spent in the shop (healing, a part, a power). Only for this run.",
+		"A strip at the top shows the rooms done, how many until the boss, and your coins. When the doors open, the camera looks up at them.",
+		"Fixed: a blowgun in the tree stood right next to a door.",
+		"The first mill room is alive (T013): thin fog drifts over the floor and parts around you, dust floats in the lamplight, cold moonlight falls through cracks in the wall, the lanterns glow. The mill wheel turns behind a grate and its water runs through a gutter in the floor; drips leave rings. Moths circle the lamps and a rat runs along the walls, until it sees you."
 	],
-	"sig": "I6Pa9m2DAzUOW8ac4I4GIIfzkV+5UsrcA6F6JBaANyjsIKdso8Ko8vnFZOwxmEEMqzA1GLUZP9zp3q7MVuyHwR2ZKb2HwkZ+pFIszWce25ev1+qlRg/b5HTSmBw3MYwSVM5GDkPm6EsPTUdItQNYDUhw0I8xPJLWRYtuPxnhr9G9SgISnoxEKdffdumUiCYxyXSC0USW+gPuFDfyeuw6+enQDdq/P7UjsMFDSrDVcaCkrAJvONpVVjdCP1JJqcQtyP1dz6H4XEZ/+WbFxlogvWSBLv1dICJj/XJ/MeHPWajro5Soedjfu0EWJNz6uBpP/QMHVbpwYTt25pWB7OpuXQ==",
-	"version": "0.11.3"
+	"sig": "V43/Q4dCqA1fohB+tIZCeIn46T09zzkLZhW1kmdUZz4dAKTvS7ecjWUlxpZ+g0b6oBf6LT8Qd95fjLgoOuvH0KJ9lhs3AboKcPkSnAqaLIZ71tsf/Z7hfUVoW0Z+Me4pxDd4Jh0e5wJy+2YpB9MuuRbQcKGUetBuyuRwfCJmJJ/TTPujl2h2NY0lQoJ108oxCIF7fbzU4H1PCSMVhsfjNUC0utBU31aKIGe9zGoEcSCX719xdsJwrLS08ivmqZl+rO/46cmEUQsg1o4nkO1YGOcOZsYbOdz8aPhVDRlL1BigS2YWpkbAAYJHvNiHSs/rXHLVgnQsEMNg6CBVPHeChQ==",
+	"version": "0.12.0"
 }
