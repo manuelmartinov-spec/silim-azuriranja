@@ -1,28 +1,26 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 13,
+	"build": 14,
 	"files": {
 		"android": {
-			"file": "silim-13-android.bin",
-			"sha256": "19943f7cc407a9679b99c37c46db9cc9b15087dc1d7f6defc28b1326235c06b2",
-			"size": 348416
+			"file": "silim-14-android.bin",
+			"sha256": "35fafaccf08650ecff8fda5f1736b356ebd1333a4e5e6040d6a6e6aebf52da4e",
+			"size": 358144
 		},
 		"windows": {
-			"file": "silim-13-windows.bin",
-			"sha256": "a879c405d169199c1eb0cc59dfd5057cdd23cfe55bf1d570f2feaf9b26c84fcc",
-			"size": 348416
+			"file": "silim-14-windows.bin",
+			"sha256": "9bff0eef6b91c9d1520ca68bdb92c664f5f84017af2b107e022ec46b8d5faff2",
+			"size": 358144
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The outside is about 5 times bigger (#101) and the camera follows you. Roads, a market square, a rice field, a vegetable garden.",
-		"5 houses you can walk into (#100): the roof fades while you are inside. Inside, nobody outside sees you. Lola's house is safe; Lola sleeps there.",
-		"Sleepers, farmers and sellers (#102): villagers asleep on their mats (a drink or a fight may wake the family), farmers working the fields, and a fish, fruit and rice cake seller at market stalls calling out.",
-		"After you drink, nobody disappears (#99): the barrio goes on and you can drink another to swap your blood. A frightened villager runs home and hides inside.",
-		"People start well apart. An arrow points to the mill gate once it is open.",
-		"New checks: every house (door, walls, roof, see-through walls), sight through houses, hiding, sleepers and waking, farmers, sellers, running home, spacing, Lola, finding the way, the gate arrow, blood swap."
+		"Day and night outside: one full cycle takes 8 minutes (#106): dusk 1 min, night 4, dawn 1, day 2. The run still starts at dusk. The sky, the light and a sun or moon follow the time; the bottom line and a small dial show the time and how long to the next part.",
+		"At night everyone goes home to bed (#108): each villager walks home to their own mat and sleeps. By day they get up and go to work (the ones asleep at dusk too: farming or walking).",
+		"Villagers see less far (#107): 2/3 of before by day, 1/3 at night. The beast is allowed by day, but villagers see it further and run scared (#105).",
+		"New checks: the phases and light, sight by day and night, witnesses, every villager in their own bed at night and at work by day, the look."
 	],
-	"sig": "AG/s6BpPnLrjhpo1Xg+SL/0nVhSzj6kEnDabH4zWfCEYGt//m/fEF+Mg2lvgQx5bem+2cqv+GqcnHCCLzQrgg9M14ZPrUfcioDx282hKGiG7JOBaYq0jro5MNBikAzGtOtOZ/nDMEMESG6i7NAw6Bt9TjCV942yIdF0Zigg86SBkWYFjqYNWTi10fgM4Kc27xlNaxH/9vZSHAv8kwADEzBKWk35fGOQOLzZEQP4pPe82UXKS+N5+Bkn7BM6bLZrgu+CFz4KX+mws/OKlkQK0qHoQrlNiuGvIGoXoTdU4nuhukXDZBnb5zleyafu6NYXiWa0DCqMr5aJT6sJfP54OaQ==",
-	"version": "0.9.0"
+	"sig": "Dggpkvupklwx0iE1VOPlAR07OqFT1Xcm8Mq07YCYcB8uNP6BR2L/Mour5bRpqd2vW257mROh0zlzLhsTdOiNjsFYdWhyoGWaa/IeozOjf32bgGkpAfnOfAQf5djA4qR4fbq2VNYPHdJFFNDR2JF6QtoDgYdbEyl+N5lxXWSgMLq1uZnS4JPE5sUmmCOPcP9k9ucPPJ3p+SnncilavdzZWAmunbbXgPMqGxx3NSzWCUgOY4Q5yLEuKCk0iJ0ijD0hK2YvlY/tp3g+M+xR0kNecBJRTkU2Oz/ktiTEhmLznBCNZPGkA/RjO+XlBvhSndTxm75UdWmUfV4Ghwk/KyqFyw==",
+	"version": "0.10.0"
 }
