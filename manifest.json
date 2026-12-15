@@ -1,27 +1,26 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 16,
+	"build": 17,
 	"files": {
 		"android": {
-			"file": "silim-16-android.bin",
-			"sha256": "8435619f22a67827d560e77a0cb8d27f5de3dd1b1918314c9c21e6da825584bf",
-			"size": 470736
+			"file": "silim-17-android.bin",
+			"sha256": "ce1a0b1aafeef1df41a0cf663595b4eeee1bad37c319f98839aa5d1704d44bf4",
+			"size": 853824
 		},
 		"windows": {
-			"file": "silim-16-windows.bin",
-			"sha256": "a16d7049d31ce55afbe5b0c44761961a3796c67097bbeccabdf579dc2cfd79ae",
-			"size": 470736
+			"file": "silim-17-windows.bin",
+			"sha256": "afce89c906afe5fa2a6ac9ee34948b36cfd92902079a89687c682e3e2078d2b4",
+			"size": 853824
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"First real art in the game (T011, step 0): in the first mill room the young man with the hatchet is drawn and animated (idle, walk, attack, hit, death). Everything else is still grey shapes: the beast, the other weapons, the enemies, the room. Published so Manuel can try him on his phone.",
-		"Behind a pillar you see the man himself faintly, instead of an outline (only where he has art). `--no-art` shows the room in grey shapes to compare.",
-		"Art tests (T003): the first characters and mill room pieces, in `art/pixellab/T003/`. Nothing in the game changed; Manuel picks the style first.",
-		"Tools: `tools/art/pixellab.py` makes PixelLab pictures, logs each one and stops at the task's budget.",
-		"Tools: the check runners import the project first on a fresh copy or after new scripts (#160)."
+		"The first mill room is all real art (T011): the man and the woman, both beasts and the change between them, the Screamer, the Hollow Bride (her upper half tears loose and flies) and her cold wisp, floor, walls, wooden posts, spikes, lamps, doors and rewards. Every other room is still grey shapes; the game plays the same.",
+		"Real lantern light in that room: it is dark, and the lanterns light what stands near them, with a slight flicker. A blown-up lamp goes out.",
+		"Art pixels are always even: this room only zooms in whole steps. Its back wall is 96 px tall.",
+		"Players 2 and 4 are the young woman."
 	],
-	"sig": "LCPxFvOz1Ohx+F4osYmSc0Eiyf+XFE2K5YpkSCJNWF1yattUoM0xyUwoXoexSDvkSbFc3L+H1dbYMgW7gJQ08oMFKfnSy1ahGMPZm63d25kWX6y4C4OTlSBsBiF+UGAunob95esLEq8fd5efiBqD3eK65+R4dEOHFn3ILCa/ZZfvt0fLiEbtsIp7lF7996yLkM/rwz/qKDocjb1EpF4LbsAZL5khPZe2Dtp5Zz84ZAMoxA3Jx5vGmNx0nrEZijdV76ostBFputTGIawzgwnL9FcOd5MWBM7a5VpE7rHYQ2IhYYYpdr/2GQ/3xbLg8fFKvPAigh013TAr8Ta6K0SjCg==",
-	"version": "0.11.1"
+	"sig": "HFRrLDzWX7XiCkWkTLn8epkwIYReDlynCupoiDCIYhvncnCAGEB6iRw026aWOxaz16tVF6LGTFz3zfb6RTpOo4cl8MaqKc2QQ5kc9XVo/q+l7PXwTPpZ+fYyU/vNp/jR38eNdN7+pP/Zl0d4YVmbfF0WvIURLe+zrlHSliau9wgbdxWpg+YjLDzrfOc50dYtJ88sdzqodyWJV0odz9AYFBOz6bGD0D7mlIgJ9z9Fn4Pn4hZ89jmAWhEwsVRql3bXcHFwGFe2uivOJY4y3sRzN3BmOFf+rzGqY4VUoCLJIrGuFnMYEnCir3fhZ4+/KxikwEQ2XpbABsXvQsVHSTPWFA==",
+	"version": "0.11.2"
 }
