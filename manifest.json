@@ -1,28 +1,26 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 19,
+	"build": 20,
 	"files": {
 		"android": {
-			"file": "silim-19-android.bin",
-			"sha256": "6093b9498951d026f76629a459036176638e7c37249d20ac2435aaffb5fb0e02",
-			"size": 958256
+			"file": "silim-20-android.bin",
+			"sha256": "6b66ca9e22e3b18f95fdf4718c80d45826cf37367e3912ffe9302bdd4f667c0b",
+			"size": 965408
 		},
 		"windows": {
-			"file": "silim-19-windows.bin",
-			"sha256": "00a300e91db6f95d0bdc70522c61cdce97537a59ee247f6c7f81399150125090",
-			"size": 958256
+			"file": "silim-20-windows.bin",
+			"sha256": "21e7327a9cb00c0c8dc92e7558f8b0f9467fd7a89f5586e87d6bd6df163f91f9",
+			"size": 965408
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Every run is different now (T004): 5 rooms per area, picked from 20 hand-made layouts, some left and right swapped. Creatures, traps and rewards change with every run.",
-		"Choose your path: 2 or 3 doors after each room show what you get (part, power, healing, coins) and what is inside: a fight, an ELITE, an ALPHA, a healing spring, a shop or a mystery.",
-		"Coins: won in fights, one purse for the whole team, spent in the shop (healing, a part, a power). Only for this run.",
-		"A strip at the top shows the rooms done, how many until the boss, and your coins. When the doors open, the camera looks up at them.",
-		"Fixed: a blowgun in the tree stood right next to a door.",
-		"The first mill room is alive (T013): thin fog drifts over the floor and parts around you, dust floats in the lamplight, cold moonlight falls through cracks in the wall, the lanterns glow. The mill wheel turns behind a grate and its water runs through a gutter in the floor; drips leave rings. Moths circle the lamps and a rat runs along the walls, until it sees you."
+		"Everything is bigger and fills the screen (T014): the camera is closer and follows you, and it stops at the walls. The rooms are wider, so nothing empty shows beside them.",
+		"Glowing eyes instead of the outline (T014): every creature's eyes glow faintly in the dark.",
+		"Marks at the screen edge (T014): one for every creature and open door you cannot see; red when a blow from out there can reach you.",
+		"The health panel is smaller, and it and the buttons are see-through (T014)."
 	],
-	"sig": "V43/Q4dCqA1fohB+tIZCeIn46T09zzkLZhW1kmdUZz4dAKTvS7ecjWUlxpZ+g0b6oBf6LT8Qd95fjLgoOuvH0KJ9lhs3AboKcPkSnAqaLIZ71tsf/Z7hfUVoW0Z+Me4pxDd4Jh0e5wJy+2YpB9MuuRbQcKGUetBuyuRwfCJmJJ/TTPujl2h2NY0lQoJ108oxCIF7fbzU4H1PCSMVhsfjNUC0utBU31aKIGe9zGoEcSCX719xdsJwrLS08ivmqZl+rO/46cmEUQsg1o4nkO1YGOcOZsYbOdz8aPhVDRlL1BigS2YWpkbAAYJHvNiHSs/rXHLVgnQsEMNg6CBVPHeChQ==",
-	"version": "0.12.0"
+	"sig": "wgLdEGviOMDWSg4dwaBexBPDzbm+Dz7Tsd7/s5oo6vc1JDA53qeOfWvtRznMDAJaW32hEW7NskdRQ8EvJrxg8S4Isc74LffSE7zwJisi4R4xRkOTJuDmk9mkp60EVmy3FHca4cPBRcNx6t08InHA8WMHlOTtfoic046QUJJegn0Ad2Cesp7t9aKUb4qgqD6nH69TrNeKxZQKnWtpxYNlNz9Bpgo6LKNC4xlrbuqfQjBUwCIRz3FJ/xaVOeTTzOcJ8vmH9K0VxHkwdOu37ilmcRndUZPkRkItLeVMOj4W9W47iZM8l45/htL261b/Yxq7MT7+usrovy+6t67t2s8cFg==",
+	"version": "0.12.1"
 }
