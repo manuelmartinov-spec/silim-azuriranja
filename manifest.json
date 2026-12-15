@@ -1,26 +1,27 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 15,
+	"build": 16,
 	"files": {
 		"android": {
-			"file": "silim-15-android.bin",
-			"sha256": "2ed9997e64c9418ddc930160d10dc500b16da3fdb01051f1e4db3a5ee17ea687",
-			"size": 358096
+			"file": "silim-16-android.bin",
+			"sha256": "8435619f22a67827d560e77a0cb8d27f5de3dd1b1918314c9c21e6da825584bf",
+			"size": 470736
 		},
 		"windows": {
-			"file": "silim-15-windows.bin",
-			"sha256": "917d0456b04b0f4ffd6ee00e941c32b5c86e8860fdde49884fec373317bb2459",
-			"size": 358096
+			"file": "silim-16-windows.bin",
+			"sha256": "a16d7049d31ce55afbe5b0c44761961a3796c67097bbeccabdf579dc2cfd79ae",
+			"size": 470736
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The game is now seen straight from the top (#127), the view smooth pixel-art games use: north is up, house fronts and the back walls face you, side walls are thin edges. Pushing up moves you up.",
-		"Exit doors are in the back wall (one in the middle, or two side by side). Roofs fade while you are inside a house or just behind it. The barrio camera never shows past the edge of the map.",
-		"Nothing about the game itself changed: hunting, fighting, day and night, co-op are the same.",
-		"New checks: directions, every room fits on screen in every corner, every house door faces you, drawing order, doors in the back wall, the barrio camera."
+		"First real art in the game (T011, step 0): in the first mill room the young man with the hatchet is drawn and animated (idle, walk, attack, hit, death). Everything else is still grey shapes: the beast, the other weapons, the enemies, the room. Published so Manuel can try him on his phone.",
+		"Behind a pillar you see the man himself faintly, instead of an outline (only where he has art). `--no-art` shows the room in grey shapes to compare.",
+		"Art tests (T003): the first characters and mill room pieces, in `art/pixellab/T003/`. Nothing in the game changed; Manuel picks the style first.",
+		"Tools: `tools/art/pixellab.py` makes PixelLab pictures, logs each one and stops at the task's budget.",
+		"Tools: the check runners import the project first on a fresh copy or after new scripts (#160)."
 	],
-	"sig": "xGtGf2L9y3FsL9Ob26EGN2DQsDVEYCh0srPobn55OvsVhjgBgRhOG+lLGtz04qwZxMxn2phh/B6h0canjUOo7DlQqg+xAXLX1JIyCBhjUGL6c7dcZVj4Twcyo3pGaAOIYCkvF8IIzCG8ZL8dMReWe8SKF4j1LQmqTOkNIiLDHvxr/7aGhW/tUA++fh9xRV3Y7gpTZ4i9wUMuHmL8p8KMwwnuIYXVl/sFNFihZbQqFC4ujBrzlkwQ+jGahlgAkVH5YKVkPHkikmMLWx0DsiUbsdCI56OE6Pg/pC0Wit4VTwgysOt2GiW50qdOMpBtgXMU9mIQXujSAulgiNFVuaw/TQ==",
-	"version": "0.11.0"
+	"sig": "LCPxFvOz1Ohx+F4osYmSc0Eiyf+XFE2K5YpkSCJNWF1yattUoM0xyUwoXoexSDvkSbFc3L+H1dbYMgW7gJQ08oMFKfnSy1ahGMPZm63d25kWX6y4C4OTlSBsBiF+UGAunob95esLEq8fd5efiBqD3eK65+R4dEOHFn3ILCa/ZZfvt0fLiEbtsIp7lF7996yLkM/rwz/qKDocjb1EpF4LbsAZL5khPZe2Dtp5Zz84ZAMoxA3Jx5vGmNx0nrEZijdV76ostBFputTGIawzgwnL9FcOd5MWBM7a5VpE7rHYQ2IhYYYpdr/2GQ/3xbLg8fFKvPAigh013TAr8Ta6K0SjCg==",
+	"version": "0.11.1"
 }
