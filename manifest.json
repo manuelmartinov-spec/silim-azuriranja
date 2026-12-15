@@ -1,26 +1,24 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 17,
+	"build": 18,
 	"files": {
 		"android": {
-			"file": "silim-17-android.bin",
-			"sha256": "ce1a0b1aafeef1df41a0cf663595b4eeee1bad37c319f98839aa5d1704d44bf4",
-			"size": 853824
+			"file": "silim-18-android.bin",
+			"sha256": "7c159eee54d2cdd7a91fbde36d2bdfc6a4e896e8f6cfd232453a0f53ff664eec",
+			"size": 866208
 		},
 		"windows": {
-			"file": "silim-17-windows.bin",
-			"sha256": "afce89c906afe5fa2a6ac9ee34948b36cfd92902079a89687c682e3e2078d2b4",
-			"size": 853824
+			"file": "silim-18-windows.bin",
+			"sha256": "56c98f84224d73108b1f25cdfc2aeed6cefe350a084eb8194b15f576f73b76c9",
+			"size": 866208
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The first mill room is all real art (T011): the man and the woman, both beasts and the change between them, the Screamer, the Hollow Bride (her upper half tears loose and flies) and her cold wisp, floor, walls, wooden posts, spikes, lamps, doors and rewards. Every other room is still grey shapes; the game plays the same.",
-		"Real lantern light in that room: it is dark, and the lanterns light what stands near them, with a slight flicker. A blown-up lamp goes out.",
-		"Art pixels are always even: this room only zooms in whole steps. Its back wall is 96 px tall.",
-		"Players 2 and 4 are the young woman."
+		"The first mill room is really dark now, with real shadows (T012): away from the lanterns it is close to black. Posts throw long shadows, and everyone's own shadow falls away from the lanterns near them. You carry a faint light, creatures in the dark show a thin cold rim, and every warning, wind-up, name, door and reward stays at full brightness. The left floor lantern stands a little further up.",
+		"New updates show up sooner: when you pause or come back to the game it looks again after a minute, not five (Manuel did not see 0.11.1 and 0.11.2 at once)."
 	],
-	"sig": "HFRrLDzWX7XiCkWkTLn8epkwIYReDlynCupoiDCIYhvncnCAGEB6iRw026aWOxaz16tVF6LGTFz3zfb6RTpOo4cl8MaqKc2QQ5kc9XVo/q+l7PXwTPpZ+fYyU/vNp/jR38eNdN7+pP/Zl0d4YVmbfF0WvIURLe+zrlHSliau9wgbdxWpg+YjLDzrfOc50dYtJ88sdzqodyWJV0odz9AYFBOz6bGD0D7mlIgJ9z9Fn4Pn4hZ89jmAWhEwsVRql3bXcHFwGFe2uivOJY4y3sRzN3BmOFf+rzGqY4VUoCLJIrGuFnMYEnCir3fhZ4+/KxikwEQ2XpbABsXvQsVHSTPWFA==",
-	"version": "0.11.2"
+	"sig": "I6Pa9m2DAzUOW8ac4I4GIIfzkV+5UsrcA6F6JBaANyjsIKdso8Ko8vnFZOwxmEEMqzA1GLUZP9zp3q7MVuyHwR2ZKb2HwkZ+pFIszWce25ev1+qlRg/b5HTSmBw3MYwSVM5GDkPm6EsPTUdItQNYDUhw0I8xPJLWRYtuPxnhr9G9SgISnoxEKdffdumUiCYxyXSC0USW+gPuFDfyeuw6+enQDdq/P7UjsMFDSrDVcaCkrAJvONpVVjdCP1JJqcQtyP1dz6H4XEZ/+WbFxlogvWSBLv1dICJj/XJ/MeHPWajro5Soedjfu0EWJNz6uBpP/QMHVbpwYTt25pWB7OpuXQ==",
+	"version": "0.11.3"
 }
