@@ -1,27 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 29,
+	"build": 30,
 	"files": {
 		"android": {
-			"file": "silim-29-android.bin",
-			"sha256": "5b78b659554de4b26b32243bc362a5fa29824435367e6e25ecbab5a988ec1c87",
-			"size": 8909136
+			"file": "silim-30-android.bin",
+			"sha256": "b9521cf495f17ee712d92455b60be0a09e4ef3b8150fc6342e8d294f3d4c11f3",
+			"size": 8919424
 		},
 		"windows": {
-			"file": "silim-29-windows.bin",
-			"sha256": "a04c6e2c9c3ebb7b595a532859cb0ff8361bde88ee0450374be9ebcc88590017",
-			"size": 8909136
+			"file": "silim-30-windows.bin",
+			"sha256": "cf1e6ff76d239f078e1c53442722fa7b63e412975029326d6ee36b32549f91e3",
+			"size": 8919424
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The town answers you (T088): whoever sees you runs to tell the guards, the barracks or the church bell. Catch them first and nobody knows.",
-		"Three steps: talk, the bell, the hunt. A small bell beside the day bar shows how bad it is.",
-		"When the bell rings the doors are barred and guards come after you. They can be knocked out, not killed.",
-		"When the hunt is on, the gates are shut. Stay out of sight and it cools down.",
-		"The village remembers a bad night, and so does the witch hunter. Keep away from the lanterns."
+		"A stranger in the lane (T091): the sailor, who came up from the coast, walks up and down by Gran's house. He is a test: watch how he moves."
 	],
-	"sig": "sfJADlI97NLwlDuqQJdu+8TCUxC14VpSeXPDtlTt8+/vcAQmVRFkmQcQAEkwNa6z/eEVWvCpvqbXf2z6PXErV5q19uvpWw7/DLEecXF2ZKMq+453pX07hNof3OMANaAe4+CKW5D/iTRa1BPsiwLURJzrQJsnDiUG7+Wk1pazLI4o5HJZ9b5ySyncP5Uk9ixT0Wqv2C7lF46vpuHms2BnBSryXyGHE1IKH94VCCh0zuWZ1kgHrcHJXvO1Vjk8SQ8Zze6TR02078V5x8Jp/BxQrZLcQ9WD22hQLKqmoil9lkqhlMWLurMp8bopDFdBjhTFJInNFDY6/Pkor0syP9Tf/Q==",
-	"version": "0.15.0"
+	"sig": "khRKGjUI114rN+tX33Jcsv3EcjegaKmvBpTJPvChBE76GCCUZ3Wshw4jiJTkiCSP8WRBuZtk8If/2n+vgF7YQCf+24CmwExFIvrikALK0ZVmbnc+V49Ni4CIJ54GtixWUZ1POj9Op/X4XD3Ml0MGvSOU6KRdC3ODV4I4ya1hXM7QvvDMkJ8yFaF7hfOjojC4AWaheP1rs3r8lLS5N0IO7TVypl0vemTetSHhGlLZyupR8XH7ZalLbjodXqxsV1S/q6Gm8+dxUgtbtWjoRS18r+awRXQUo5+hjVvoAxX79qxD6xAI3I8gUYNrhY8gts25EmiciIAMdOM13MeYNU3Gzw==",
+	"version": "0.15.1"
 }
