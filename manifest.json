@@ -1,26 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 24,
+	"build": 25,
 	"files": {
 		"android": {
-			"file": "silim-24-android.bin",
-			"sha256": "94bd534c98bda9c0cf19362e251ce7761055859fdf1c1b6bf69adacee4760e8c",
-			"size": 1588576
+			"file": "silim-25-android.bin",
+			"sha256": "5bcf5863ae2c076d052311886d2ca778478e4b721143bbb4775670f331ff0244",
+			"size": 6898336
 		},
 		"windows": {
-			"file": "silim-24-windows.bin",
-			"sha256": "42c98d6e2eaf9aef95f49ea8790e132377e30faf1015dc7f76d03ae465f4126b",
-			"size": 1588576
+			"file": "silim-25-windows.bin",
+			"sha256": "1c8eee259a7c14a99838f993942844a4411f078a06c0041b864120e1f3c60f77",
+			"size": 6898336
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"New water (T082): the lake, the stream and the pond move, with waves, foam and a wet sandy shore.",
-		"New grass under the whole village.",
-		"Rings on the water at the mill wheel, the piers and the boat. Sometimes a fish.",
-		"Test: GROUND in the pause menu switches between the village's dark colours and bright ones."
+		"Withymere is a real town now (T084): the houses stand side by side along paved streets, with narrow passages and gardens behind.",
+		"The square is closed all round. You come in from the north under a house.",
+		"Every door faces its street. The priest no longer lives in the church tower.",
+		"Striped awnings on the stalls, lanterns, more lit windows, a proper church door.",
+		"You see more of the village (T083): the camera starts further out.",
+		"Two fingers bring it nearer or further (mouse wheel on a PC). The game remembers it."
 	],
-	"sig": "imTy443m9L+01CmVa7D76Ykoaz0nSZT7ALWJH9enjOPk49Pqx2BnOcHp4ErsPethhKmlEekwY18Fe4uY+k2jXwViR0paegbp6QEN7Hdaije3LKFU2TjW8fRqldAbq96Tm5ykR1tSJrETkoxO0y4wC1YJnlIIbT7P2A1l0W309G0PiINHZaiBpdS9nn67IgIylK2mIoDbX/YvD2SEY1HwrpoTfemdI6mhspIZ/Vw27pLmqOK9jaRq4wGVQd6oFYBYO15dNjrB2Cx/IohDf+kcvBhZvbDk5jb07Or9a3DTbZzpwKKSU8zMyPjL0GUipcBzXLalJv02AvnNCHFG81AbYw==",
-	"version": "0.13.3"
+	"sig": "OoaZCNPx0y+Uv0IuUpSdsyujERr03jIZiB6vA5udLBqoOOd/Twvj3VHvWyLv2TYouGhkiVAjm+ixNiesR+XMsTs/NW0y+AKppbAO/yZGFeArB3l2w5ke1fLv25IG+FiZLD9Bhp5NFkIYNJhX4Wu6B1y99+pYsTcNhjVAjBOngPvfktXECIh+mbBgwWMIFxQTbJe6E0ipRVBcJnNX5id7Nxom0pcNVD0/1IBLHRRzGrGeoT1HRMNw00ODC3U30vfdturuhqGxwIjuMoQU4lNxNzXMTl3J5WbuDuIBufwhojToynJ6lxF/Zgj9wPtFiBXSQwbzYzzwmY9o+oq4HadK/w==",
+	"version": "0.13.4"
 }
