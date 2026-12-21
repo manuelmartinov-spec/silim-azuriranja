@@ -1,25 +1,26 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 32,
+	"build": 33,
 	"files": {
 		"android": {
-			"file": "silim-32-android.bin",
-			"sha256": "f1c1a001aa7a9c96cb62c1618ef30b7f8362867e6ccfcd80c63d15fd45042fbc",
-			"size": 9844992
+			"file": "silim-33-android.bin",
+			"sha256": "3776981e77e1c6f373fdab0e8d48ff92d647f81ad973bddaccc6ead538d60605",
+			"size": 9893152
 		},
 		"windows": {
-			"file": "silim-32-windows.bin",
-			"sha256": "dd9ed6791d78d978d405d9c6c5f870efd7cb2f8070e758d294fe1e2d9e85e3d0",
-			"size": 9844992
+			"file": "silim-33-windows.bin",
+			"sha256": "271deafd9cb1eb6e9ea3847a03da3ca67ff9c337f567c08fa6bc475ecebbfa3c",
+			"size": 9893152
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Walk through the new town look yourself (T094): in the TOWN LOOK TEST you now control the young man: run, walk, dash and swing, with keys, controller or the buttons on the phone.",
-		"He is sculpted in Blender after his portrait, and catches the light of the lanterns at night.",
-		"The camera follows him, from above as in the game or close behind him."
+		"New Withymere begins (T095): the town is built again in 3D, piece by piece. The first piece is the north gate. Pause and tap NEW WITHYMERE.",
+		"Start on the quay by the lake, walk in under the portcullis, look round the first houses. By day and by night, from above or close by.",
+		"What stands between you and the camera goes away softly.",
+		"The village you play in has not changed."
 	],
-	"sig": "aAvJfZ1UEZZXD0nTY0gdBxUOVj2ZJgzNcJ9LYD/LK3btOCZEA2hBim4TM+VmPnLxxpfnKKknUM7UZnQAnFlcLNp40YxD+Lw30Z6gofi1QHRaFeh7E5SmgkhImv+cYaexH1A4mYpS3WdSfCiqvFr/bOgGAezVAYsqVQNIDNqXTvBZ8C5iSOPHx7NYi5FKcw+3kS8hcSI+LlDYQw1Nem63ZeumOTYu718zxBchiOgM6wFkrgXGvZUeVgF8IbZyGJjyxkjtIE0amtp8XjWK8kBj/MwVtncxju0FBtyZ+Lode3kaJn6plaRr1+BJzsaYNebzlxMxXLqTTpn33aGN7APbDg==",
-	"version": "0.15.3"
+	"sig": "SsdZ5pVLO43Z2i1uSBfGZoXkp2J5WNVO6elBVim17wXGwPYKBVlyPw+5A+ZPtoneNkjBq5YFKCrvy1AkicoZb47gbmlRvsBHURYS/Ma1BOybvpF11vPYheJ9wgCFYnMnhSzTCIT3OeP2fBZxjL8bcMwzIYUn++c7fHaRS/mXU7d/E8gybtUdFjAPmDeUDzq3FvPdr0TUueTUVWI9KIukboqM2cyVK80RbM6+s7/thSWkwPkI9zMYDGoUkS+2WdJJ5fSh6nmXkhme1K4AzpEx3BZK5ZFe5auhOo9Ami+2obXi3WVd40Ye+oTHiKLpfheuYudbyGZEDb91j3bS0uaiYA==",
+	"version": "0.15.4"
 }
