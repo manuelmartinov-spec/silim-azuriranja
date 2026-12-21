@@ -1,25 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 27,
+	"build": 28,
 	"files": {
 		"android": {
-			"file": "silim-27-android.bin",
-			"sha256": "337eb5f93215a7f8d5495ff274aed81dac6cb5455f5e5c6673c36c68cb28b20d",
-			"size": 8854848
+			"file": "silim-28-android.bin",
+			"sha256": "54d0a59c8d5ccf0882327c6a9f7cfa6fa979e05552d55d6d307afd87ab3669e6",
+			"size": 8895520
 		},
 		"windows": {
-			"file": "silim-27-windows.bin",
-			"sha256": "7b77713a8557aa22295b3db0a3a5b691dbde738d2aded11c389fac06c5bf7b21",
-			"size": 8854848
+			"file": "silim-28-windows.bin",
+			"sha256": "f904152a1e000e3007a56d45291ab4c13538ac225a755047b4df5b5481b6fb44",
+			"size": 8895520
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"New houses (T089): poor thatched huts by the wall, timber frame in the streets, two floors with tiles round the square.",
-		"Every house stands along its street, joined to its neighbours, with a fenced yard behind it: vegetables, apple trees, goats, a coop or firewood.",
-		"The church stands by the lake wall now, with the graves beside it and a new lane past it."
+		"Withymere is dressed (T085): flowers, shutters, awnings, banners and flags in the rich streets; patched roofs, rubbish and rats by the wall.",
+		"Statues, small fountains, shrines and big trees: something to find your way by in every street.",
+		"Two guards walk from gate to gate, carts go up and down the main roads, hens run from you.",
+		"At night the shutters close and the colours go.",
+		"Run into a barrel or a stall and it spills. Read the notice board on the square.",
+		"More life in the houses (T090): upper floors over the passages (walk under them), chimneys, roof windows, lean-tos, wells between the yards."
 	],
-	"sig": "H/V7rKhilqFuM0iYJgOIoGF2ujPzgcmjahaApVCK0iDEn2aQJxRmn7jdtro7G22RigSzOfMI3bRhOszJZSYicmbiLhEkOS6u19oIosj3e+/gPbebjBl/OYJMlSdKdVnE1ffBwovoBIU5sIYR4aiNtrUyX3xm03B0XXLQpEa+8jdTMnGRcnT3CoC1d/HBg6pp/hmzBmogqvlKZJUDhjC5tMP7707Zzj2bVqB1MSaRas9KWrjULvrzgqR0JV5thNIaN05EOOyOlPxody/ieZ0x1YZcKGxMeb+4cqoK8UQyDWANLSE4/crAbNVmNHFpn1SKfg8wMQ77vmu3WlOuK9uGtA==",
-	"version": "0.14.0"
+	"sig": "lI2vCi+0v2uTNwSyhcqcSTif43EbcZK0Y7zelyLq1RSZxvWNfAbAxCAtXN84yUAsk4PDQ9cl7PEzVFDSBpIOyyFf8KUHFmoUrQTvth8Pk0xoq8FsbLc0qL8XiTnss9BI3FT1jjuHqyvZ9T3GgtJNtxuwQYJvj+xNE6F2WRK0hBMaiwhDfcuNqxF4mu6AFdy1zfw/hIv627h/2NXOgg51MA2nGRZy0OHdHNaWWlE7BW2Fgv8L53JrSSQCW8H2BioV51SWrlg79hNUFMbToansud+mNLM+nER50nRI7L0QQ3PanWUUTGI68W7QqQUxxVOdzcHobKmRVdHe9mdB9GRuoQ==",
+	"version": "0.14.1"
 }
