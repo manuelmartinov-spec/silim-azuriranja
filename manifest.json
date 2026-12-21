@@ -1,26 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 20,
+	"build": 21,
 	"files": {
 		"android": {
-			"file": "silim-20-android.bin",
-			"sha256": "6b66ca9e22e3b18f95fdf4718c80d45826cf37367e3912ffe9302bdd4f667c0b",
-			"size": 965408
+			"file": "silim-21-android.bin",
+			"sha256": "ed051b3bd3edacedaced5dd054c843d469e3a61843cd70ea4d18210980beb0eb",
+			"size": 2880496
 		},
 		"windows": {
-			"file": "silim-20-windows.bin",
-			"sha256": "21e7327a9cb00c0c8dc92e7558f8b0f9467fd7a89f5586e87d6bd6df163f91f9",
-			"size": 965408
+			"file": "silim-21-windows.bin",
+			"sha256": "9244e40f9e0057a37b28b0c9e3016618c307642b84c1b7ddc4917dd7b72e5264",
+			"size": 2880496
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Everything is bigger and fills the screen (T014): the camera is closer and follows you, and it stops at the walls. The rooms are wider, so nothing empty shows beside them.",
-		"Glowing eyes instead of the outline (T014): every creature's eyes glow faintly in the dark.",
-		"Marks at the screen edge (T014): one for every creature and open door you cannot see; red when a blow from out there can reach you.",
-		"The health panel is smaller, and it and the buttons are see-through (T014)."
+		"The game is medieval now (T005): the village is Withymere, Lola is Gran, the mill is the old watermill and the tree is the Old Oak. Creatures, weapons, blood, powers, parts, traps and everything people say have new names. It plays exactly the same.",
+		"The whole village (T007): 30 villagers with names in 18 homes, on a bigger map laid out after Manuel's town plan. You start at Gran's.",
+		"Gran's house is a tall hall now (T028): two storeys, with a hearth, a long table with stools, shelves, a stair, a gallery and hanging lanterns that light the floor when you are inside. Rough shapes until there is real art.",
+		"The watermill stands in the village (T028): a real building with a wheel that turns, a pond, a stream and trees around it. Its front door is the gate: still \"drink first\".",
+		"The nights count (T006): every run is one night, and the game remembers on your phone which night it is, how hungry you are and who you drank. NEW GAME in the pause menu (tap twice) starts over.",
+		"The witch hunter (T008): from the third night a tired man in grey goes from door to door, asks questions and chalks the houses he suspects. Witnesses, missing people, the beast in the open and blood on you at dawn make him surer; quiet nights less sure. When he is sure he comes at night: run to Gran's, or fight. If he wins, the story ends."
 	],
-	"sig": "wgLdEGviOMDWSg4dwaBexBPDzbm+Dz7Tsd7/s5oo6vc1JDA53qeOfWvtRznMDAJaW32hEW7NskdRQ8EvJrxg8S4Isc74LffSE7zwJisi4R4xRkOTJuDmk9mkp60EVmy3FHca4cPBRcNx6t08InHA8WMHlOTtfoic046QUJJegn0Ad2Cesp7t9aKUb4qgqD6nH69TrNeKxZQKnWtpxYNlNz9Bpgo6LKNC4xlrbuqfQjBUwCIRz3FJ/xaVOeTTzOcJ8vmH9K0VxHkwdOu37ilmcRndUZPkRkItLeVMOj4W9W47iZM8l45/htL261b/Yxq7MT7+usrovy+6t67t2s8cFg==",
-	"version": "0.12.1"
+	"sig": "mH2+tOaNsoWoterEmxZlFApMNjV3OHyuL27AXvM+fx3nklejSiEw/+GFPi2wlGO+C3D18+WUK/O+nFsKZ44beBpDHk5RhK6nrvWvNSgiWZ0NR3BDDeEn1GzJ3h80X18xkTexhJ/JdtA31TQZ02Ld4tkmyE8BXsBOHNR9nNRGRmEadsGmMG7L6GuwQdhOYNlI1+Ied6XIbhzfM1Y4f8zoZGF3brtwhvJfAnYQIHzsQwX5UKSaZsbUcFEYLWn0NuY1F9MwIItBbyt/9JMmaUzqadqHQyCb0jgZtG5SdBtzLCNccdnjPlupyZA6CeBj6nKen/mZQFRGW5Cls+J+/CKBag==",
+	"version": "0.13.0"
 }
