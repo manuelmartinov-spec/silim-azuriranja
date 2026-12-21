@@ -1,28 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 21,
+	"build": 22,
 	"files": {
 		"android": {
-			"file": "silim-21-android.bin",
-			"sha256": "ed051b3bd3edacedaced5dd054c843d469e3a61843cd70ea4d18210980beb0eb",
-			"size": 2880496
+			"file": "silim-22-android.bin",
+			"sha256": "35075025be03a81d19b7b8dc72502c0b3138c52e15a19cd0d07774bcdcd37133",
+			"size": 1570368
 		},
 		"windows": {
-			"file": "silim-21-windows.bin",
-			"sha256": "9244e40f9e0057a37b28b0c9e3016618c307642b84c1b7ddc4917dd7b72e5264",
-			"size": 2880496
+			"file": "silim-22-windows.bin",
+			"sha256": "1ef9c0db11ad09d2f918f24b58025640d180da6dee6750acd933e4903ca9e50b",
+			"size": 1570368
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The game is medieval now (T005): the village is Withymere, Lola is Gran, the mill is the old watermill and the tree is the Old Oak. Creatures, weapons, blood, powers, parts, traps and everything people say have new names. It plays exactly the same.",
-		"The whole village (T007): 30 villagers with names in 18 homes, on a bigger map laid out after Manuel's town plan. You start at Gran's.",
-		"Gran's house is a tall hall now (T028): two storeys, with a hearth, a long table with stools, shelves, a stair, a gallery and hanging lanterns that light the floor when you are inside. Rough shapes until there is real art.",
-		"The watermill stands in the village (T028): a real building with a wheel that turns, a pond, a stream and trees around it. Its front door is the gate: still \"drink first\".",
-		"The nights count (T006): every run is one night, and the game remembers on your phone which night it is, how hungry you are and who you drank. NEW GAME in the pause menu (tap twice) starts over.",
-		"The witch hunter (T008): from the third night a tired man in grey goes from door to door, asks questions and chalks the houses he suspects. Witnesses, missing people, the beast in the open and blood on you at dawn make him surer; quiet nights less sure. When he is sure he comes at night: run to Gran's, or fight. If he wins, the story ends."
+		"The sleeping castle (T034): it stands on its hill in the north east, behind a ring of thorns. You cannot get in. Yet.",
+		"A boarded up mine at the foot of the hill, and a clearing in the Thornwood with a great oak, a tower, a red house and a pond.",
+		"The village is full of houses (T033): narrow streets between plain houses, a church with a tower, the barracks, the farm with its yard and barns, and a windmill. Nobody lets you in.",
+		"Trees stand everywhere, and the Thornwood is a dark wood in the east.",
+		"Whatever stands in front of you turns see-through.",
+		"Roads and the square (T032): roads run through the gates and out into the land. The round square is cobbled, with a fountain, a stage, a well and five stalls. In the fountain stands a stone, and in the stone a sword."
 	],
-	"sig": "mH2+tOaNsoWoterEmxZlFApMNjV3OHyuL27AXvM+fx3nklejSiEw/+GFPi2wlGO+C3D18+WUK/O+nFsKZ44beBpDHk5RhK6nrvWvNSgiWZ0NR3BDDeEn1GzJ3h80X18xkTexhJ/JdtA31TQZ02Ld4tkmyE8BXsBOHNR9nNRGRmEadsGmMG7L6GuwQdhOYNlI1+Ied6XIbhzfM1Y4f8zoZGF3brtwhvJfAnYQIHzsQwX5UKSaZsbUcFEYLWn0NuY1F9MwIItBbyt/9JMmaUzqadqHQyCb0jgZtG5SdBtzLCNccdnjPlupyZA6CeBj6nKen/mZQFRGW5Cls+J+/CKBag==",
-	"version": "0.13.0"
+	"sig": "Z0jqr7eSZZMBpLSFI09pgSY5ijlEQoh8YmMzFxuPYe6gbskU3Cc2aaWDIXIHixx+9OZvx+m9+I250Qo/yZOEtvihIFUQMiO1Xi/sWFjWYe+MBO0GbNgh5X6IbhjAShLXuNTojZR4jMlPls2/LFSBZbCim6yVdcI3msLQQTVKlupZJ/7WzaoQkzYTUlXlaVTNDaPznrbLb1arBxZWBfcT6Egm7DVPsmOf4cZPXQh0wh0ox/N0rJAdawXSLQ5DwwPESAyyrH75BSJxDCEeHVSa+Q3do7bx9TiTaRftlSf3ql9Qo9dXbtcmW9VESYQePdY05WM0OcRODF/FCUZrJHZGdA==",
+	"version": "0.13.1"
 }
