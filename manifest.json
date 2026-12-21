@@ -1,28 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 22,
+	"build": 23,
 	"files": {
 		"android": {
-			"file": "silim-22-android.bin",
-			"sha256": "35075025be03a81d19b7b8dc72502c0b3138c52e15a19cd0d07774bcdcd37133",
-			"size": 1570368
+			"file": "silim-23-android.bin",
+			"sha256": "182a8471c8002d8c5a1ac587ee0fbc8d2e43ef59a16e1d6b5d44c58c89a0ade9",
+			"size": 1570576
 		},
 		"windows": {
-			"file": "silim-22-windows.bin",
-			"sha256": "1ef9c0db11ad09d2f918f24b58025640d180da6dee6750acd933e4903ca9e50b",
-			"size": 1570368
+			"file": "silim-23-windows.bin",
+			"sha256": "dc2f5991a53891d21c193f4ece3b12cab64d263e9e90b7fb870af2641e255a9b",
+			"size": 1570576
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The sleeping castle (T034): it stands on its hill in the north east, behind a ring of thorns. You cannot get in. Yet.",
-		"A boarded up mine at the foot of the hill, and a clearing in the Thornwood with a great oak, a tower, a red house and a pond.",
-		"The village is full of houses (T033): narrow streets between plain houses, a church with a tower, the barracks, the farm with its yard and barns, and a windmill. Nobody lets you in.",
-		"Trees stand everywhere, and the Thornwood is a dark wood in the east.",
-		"Whatever stands in front of you turns see-through.",
-		"Roads and the square (T032): roads run through the gates and out into the land. The round square is cobbled, with a fountain, a stage, a well and five stalls. In the fountain stands a stone, and in the stone a sword."
+		"Online (T081): after a hiccup in the middle of a fight, all phones really are in step again."
 	],
-	"sig": "Z0jqr7eSZZMBpLSFI09pgSY5ijlEQoh8YmMzFxuPYe6gbskU3Cc2aaWDIXIHixx+9OZvx+m9+I250Qo/yZOEtvihIFUQMiO1Xi/sWFjWYe+MBO0GbNgh5X6IbhjAShLXuNTojZR4jMlPls2/LFSBZbCim6yVdcI3msLQQTVKlupZJ/7WzaoQkzYTUlXlaVTNDaPznrbLb1arBxZWBfcT6Egm7DVPsmOf4cZPXQh0wh0ox/N0rJAdawXSLQ5DwwPESAyyrH75BSJxDCEeHVSa+Q3do7bx9TiTaRftlSf3ql9Qo9dXbtcmW9VESYQePdY05WM0OcRODF/FCUZrJHZGdA==",
-	"version": "0.13.1"
+	"sig": "cPWvO/NAnrvD3j8K7d6V+oJf57T4but9X0627sJE9HdJxg4iTo9bNM8VLczE4qCYlihwRUPEe3WIYcPCqxldDVQRZXaWBdlJleALd5NsgQSeVpDivdHuUFPucmW8CeKOcaBZl5OF60EyBtiHG8djas0IFgI+GE0XdRhDrsEGo3Dfs2n+U0b16RMgTl0xwRmpN9eJIh3AfLba9FnssOdgg+uTUm5IVsGAnWpF6bBqE73YvAW1LBe+qQNJMUO5jTjDkyZ9m5v3NxxtMm0/p/SJUNN2vgVsk44+C2TFNScPAzwHDS1z9VMBd3aDpRDR077JgQ+WgCseOXS3xeHJ1mH3cQ==",
+	"version": "0.13.2"
 }
