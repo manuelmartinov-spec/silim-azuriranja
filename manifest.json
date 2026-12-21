@@ -1,28 +1,25 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 26,
+	"build": 27,
 	"files": {
 		"android": {
-			"file": "silim-26-android.bin",
-			"sha256": "ce9423337e26534bd07c373b7fc601e0eda0ec76e180fdf70fd953769c4dce4c",
-			"size": 8836592
+			"file": "silim-27-android.bin",
+			"sha256": "337eb5f93215a7f8d5495ff274aed81dac6cb5455f5e5c6673c36c68cb28b20d",
+			"size": 8854848
 		},
 		"windows": {
-			"file": "silim-26-windows.bin",
-			"sha256": "5c1a5a2548e51e6c27c5e95c747966ef76278b28b1fba20168f2681771a3b204",
-			"size": 8836592
+			"file": "silim-27-windows.bin",
+			"sha256": "7b77713a8557aa22295b3db0a3a5b691dbde738d2aded11c389fac06c5bf7b21",
+			"size": 8854848
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The ground blends (T087): cobbles wear away into mud, mud into grass, with ragged edges. No straight street edges any more.",
-		"Houses stand on paving stones; by the wall, at the gates and on the farm there is mud.",
-		"Every building has a job (T086): signs over the doors show who works there: loaf, anvil, barrel, scissors, boot and more.",
-		"An inn with a stable at the east gate and one at the south gate. A guardhouse at every gate.",
-		"A tannery and a dyer by the mill, outside the wall, because of the smell. A washing place on the stream.",
-		"The alehouse and the bakery stand on the square now, the coffin maker by the churchyard."
+		"New houses (T089): poor thatched huts by the wall, timber frame in the streets, two floors with tiles round the square.",
+		"Every house stands along its street, joined to its neighbours, with a fenced yard behind it: vegetables, apple trees, goats, a coop or firewood.",
+		"The church stands by the lake wall now, with the graves beside it and a new lane past it."
 	],
-	"sig": "gIZdZf+DzDDfmH8nLvCn9Hm4/5WefTHZlmN1KqqbyC7Y8y8nOrMYH8TuH0mHruLHtcchmBgYjNSCKK6yEfZXhrpVGD0c98z+W85FwxPsCGVv0qTNZk1Eh/c8/dRFjqk6oEMxUn4thkqjs+hbYBBBtZvPM277c9yN84Q4Cd5Xk71xCH1ta2O/qbpJiuKm9uc/tgf9fbLzgcSVJWm6FAdTf6/UY5VUA16Vk7R7QHDsf8hzo2mTNmJSxAr5wvfAbpFl3K69CBfsOMZKRB4fHvFHWrK/uFsqgrWdCrj3hKa0KF/C7rEk3KZSgKkSSS4P+uJOnDSqJai/LL+jb+3lgbWg0Q==",
-	"version": "0.13.5"
+	"sig": "H/V7rKhilqFuM0iYJgOIoGF2ujPzgcmjahaApVCK0iDEn2aQJxRmn7jdtro7G22RigSzOfMI3bRhOszJZSYicmbiLhEkOS6u19oIosj3e+/gPbebjBl/OYJMlSdKdVnE1ffBwovoBIU5sIYR4aiNtrUyX3xm03B0XXLQpEa+8jdTMnGRcnT3CoC1d/HBg6pp/hmzBmogqvlKZJUDhjC5tMP7707Zzj2bVqB1MSaRas9KWrjULvrzgqR0JV5thNIaN05EOOyOlPxody/ieZ0x1YZcKGxMeb+4cqoK8UQyDWANLSE4/crAbNVmNHFpn1SKfg8wMQ77vmu3WlOuK9uGtA==",
+	"version": "0.14.0"
 }
