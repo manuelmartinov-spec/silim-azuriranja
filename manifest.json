@@ -1,23 +1,25 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 30,
+	"build": 31,
 	"files": {
 		"android": {
-			"file": "silim-30-android.bin",
-			"sha256": "b9521cf495f17ee712d92455b60be0a09e4ef3b8150fc6342e8d294f3d4c11f3",
-			"size": 8919424
+			"file": "silim-31-android.bin",
+			"sha256": "fc64cf2c0a84e6ce7fb0b777e70a12d0b8d970bab710872a8c52e31be70c2f1c",
+			"size": 8995968
 		},
 		"windows": {
-			"file": "silim-30-windows.bin",
-			"sha256": "cf1e6ff76d239f078e1c53442722fa7b63e412975029326d6ee36b32549f91e3",
-			"size": 8919424
+			"file": "silim-31-windows.bin",
+			"sha256": "abb3773385994e26dae5879013c36e386a573a7bbcaf4a95a4d2b6b36d831f4a",
+			"size": 8995968
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
+		"A look at the new town (T093, a test): pause and tap TOWN LOOK TEST. Four medieval houses, a wall, a tower and the lake, in 3D.",
+		"Switch between day and night, and between the game's view and a closer one. The village itself has not changed yet.",
 		"A stranger in the lane (T091): the sailor, who came up from the coast, walks up and down by Gran's house. He is a test: watch how he moves."
 	],
-	"sig": "khRKGjUI114rN+tX33Jcsv3EcjegaKmvBpTJPvChBE76GCCUZ3Wshw4jiJTkiCSP8WRBuZtk8If/2n+vgF7YQCf+24CmwExFIvrikALK0ZVmbnc+V49Ni4CIJ54GtixWUZ1POj9Op/X4XD3Ml0MGvSOU6KRdC3ODV4I4ya1hXM7QvvDMkJ8yFaF7hfOjojC4AWaheP1rs3r8lLS5N0IO7TVypl0vemTetSHhGlLZyupR8XH7ZalLbjodXqxsV1S/q6Gm8+dxUgtbtWjoRS18r+awRXQUo5+hjVvoAxX79qxD6xAI3I8gUYNrhY8gts25EmiciIAMdOM13MeYNU3Gzw==",
-	"version": "0.15.1"
+	"sig": "FEog3YnpPpZF0Ouj/Azh1V5gqrXNIoQ7tAWlTFijS8S2H5xCcNjWPL3Kt6lpkncPSbRbu8XUhx0ZwM8wSg74vS6421Yj4KiXNUgXN+A6pf4ftvAcd8A72ux31QaUTvqwXd4aeSjX/hjLopxs4h1EjpXB099L3fJysL3GAlDk24l5u0Ljq+A1Z3ndMa4jBR2SgDkQKqoFm0ZQ+LU6+dfiVqHOycBa7yP5KLEMUggnG9n0vA1BcZfXoWuIAc3N9pnFEFGFVGk1MR56Ypc8FqU9y7LxOu0S+gp5PtcCP1cC+w5GQnxjBHMK2NCCY/creCCm/Ksv3iWEsngzgiacdl/QOw==",
+	"version": "0.15.2"
 }
