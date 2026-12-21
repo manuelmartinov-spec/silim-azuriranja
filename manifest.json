@@ -1,28 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 25,
+	"build": 26,
 	"files": {
 		"android": {
-			"file": "silim-25-android.bin",
-			"sha256": "5bcf5863ae2c076d052311886d2ca778478e4b721143bbb4775670f331ff0244",
-			"size": 6898336
+			"file": "silim-26-android.bin",
+			"sha256": "ce9423337e26534bd07c373b7fc601e0eda0ec76e180fdf70fd953769c4dce4c",
+			"size": 8836592
 		},
 		"windows": {
-			"file": "silim-25-windows.bin",
-			"sha256": "1c8eee259a7c14a99838f993942844a4411f078a06c0041b864120e1f3c60f77",
-			"size": 6898336
+			"file": "silim-26-windows.bin",
+			"sha256": "5c1a5a2548e51e6c27c5e95c747966ef76278b28b1fba20168f2681771a3b204",
+			"size": 8836592
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Withymere is a real town now (T084): the houses stand side by side along paved streets, with narrow passages and gardens behind.",
-		"The square is closed all round. You come in from the north under a house.",
-		"Every door faces its street. The priest no longer lives in the church tower.",
-		"Striped awnings on the stalls, lanterns, more lit windows, a proper church door.",
-		"You see more of the village (T083): the camera starts further out.",
-		"Two fingers bring it nearer or further (mouse wheel on a PC). The game remembers it."
+		"The ground blends (T087): cobbles wear away into mud, mud into grass, with ragged edges. No straight street edges any more.",
+		"Houses stand on paving stones; by the wall, at the gates and on the farm there is mud.",
+		"Every building has a job (T086): signs over the doors show who works there: loaf, anvil, barrel, scissors, boot and more.",
+		"An inn with a stable at the east gate and one at the south gate. A guardhouse at every gate.",
+		"A tannery and a dyer by the mill, outside the wall, because of the smell. A washing place on the stream.",
+		"The alehouse and the bakery stand on the square now, the coffin maker by the churchyard."
 	],
-	"sig": "OoaZCNPx0y+Uv0IuUpSdsyujERr03jIZiB6vA5udLBqoOOd/Twvj3VHvWyLv2TYouGhkiVAjm+ixNiesR+XMsTs/NW0y+AKppbAO/yZGFeArB3l2w5ke1fLv25IG+FiZLD9Bhp5NFkIYNJhX4Wu6B1y99+pYsTcNhjVAjBOngPvfktXECIh+mbBgwWMIFxQTbJe6E0ipRVBcJnNX5id7Nxom0pcNVD0/1IBLHRRzGrGeoT1HRMNw00ODC3U30vfdturuhqGxwIjuMoQU4lNxNzXMTl3J5WbuDuIBufwhojToynJ6lxF/Zgj9wPtFiBXSQwbzYzzwmY9o+oq4HadK/w==",
-	"version": "0.13.4"
+	"sig": "gIZdZf+DzDDfmH8nLvCn9Hm4/5WefTHZlmN1KqqbyC7Y8y8nOrMYH8TuH0mHruLHtcchmBgYjNSCKK6yEfZXhrpVGD0c98z+W85FwxPsCGVv0qTNZk1Eh/c8/dRFjqk6oEMxUn4thkqjs+hbYBBBtZvPM277c9yN84Q4Cd5Xk71xCH1ta2O/qbpJiuKm9uc/tgf9fbLzgcSVJWm6FAdTf6/UY5VUA16Vk7R7QHDsf8hzo2mTNmJSxAr5wvfAbpFl3K69CBfsOMZKRB4fHvFHWrK/uFsqgrWdCrj3hKa0KF/C7rEk3KZSgKkSSS4P+uJOnDSqJai/LL+jb+3lgbWg0Q==",
+	"version": "0.13.5"
 }
