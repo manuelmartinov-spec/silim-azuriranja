@@ -1,23 +1,26 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 23,
+	"build": 24,
 	"files": {
 		"android": {
-			"file": "silim-23-android.bin",
-			"sha256": "182a8471c8002d8c5a1ac587ee0fbc8d2e43ef59a16e1d6b5d44c58c89a0ade9",
-			"size": 1570576
+			"file": "silim-24-android.bin",
+			"sha256": "94bd534c98bda9c0cf19362e251ce7761055859fdf1c1b6bf69adacee4760e8c",
+			"size": 1588576
 		},
 		"windows": {
-			"file": "silim-23-windows.bin",
-			"sha256": "dc2f5991a53891d21c193f4ece3b12cab64d263e9e90b7fb870af2641e255a9b",
-			"size": 1570576
+			"file": "silim-24-windows.bin",
+			"sha256": "42c98d6e2eaf9aef95f49ea8790e132377e30faf1015dc7f76d03ae465f4126b",
+			"size": 1588576
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Online (T081): after a hiccup in the middle of a fight, all phones really are in step again."
+		"New water (T082): the lake, the stream and the pond move, with waves, foam and a wet sandy shore.",
+		"New grass under the whole village.",
+		"Rings on the water at the mill wheel, the piers and the boat. Sometimes a fish.",
+		"Test: GROUND in the pause menu switches between the village's dark colours and bright ones."
 	],
-	"sig": "cPWvO/NAnrvD3j8K7d6V+oJf57T4but9X0627sJE9HdJxg4iTo9bNM8VLczE4qCYlihwRUPEe3WIYcPCqxldDVQRZXaWBdlJleALd5NsgQSeVpDivdHuUFPucmW8CeKOcaBZl5OF60EyBtiHG8djas0IFgI+GE0XdRhDrsEGo3Dfs2n+U0b16RMgTl0xwRmpN9eJIh3AfLba9FnssOdgg+uTUm5IVsGAnWpF6bBqE73YvAW1LBe+qQNJMUO5jTjDkyZ9m5v3NxxtMm0/p/SJUNN2vgVsk44+C2TFNScPAzwHDS1z9VMBd3aDpRDR077JgQ+WgCseOXS3xeHJ1mH3cQ==",
-	"version": "0.13.2"
+	"sig": "imTy443m9L+01CmVa7D76Ykoaz0nSZT7ALWJH9enjOPk49Pqx2BnOcHp4ErsPethhKmlEekwY18Fe4uY+k2jXwViR0paegbp6QEN7Hdaije3LKFU2TjW8fRqldAbq96Tm5ykR1tSJrETkoxO0y4wC1YJnlIIbT7P2A1l0W309G0PiINHZaiBpdS9nn67IgIylK2mIoDbX/YvD2SEY1HwrpoTfemdI6mhspIZ/Vw27pLmqOK9jaRq4wGVQd6oFYBYO15dNjrB2Cx/IohDf+kcvBhZvbDk5jb07Or9a3DTbZzpwKKSU8zMyPjL0GUipcBzXLalJv02AvnNCHFG81AbYw==",
+	"version": "0.13.3"
 }
