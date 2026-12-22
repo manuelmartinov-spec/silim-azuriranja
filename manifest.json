@@ -1,23 +1,24 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 48,
+	"build": 49,
 	"files": {
 		"android": {
-			"file": "silim-48-android.bin",
-			"sha256": "97c36bb2cfb2a774666212373f2b5ded2dd0106f04518e360b3b889f84fb4a35",
-			"size": 13794784
+			"file": "silim-49-android.bin",
+			"sha256": "a33d555482b731caf2b9b4ece38fb534d1823f01cc303fff6b0653c1166541b5",
+			"size": 17405312
 		},
 		"windows": {
-			"file": "silim-48-windows.bin",
-			"sha256": "0d128c4bb36075a7d4ac028858f399db88829eef72a21470d2eedd4422db129d",
-			"size": 13794784
+			"file": "silim-49-windows.bin",
+			"sha256": "8ad17907179fb050c20603cf302811ac3100011f9fd3548bc727722987632bf6",
+			"size": 17405312
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"T701 is in."
+		"People live in Withymere (T301) (pause, WITHYMERE): the broad man and a townswoman talk on the square, the friar walks by the fountain, Father Anselm stands at the church door, Old Piers sways by the alehouse, and Gran Hester waits at her house in the west.",
+		"They notice you. They look at you when you come near, and stop when you stand in their way."
 	],
-	"sig": "pGz5wwImCOqV8e6by3YuRje+fLxU7H6Pa/EpIS04FjethTN4QE5xROddDBrHx/CH4mtHqPVC6NFtQ2Tjs/PLgNbYaeHOiiRLbsrcwMg4tMYpB69oBE2BJ8r5aAljUiXpxDUcGpgqcIQ+D6qaRDvxZJafHd1ySIjpwILftkrLddXR10kaSx+d4PHa0FjkVw7zcJSnBWFGcCmPevvmnpiix6XP+XQ5WL19Tg3Ke+W2M1o0GdBCcMCKiwCGBBlw9V6gBp4euvT13ISvBeVc2dr/zsDBpxsLCFRdNAc3m2nGwD3VbwdciEhkpVYXGCnAflp+zTjex9CP1sDb+u5sPpY61w==",
-	"version": "0.20.0"
+	"sig": "I8VRuV5ZDRMBQ/XJ168FlomGpFomaHf8j5yvj+EXYlDlBS5pXFfTfywcLFrLReU29uzqbBYHwzLSO1r5NtPDd6KsLi+FezFqW84WxsbPkq0aDNDPSNsXbeb3ib6Q93o6KMy5RoOxeSdyPkqJlDBm3bAV8RW+MRedtXNbOuE7ieO56LYDotDbyosiwtc3Lv3IsCqmxYNGnYUbYAm9CsGMzXQIiTjLcPeZpOyyCjjJuidxRI+JzplKm/a/DLjKHETGxg56PcOFB7K4EmAyYqvGvsODXljTjJ+DZSMljjUQ0tH/MXNv8aN4tyigPP4bgVn9TU0ZneywJQ/28ouMVHT1ww==",
+	"version": "0.20.1"
 }
