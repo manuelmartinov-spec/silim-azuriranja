@@ -1,23 +1,27 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 45,
+	"build": 46,
 	"files": {
 		"android": {
-			"file": "silim-45-android.bin",
-			"sha256": "5b6c60a6168993dd7181d5bb5d444f8e81f3215b0c4de2234bcc1dbf6729f550",
-			"size": 10919120
+			"file": "silim-46-android.bin",
+			"sha256": "550b194c8ddfd61b7c42392155023a30e8e0aee0c31f4aa44eebcdfe05cf0e59",
+			"size": 13726736
 		},
 		"windows": {
-			"file": "silim-45-windows.bin",
-			"sha256": "8ad322e05c8634621143db130fdde5b236baf694c0087a2eed940fcc27afee32",
-			"size": 10919120
+			"file": "silim-46-windows.bin",
+			"sha256": "d26ad2e663fbf6befb8b2db9f6018efb75045061eb2b8dc8b75fbbd413365ce9",
+			"size": 13726736
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"T112 is in."
+		"The game is not silent any more (T102). In every fight, in the mill and outside: swing, hit, dash, bite, traps and the change into the beast.",
+		"Music at night, in the village and in Withymere: one crooked little tune on a hurdy-gurdy. The player nods off halfway through.",
+		"In Withymere (pause, WITHYMERE) you hear your steps on cobbles, lawn and wooden piers, the lake, the fires, the church bell far off, and by night an owl and a loose shutter.",
+		"The menus sound like wood and paper.",
+		"SOUND in the pause menu: four sliders for all, sounds, nature and music. A phone that shows another app is silent."
 	],
-	"sig": "v3y+IRaNJjc4OQBUB5mB8jwLyGKrLMh+jvrdF3gaivu4qFrJVG+YWrwxQvM2YV/Z8kV+cwVpu/R+mY7rsjWCpuuNKbn0EhrvXbAbt9VWV+4IoZNaUZSQSLQoB3OesyQp7AiRaFsRcI+VgaP5ryaTgVQvkJ+9Zc34KYvGH26SzkZIPqflRlv8p9Vrad35mwJTZEQDuQ3JAv3qpAvZgBWYLxP3kmXqB8+6sn/Me06NtTa7AOSa196HpgKyCiivX6TrtvvzUjVTNptbn4+lFbbrnyRZU93P341kD0SV3rbQvAug75oJeICK2MDq5FeNL6eLd78olKD1NApaxA9RG4jJnA==",
-	"version": "0.18.0"
+	"sig": "cUobpUFNAhsu5IPvyHVVdPhs9yTzMxt5yYXfu+ENMRUvfsFjrOKixKldqunI5dmeSUwtVwUfyP6n1Fm7Xo9gNIZW2cLEuIDsWnSTCb0Yi7eG0cNFuHu9ABTRs40A+g0VBBQ0ovUFNl5eINAiEW5EnWWDwdfmBhjmTDG1dTzx5iQ3nZYrBW/zSl1/1XVYfa3tfpcTjmS7Vp1t+kOPgzAurNahEuBdxaDrNWK/8AVQ6xG+laoxLGKNRxmxHQF3NlSatfVlaYLpx73/JwnPitsVWTrfIdZ3idv9ZLMv+5Q7frpUWMA4PT2jHN8zydtHVE1lfqQ9CuZcWx9KbFm1bdzlZA==",
+	"version": "0.18.1"
 }
