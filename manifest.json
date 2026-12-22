@@ -1,28 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 43,
+	"build": 44,
 	"files": {
 		"android": {
-			"file": "silim-43-android.bin",
-			"sha256": "f4c43fa66ee8b19081fa72982005c970c5384bbf3e058ea667e889371501b7da",
-			"size": 7683280
+			"file": "silim-44-android.bin",
+			"sha256": "5a3f451e4ca6eb7323a9cf17771010bdb2c347b9316ffb2f5a04037e5747a0ea",
+			"size": 7682608
 		},
 		"windows": {
-			"file": "silim-43-windows.bin",
-			"sha256": "bccb66046c649dee05ae989242d4e6f51f89bb6c98ced7fcd30058307e5b3800",
-			"size": 7683280
+			"file": "silim-44-windows.bin",
+			"sha256": "53ad3c27161647d8bf691dbd8bd98ffaf3d0079eb31df402405c63d8e222cf7e",
+			"size": 7682608
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The storybook town (T099): all of Withymere in 3D, drawn like a picture book: church, market, fountain, shops, houses, wall and brook, by day and by night. Pause and choose STORYBOOK TOWN.",
-		"The square and the North Street are finished: shops with their goods, crooked beams, loose tiles and stones, warm light and cool shade, and a bold line round every house. The other streets still have a simpler look and follow one by one.",
-		"The town lives: laundry, flags and signs move in the wind, chimneys smoke, fountains run, leaves blow about.",
-		"Windows open: people lean out, shake a cloth, or empty a bucket of water into the street. By night somebody may look out of a lit window.",
-		"Turn the view with Q and E or the right mouse button. C goes closer, N makes it night.",
-		"Thatched roofs have a closed, thick edge now, without gaps (T101)."
+		"There is one Withymere now (T116): the button WITHYMERE in the pause menu (G on a keyboard) opens your town, on the phone and on the PC. The buttons for the grey town and the look test are gone."
 	],
-	"sig": "vXskFkjdyv4JQuehjhyOMllD/yMSpKA6pgGE42/w34DmIld+gkGve4VADq3nylurbdHP9yWvNKt6YwmLYVlduBFjHuf7hnqLob4T0SiHV2eHFlSoR2arwm4a8LAQXq172pcXalRRTu7DH1fVhAI45ConaZ48NxoLMQrsHubGh91UFRhql6JCn+/GlsSP+uSDsMEiQApFNGfH0ytgDr3bABOkgFYf0Ma4uLxN7MiasrkZdb/OuAgjxaI8LU57nNpYL1GABEmCgTnxi11TBzJACt23KW1QpCPOYfjHZf7xFcMKz80a5npoYxcnHoZp8uOZttIgC9lFELVEIJdpyAgdcA==",
-	"version": "0.17.4"
+	"sig": "kJgOcHZ6Vts8d8XsbGdqeS0ryLgCXq19EWeYYJo8dLVwBGDCoXsIfHNWkbulog8QgJyRCpfFyldYPLrJn2JqahtCieFZhoby2AQ9fBn3yEHnvW4uZ9V2q8rM4hcxiOfblbiglSmCE8Dg/GCcp2ob0QIx0OnAHtw4KDuzzgzPdrnd1aUmhOTAaGR6J2t2vHQLWqt6jUpeUDF7cgz4t7YzRbAQP0VDX+bFbjdFbRjE0k8cl78o12CTTeFGukZGnAh8aapkVM2B+wS/8+8g9rLGlQX3kXqltezmt+D/SkkOtRT3NquBAzlDZaDFWmDB8kExy+eyRa4znffsPJcuhax2xg==",
+	"version": "0.17.5"
 }
