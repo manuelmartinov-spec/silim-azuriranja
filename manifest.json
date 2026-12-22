@@ -1,26 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 47,
+	"build": 48,
 	"files": {
 		"android": {
-			"file": "silim-47-android.bin",
-			"sha256": "77f62f2ad48d7be0d192eb44fcf3a53d2689a00513a7634faf3e81fc1fe3c18a",
-			"size": 13789424
+			"file": "silim-48-android.bin",
+			"sha256": "97c36bb2cfb2a774666212373f2b5ded2dd0106f04518e360b3b889f84fb4a35",
+			"size": 13794784
 		},
 		"windows": {
-			"file": "silim-47-windows.bin",
-			"sha256": "701250f708657e090165b1ff3f12fe533f3a82da12bd257ffe4aac02788b9251",
-			"size": 13789424
+			"file": "silim-48-windows.bin",
+			"sha256": "0d128c4bb36075a7d4ac028858f399db88829eef72a21470d2eedd4422db129d",
+			"size": 13794784
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The first room under the mill is new (T109): the Grinding Floor, drawn like Withymere. You see it in every night that goes into the mill, as soon as you go down.",
-		"Two millstones instead of posts, the big wheel that still turns, a workbench, flour sacks, an open trapdoor, flour on the boards with footprints in it, one lantern, and the moon through the gaps in the wall.",
-		"The fight is the same, with the same creatures and traps; they are easier to see now. Whoever stands behind a millstone shows through it.",
-		"ROOMS: NEW / OLD in the pause menu (not online) shows the old room again. The other rooms are still the old ones; they follow one by one."
+		"T701 is in."
 	],
-	"sig": "E75aeVSEK17ChY1IiqV7Q5jULN91Qrq2xQ+qk0TJ7PxpH5Npe4ZGJjhMyVtDn1MuXfpwUpDjNE4DX/PhKQab+tGPevzN0jxX5gmGhQNoWdufhUN/stBKqaNo+zQCGil8XOnLdPqXCGkA86eDjBKTy4+UBYJCq5HkbFNBE16Xl+q8FLpUkuUE9sRLwWvgX/WNKHa5CAViL+gJ5uLnPVxzwkFqWrYEvg3pHhDwbuB4+fjz48nE8eW3v82r4LgOrpEBQI27poa/fw20TVN4RTxcq0U1+A500XJB211W7thXxw735uIduN7e546+RzllJOzQlGGXItDqkxdh4JPGxffelw==",
-	"version": "0.19.0"
+	"sig": "pGz5wwImCOqV8e6by3YuRje+fLxU7H6Pa/EpIS04FjethTN4QE5xROddDBrHx/CH4mtHqPVC6NFtQ2Tjs/PLgNbYaeHOiiRLbsrcwMg4tMYpB69oBE2BJ8r5aAljUiXpxDUcGpgqcIQ+D6qaRDvxZJafHd1ySIjpwILftkrLddXR10kaSx+d4PHa0FjkVw7zcJSnBWFGcCmPevvmnpiix6XP+XQ5WL19Tg3Ke+W2M1o0GdBCcMCKiwCGBBlw9V6gBp4euvT13ISvBeVc2dr/zsDBpxsLCFRdNAc3m2nGwD3VbwdciEhkpVYXGCnAflp+zTjex9CP1sDb+u5sPpY61w==",
+	"version": "0.20.0"
 }
