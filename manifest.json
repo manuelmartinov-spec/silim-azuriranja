@@ -1,23 +1,26 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 34,
+	"build": 35,
 	"files": {
 		"android": {
-			"file": "silim-34-android.bin",
-			"sha256": "94a3b7b6c82b7386d15250fb34a9f6eb7d4bcd72fa1fa40131a677632cb9544e",
-			"size": 9894608
+			"file": "silim-35-android.bin",
+			"sha256": "89db869f9cd673fddc47939dbddb1d14507790e78dc9e19045618662429441ce",
+			"size": 10688032
 		},
 		"windows": {
-			"file": "silim-34-windows.bin",
-			"sha256": "f639a3e9ec99e39a337adb81724ccc327ac6a6d3f5425679fefdecf6d4f461b9",
-			"size": 9894608
+			"file": "silim-35-windows.bin",
+			"sha256": "47c83e9e00d2fcfa787c07784d5d0870c6e970d8bbb1705dc0445771c79660c9",
+			"size": 10688032
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Every stone its own (T097): walls, towers, arches, quay and streets of new Withymere are laid from stones of different size, shape and colour."
+		"The young man is made again (T096): a new face, hair, hands and clothes after his drawing. See him in the TOWN LOOK TEST or NEW WITHYMERE.",
+		"He walks, runs and dashes without jerks, takes stairs step by step, and strikes two different blows with the hatchet.",
+		"He looks about when he stands, and really blinks. By night the lanterns light him more warmly.",
+		"He has only about a third of the triangles he had, which is easier on phones."
 	],
-	"sig": "LrZO2VjeSyp3hhANXrbMjrCNNpOOM6dMOBmp7R9BVyYoWo3Vo3yNhC/ETnv7Ol5aqarX7xIRheiW8xLgLH2UarFKzDUxyrs406derMqLQIB7DSFsDtba7FnwzcQVqI2VLSwaphctOQsUqxX5DXs0I4RGY37t7TKwIJdspHb0fKyFfTdF8anTnOSK3g/zpBwPQ5uaaB0V/ptMNh7YALYnPKBF2KPQkXuI4Fk0haBmrEXv7TYRCX+sD+SccToWWNsfxceL2U11MowNcR3BIebA5oOwyvSAruslZW8IzlXkR67k7AxKdpMT2gR79WQlxJZhHgEdToIPsn/3xzFoNuA1gw==",
-	"version": "0.15.5"
+	"sig": "W+u3e9+LgzvvexE942atvy2WQkMSZRw8iCFDaHYg5kTqf4RKJBttKSzZKVpvH51PgtESlvOCpOcZhYsIiUizq5xGlGIeClpb873YPc5Oe7dlLCw2/MJovGCVNsL+91pUX7pzMJ1YKQ7fDbKRoSH06s7d2Kxkx250e+r6o7xYYkWSWM46duGGdmniPQBQzRNyVrfxz7Y0zO+7muQlUHMxgZHF5McHXhtk0X+PfRRpyGisACX1G4G2zgszVQaLQkgieeBGWNDCDMMMlvHx6JmZ6OT6XVzhs1bWpXpFAnzFYHzKqfOnXm8AgS+IhMGgRj5n90Sf1K24+DRGMYDuJA4knw==",
+	"version": "0.15.6"
 }
