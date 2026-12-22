@@ -1,23 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 44,
+	"build": 45,
 	"files": {
 		"android": {
-			"file": "silim-44-android.bin",
-			"sha256": "5a3f451e4ca6eb7323a9cf17771010bdb2c347b9316ffb2f5a04037e5747a0ea",
-			"size": 7682608
+			"file": "silim-45-android.bin",
+			"sha256": "5b6c60a6168993dd7181d5bb5d444f8e81f3215b0c4de2234bcc1dbf6729f550",
+			"size": 10919120
 		},
 		"windows": {
-			"file": "silim-44-windows.bin",
-			"sha256": "53ad3c27161647d8bf691dbd8bd98ffaf3d0079eb31df402405c63d8e222cf7e",
-			"size": 7682608
+			"file": "silim-45-windows.bin",
+			"sha256": "8ad322e05c8634621143db130fdde5b236baf694c0087a2eed940fcc27afee32",
+			"size": 10919120
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"There is one Withymere now (T116): the button WITHYMERE in the pause menu (G on a keyboard) opens your town, on the phone and on the PC. The buttons for the grey town and the look test are gone."
+		"T112 is in."
 	],
-	"sig": "kJgOcHZ6Vts8d8XsbGdqeS0ryLgCXq19EWeYYJo8dLVwBGDCoXsIfHNWkbulog8QgJyRCpfFyldYPLrJn2JqahtCieFZhoby2AQ9fBn3yEHnvW4uZ9V2q8rM4hcxiOfblbiglSmCE8Dg/GCcp2ob0QIx0OnAHtw4KDuzzgzPdrnd1aUmhOTAaGR6J2t2vHQLWqt6jUpeUDF7cgz4t7YzRbAQP0VDX+bFbjdFbRjE0k8cl78o12CTTeFGukZGnAh8aapkVM2B+wS/8+8g9rLGlQX3kXqltezmt+D/SkkOtRT3NquBAzlDZaDFWmDB8kExy+eyRa4znffsPJcuhax2xg==",
-	"version": "0.17.5"
+	"sig": "v3y+IRaNJjc4OQBUB5mB8jwLyGKrLMh+jvrdF3gaivu4qFrJVG+YWrwxQvM2YV/Z8kV+cwVpu/R+mY7rsjWCpuuNKbn0EhrvXbAbt9VWV+4IoZNaUZSQSLQoB3OesyQp7AiRaFsRcI+VgaP5ryaTgVQvkJ+9Zc34KYvGH26SzkZIPqflRlv8p9Vrad35mwJTZEQDuQ3JAv3qpAvZgBWYLxP3kmXqB8+6sn/Me06NtTa7AOSa196HpgKyCiivX6TrtvvzUjVTNptbn4+lFbbrnyRZU93P341kD0SV3rbQvAug75oJeICK2MDq5FeNL6eLd78olKD1NApaxA9RG4jJnA==",
+	"version": "0.18.0"
 }
