@@ -1,23 +1,26 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 40,
+	"build": 41,
 	"files": {
 		"android": {
-			"file": "silim-40-android.bin",
-			"sha256": "b5d56d6e96a251e34ce42376bae5f227d841643c4d4dba5d16245524eabc77c9",
-			"size": 6477264
+			"file": "silim-41-android.bin",
+			"sha256": "95767c905e95af22e6f5856737af97741027fa08a364bf8f8f6343bf0337accb",
+			"size": 6137008
 		},
 		"windows": {
-			"file": "silim-40-windows.bin",
-			"sha256": "b7b31b7ee470eecb46bd60e274016c82fa24ee5f2c97af411db3c7796a57acf9",
-			"size": 6477264
+			"file": "silim-41-windows.bin",
+			"sha256": "0fb803d489ecab7265f9c10613d3ec968400cb71088ccccfa4516770dd977370",
+			"size": 6137008
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"T104 is in."
+		"He changes on the gear screen as soon as you press PUT IT ON, and is in his own things again when you take it off. All eight garments, all six weapons and the charm, also while you turn him.",
+		"The granddaughter stands there herself, on the gear screen and at \"Who goes out tonight?\", no longer as a drawing. She wears the same things. Both show what you had on last night.",
+		"In the 3D town (pause menu, WITHYMERE) he walks about in what he wears.",
+		"The pictures of the hood, the coat, the shroud, the hose and the shoes have the colours he really wears."
 	],
-	"sig": "d8uYeOYXwbe9mNYdXay5eXaRlbRdngYP9QYMEEoKelwJ2VftQRh3+D2O4sPB7mHB1u+9ofYak6SLl9hCUrO5bW1lkDBVy2FFQX4PDCIHOuvtStZ9kww8pJ8PH32pCNCHEBqm0VaiEP3sRi8ubBIpUmzG++KopETqfx+BCKrnIxCovF7xmNw33li5/rBCysLzXV4xj6nUW52fBJGcH8+Fa8DJMhw5JsHnCc0CQHeof5CRroBsCtgNnBX+2WEvXQdwrtj+7IL+KU7UIOhb1K/rzhJ3VqUByyflt7cSROtPO6aLBWai09FOFaMr+feGxOFVw/gXafv5hZ6uAmn8lwOh9A==",
-	"version": "0.17.1"
+	"sig": "OV3f7hMo0rPgvayVGNZZpJbhJDtQ01Jl+l21gjn117+TXOgViQ6RCifZ568uQqEboqDR8UiR4TaVjLfXk+jyJG5fwnDI+QDmx624MjACX0yZnHgquUAcOKPDHR7ucebtIRKX889WgQTkeevUScjB4dsXMEP2afJCt2ZU1FsLW8Wrws4Mint4xpvA3YepHw4fs3pKMUEBHQM/jYikz6a2LzqkfFK+mNKEr8hnB8SjVk3WiueUm2YFFPyjhvQjK/OEoPX9an3nQpD5PCfo6FMyyiidxk5UiSHlN1iBMyWhwxHx5LzTXVISHaaO6PvURoWzHZDaC/kDJXbuLu4AA9FndA==",
+	"version": "0.17.2"
 }
