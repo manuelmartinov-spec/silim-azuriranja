@@ -1,26 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 41,
+	"build": 42,
 	"files": {
 		"android": {
-			"file": "silim-41-android.bin",
-			"sha256": "95767c905e95af22e6f5856737af97741027fa08a364bf8f8f6343bf0337accb",
-			"size": 6137008
+			"file": "silim-42-android.bin",
+			"sha256": "65c7500def8c3d457aa095ef745521da68c9b6fb9483be1e1c631f4eec776356",
+			"size": 6137088
 		},
 		"windows": {
-			"file": "silim-41-windows.bin",
-			"sha256": "0fb803d489ecab7265f9c10613d3ec968400cb71088ccccfa4516770dd977370",
-			"size": 6137008
+			"file": "silim-42-windows.bin",
+			"sha256": "e26d533aa0b2abd21e49afa48939220d864347451dda63f2990dc87db925b1b1",
+			"size": 6137088
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"He changes on the gear screen as soon as you press PUT IT ON, and is in his own things again when you take it off. All eight garments, all six weapons and the charm, also while you turn him.",
-		"The granddaughter stands there herself, on the gear screen and at \"Who goes out tonight?\", no longer as a drawing. She wears the same things. Both show what you had on last night.",
-		"In the 3D town (pause menu, WITHYMERE) he walks about in what he wears.",
-		"The pictures of the hood, the coat, the shroud, the hose and the shoes have the colours he really wears."
+		"Try it on first (T110): on the gear screen he puts on whatever garment you look at, so you see it before you decide. Only PUT IT ON keeps it; look elsewhere or close the screen, and it is gone again."
 	],
-	"sig": "OV3f7hMo0rPgvayVGNZZpJbhJDtQ01Jl+l21gjn117+TXOgViQ6RCifZ568uQqEboqDR8UiR4TaVjLfXk+jyJG5fwnDI+QDmx624MjACX0yZnHgquUAcOKPDHR7ucebtIRKX889WgQTkeevUScjB4dsXMEP2afJCt2ZU1FsLW8Wrws4Mint4xpvA3YepHw4fs3pKMUEBHQM/jYikz6a2LzqkfFK+mNKEr8hnB8SjVk3WiueUm2YFFPyjhvQjK/OEoPX9an3nQpD5PCfo6FMyyiidxk5UiSHlN1iBMyWhwxHx5LzTXVISHaaO6PvURoWzHZDaC/kDJXbuLu4AA9FndA==",
-	"version": "0.17.2"
+	"sig": "iMwVd7/+7ck9Ym5eszuqD452Bct5eyXntzmprp+rP9lcbta1n6qnYyU+/OuXZu14lrbayc4RPfA6bS9tVJB5L2bhHWvmGn4xNNq8jWuFhdlNpDSJT/1bIyDDyoPGh7RV+b0LVi4unMUj15G9JSTXOaFT1l7F3Qx8HbAUOq6gTRnlgCGQpEXkyfE1PmPujKItpAcMNhSVJ7FVPl72jac4ILQA9EsNgVP0htiRL0f3UgqxLlnJUii5OBAkCBqMmToJ2RXC7cJNgpSDxzqqQN6XvC4wU/MOPcFWr5lRj3MdQ5TGK1olVTu+hn+PFEdSoegqBMt5r2ExkLjuksw58sBIpg==",
+	"version": "0.17.3"
 }
