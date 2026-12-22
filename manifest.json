@@ -1,28 +1,25 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 36,
+	"build": 37,
 	"files": {
 		"android": {
-			"file": "silim-36-android.bin",
-			"sha256": "6027fc690263c006991e6f3e4f8d3c4063608e238fb5edc0e3da1f968b8108c2",
-			"size": 10722416
+			"file": "silim-37-android.bin",
+			"sha256": "624f886b94aacfb1198f33c1f22840841cd8b6a8e700c125dfd289fc59a52667",
+			"size": 3284640
 		},
 		"windows": {
-			"file": "silim-36-windows.bin",
-			"sha256": "18c1b26e648e208b62d8f671edbfe93df189c10b15f04e42b770dc6c7b7bd8e4",
-			"size": 10722416
+			"file": "silim-37-windows.bin",
+			"sha256": "2d64ee02be9a914137cecd2e97cee99a564bc431af7190089b20176d0ee5600d",
+			"size": 3284640
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Living light in new Withymere (T100): morning, day, dusk and night, going over softly. The NIGHT button steps through them.",
-		"Lanterns and the guards' fire flicker, each in its own time. Windows throw light on the street, light up one by one at dusk and go out late at night. Now and then somebody walks past behind the glass.",
-		"The moon stands over the gate and draws the edges of the roofs. Lights and moon lie on the lake as trembling streaks.",
-		"Sun rays under the gate in the morning and at dusk, mist on the lake, fireflies at the bushes, moths round the lanterns.",
-		"The young man takes the colour of the light he stands in.",
-		"LIGHT EFFECTS: LESS, in the same row, if your phone gets warm."
+		"Clean-up (T105): updates are only a third of the size: our own papers and map pictures were packed into every one of them, and are not any more.",
+		"The test buttons VILLAGE, VIEW and GROUND are gone from the pause menu. TOWN LOOK TEST and NEW WITHYMERE stay.",
+		"Code that nothing used is out. Nothing in the game itself changes."
 	],
-	"sig": "UvRgTYe01XtILzSD5x+po7onTMilswWlXkozuVkXyDZ17/BF3UIrwKC26p7FJgvn8LQ7YMNa94NoFaRfmtPxWGSYCipUw/uBtoOzzG9otON6kQfV9xc9VQXE0HAGveAMweKg1408cKZemYhKWROJCCth4gFNXRat+JoLeirkid4pQkIJrb4y2xSrkT5mW1E4ZwTCcX9f4pKXRjHtzY4cby3V0DaJHYA1LdSkcx4JwoEyU+ZIQa/22w5kifC1oWmuFUO8RRWSLcfdzcRykBzyx8HgCJQF+lGN4y12pU04fRYAnl3vUzO1P+ViWhES2wc0t1rV9L6MgHUd+CRQycAB8g==",
-	"version": "0.15.7"
+	"sig": "we8DkVDfne1HIIj73w7xp2btG4FvbtJhTvDEScIfK3OcOkfeKuAbN3p9bBOX8o4Dg3a42JNqUXGiV/j+hr0bc4f8H5l8M7H7/M7x4v0EQpJCV4sSEKSQyir/YMuyUbrHWQWeFEHcf0CNInglDYytB/350M7WaZPmNzayD7u07BYj2bW6p1eC8kot7L8OUEK4uVu4b7dOmWHxKpRSNIiVcxhli1cjriYWEVr1+GAHj9NLqnZ510y/XiAozd8sGYJw6Ir4hDhJUXZ4lt1SvUlAoNTLwBUErTbVSBxqgZ8W2ZHrIYBobodAzR17Qoi/P+j8629xrWSshV4YDKcs9P1reQ==",
+	"version": "0.15.8"
 }
