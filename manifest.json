@@ -1,25 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 37,
+	"build": 38,
 	"files": {
 		"android": {
-			"file": "silim-37-android.bin",
-			"sha256": "624f886b94aacfb1198f33c1f22840841cd8b6a8e700c125dfd289fc59a52667",
-			"size": 3284640
+			"file": "silim-38-android.bin",
+			"sha256": "b7aeffcb2d5481505354edb254bead9298036a6b88067b7d09d563eb43524c7d",
+			"size": 4671968
 		},
 		"windows": {
-			"file": "silim-37-windows.bin",
-			"sha256": "2d64ee02be9a914137cecd2e97cee99a564bc431af7190089b20176d0ee5600d",
-			"size": 3284640
+			"file": "silim-38-windows.bin",
+			"sha256": "456274597e0abb193ea91527bdef23c007c4e3b57572c5202d1f2f714b2517e0",
+			"size": 4671968
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Clean-up (T105): updates are only a third of the size: our own papers and map pictures were packed into every one of them, and are not any more.",
-		"The test buttons VILLAGE, VIEW and GROUND are gone from the pause menu. TOWN LOOK TEST and NEW WITHYMERE stay.",
-		"Code that nothing used is out. Nothing in the game itself changes."
+		"Gran's satchel and the gear screen (T103): press TAB or I, BACK on a controller, or GEAR on the phone. Four pages: GEAR, SATCHEL, POWERS, PROOF.",
+		"The young man stands in the middle in candle light. Turn him with a finger, and look at a thing to see what it would change before you put it on.",
+		"Eight clothes to find: from hard rooms, from the shop, and from a boss who lies down for the first time. At most one a night. They are yours for good, also when you die.",
+		"Six small things for the satchel: Gran's Bread, Old Blood, a Smoke Pot, a Crying Doll, a Pitch Flask and a Spare Tooth. A few in a night; at dawn the satchel is empty.",
+		"Two quick places: use a thing in a fight with one button (1 and 2, the sticks pressed in, or two small buttons on the phone). A full satchel asks you what stays there.",
+		"The panel under your health is shorter: powers and parts moved to the gear screen. On a controller the test panel moved from BACK to the extra button."
 	],
-	"sig": "we8DkVDfne1HIIj73w7xp2btG4FvbtJhTvDEScIfK3OcOkfeKuAbN3p9bBOX8o4Dg3a42JNqUXGiV/j+hr0bc4f8H5l8M7H7/M7x4v0EQpJCV4sSEKSQyir/YMuyUbrHWQWeFEHcf0CNInglDYytB/350M7WaZPmNzayD7u07BYj2bW6p1eC8kot7L8OUEK4uVu4b7dOmWHxKpRSNIiVcxhli1cjriYWEVr1+GAHj9NLqnZ510y/XiAozd8sGYJw6Ir4hDhJUXZ4lt1SvUlAoNTLwBUErTbVSBxqgZ8W2ZHrIYBobodAzR17Qoi/P+j8629xrWSshV4YDKcs9P1reQ==",
-	"version": "0.15.8"
+	"sig": "KjUTVfp+McF3O8VMjc7K6RCFrXkrIpHs/twXHm3gnorXcSaFw7EBKXWzN+W6/8WqBKZCdV+Dw0MmaL49wEy3oL2q0CN5ymqkByIkPe3s1zJWWRH5Zk2KswS4N2HJXcIJzEidgR0huJON1jkFMlXPvOzvXUwuzd93OcGu5o6IljWWdyeQBAA1RN6e92nnerYqZ2tL4W5znbbgEjQwpjsiLs77WgAyvnLI2ApcBNo4drKSeQ+yFUphmNhXMIcdIZb0cz5QCCa/5kzT+z3cmaHrnQQscnfbsMF5u4RBqYRunJ9vwMXXK078P85v6OWsp2w8jOmuX8YNWmTTvLQDXYYnkg==",
+	"version": "0.16.0"
 }
