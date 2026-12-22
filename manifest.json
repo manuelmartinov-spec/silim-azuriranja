@@ -1,28 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 39,
+	"build": 40,
 	"files": {
 		"android": {
-			"file": "silim-39-android.bin",
-			"sha256": "86375c7f3666cfc08936f383561e8fe430206a70e3c3bfac6327b226fdab82e0",
-			"size": 4688704
+			"file": "silim-40-android.bin",
+			"sha256": "b5d56d6e96a251e34ce42376bae5f227d841643c4d4dba5d16245524eabc77c9",
+			"size": 6477264
 		},
 		"windows": {
-			"file": "silim-39-windows.bin",
-			"sha256": "6f33596edb8fd4169d5a2b02da519d2a733309d7a610bda5d32c45be051271d2",
-			"size": 4688704
+			"file": "silim-40-windows.bin",
+			"sha256": "b7b31b7ee470eecb46bd60e274016c82fa24ee5f2c97af411db3c7796a57acf9",
+			"size": 6477264
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"One look for the whole game (T108): every screen now looks like the gear screen: dark iron, thin frames, candle light, and pictures instead of words.",
-		"While you play: a new panel with your weapon, your other form, health, blood, hunger and dash. The buttons on the phone show your weapon and your claws.",
-		"Pause on the PC is a real menu: click it, or use the arrows or a controller. What to do now stands beside it, with all keys (or the controller's buttons, if you hold one).",
-		"\"Who goes out tonight?\" shows the two grandchildren themselves instead of stick figures.",
-		"The cards for parts, powers and blood have pictures. The end of a night shows what you had on you.",
-		"Playing online and the tuning panel have the same look."
+		"T104 is in."
 	],
-	"sig": "Lh0PTZGY+VcITxb+BVLcTCY0kXa9fju1GbLo/AzF86QBgjHYwwQFeRId1gEG1huvcuSj03OJTtipfwNaWSI/2UeaCdyMQml+DTF+1ry1orJVLauO8ffm64X4Z2gWA1H/QB8/Ukcf2GLW+k4oLjinw9B6cU0bHT7oFmMwrcroylNDKQcAv/t8YiqXOb1qLL+1Okqq3ZLnje53NB1W0h8itSbsqFhuAv3WShUyWjVKnShVwBiflCXyWpBQ9sp9d43qTtuB+dbkOHE58X4Bb+hH/BdAla7S6HwktaK4QimAd1HD+rSKnnuw6EApT5Jc0EMkAxAJmR9kJgcjhTengZm+Lg==",
-	"version": "0.17.0"
+	"sig": "d8uYeOYXwbe9mNYdXay5eXaRlbRdngYP9QYMEEoKelwJ2VftQRh3+D2O4sPB7mHB1u+9ofYak6SLl9hCUrO5bW1lkDBVy2FFQX4PDCIHOuvtStZ9kww8pJ8PH32pCNCHEBqm0VaiEP3sRi8ubBIpUmzG++KopETqfx+BCKrnIxCovF7xmNw33li5/rBCysLzXV4xj6nUW52fBJGcH8+Fa8DJMhw5JsHnCc0CQHeof5CRroBsCtgNnBX+2WEvXQdwrtj+7IL+KU7UIOhb1K/rzhJ3VqUByyflt7cSROtPO6aLBWai09FOFaMr+feGxOFVw/gXafv5hZ6uAmn8lwOh9A==",
+	"version": "0.17.1"
 }
