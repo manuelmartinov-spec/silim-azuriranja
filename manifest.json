@@ -1,27 +1,26 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 46,
+	"build": 47,
 	"files": {
 		"android": {
-			"file": "silim-46-android.bin",
-			"sha256": "550b194c8ddfd61b7c42392155023a30e8e0aee0c31f4aa44eebcdfe05cf0e59",
-			"size": 13726736
+			"file": "silim-47-android.bin",
+			"sha256": "77f62f2ad48d7be0d192eb44fcf3a53d2689a00513a7634faf3e81fc1fe3c18a",
+			"size": 13789424
 		},
 		"windows": {
-			"file": "silim-46-windows.bin",
-			"sha256": "d26ad2e663fbf6befb8b2db9f6018efb75045061eb2b8dc8b75fbbd413365ce9",
-			"size": 13726736
+			"file": "silim-47-windows.bin",
+			"sha256": "701250f708657e090165b1ff3f12fe533f3a82da12bd257ffe4aac02788b9251",
+			"size": 13789424
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The game is not silent any more (T102). In every fight, in the mill and outside: swing, hit, dash, bite, traps and the change into the beast.",
-		"Music at night, in the village and in Withymere: one crooked little tune on a hurdy-gurdy. The player nods off halfway through.",
-		"In Withymere (pause, WITHYMERE) you hear your steps on cobbles, lawn and wooden piers, the lake, the fires, the church bell far off, and by night an owl and a loose shutter.",
-		"The menus sound like wood and paper.",
-		"SOUND in the pause menu: four sliders for all, sounds, nature and music. A phone that shows another app is silent."
+		"The first room under the mill is new (T109): the Grinding Floor, drawn like Withymere. You see it in every night that goes into the mill, as soon as you go down.",
+		"Two millstones instead of posts, the big wheel that still turns, a workbench, flour sacks, an open trapdoor, flour on the boards with footprints in it, one lantern, and the moon through the gaps in the wall.",
+		"The fight is the same, with the same creatures and traps; they are easier to see now. Whoever stands behind a millstone shows through it.",
+		"ROOMS: NEW / OLD in the pause menu (not online) shows the old room again. The other rooms are still the old ones; they follow one by one."
 	],
-	"sig": "cUobpUFNAhsu5IPvyHVVdPhs9yTzMxt5yYXfu+ENMRUvfsFjrOKixKldqunI5dmeSUwtVwUfyP6n1Fm7Xo9gNIZW2cLEuIDsWnSTCb0Yi7eG0cNFuHu9ABTRs40A+g0VBBQ0ovUFNl5eINAiEW5EnWWDwdfmBhjmTDG1dTzx5iQ3nZYrBW/zSl1/1XVYfa3tfpcTjmS7Vp1t+kOPgzAurNahEuBdxaDrNWK/8AVQ6xG+laoxLGKNRxmxHQF3NlSatfVlaYLpx73/JwnPitsVWTrfIdZ3idv9ZLMv+5Q7frpUWMA4PT2jHN8zydtHVE1lfqQ9CuZcWx9KbFm1bdzlZA==",
-	"version": "0.18.1"
+	"sig": "E75aeVSEK17ChY1IiqV7Q5jULN91Qrq2xQ+qk0TJ7PxpH5Npe4ZGJjhMyVtDn1MuXfpwUpDjNE4DX/PhKQab+tGPevzN0jxX5gmGhQNoWdufhUN/stBKqaNo+zQCGil8XOnLdPqXCGkA86eDjBKTy4+UBYJCq5HkbFNBE16Xl+q8FLpUkuUE9sRLwWvgX/WNKHa5CAViL+gJ5uLnPVxzwkFqWrYEvg3pHhDwbuB4+fjz48nE8eW3v82r4LgOrpEBQI27poa/fw20TVN4RTxcq0U1+A500XJB211W7thXxw735uIduN7e546+RzllJOzQlGGXItDqkxdh4JPGxffelw==",
+	"version": "0.19.0"
 }
