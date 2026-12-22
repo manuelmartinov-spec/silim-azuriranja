@@ -1,24 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 49,
+	"build": 50,
 	"files": {
 		"android": {
-			"file": "silim-49-android.bin",
-			"sha256": "a33d555482b731caf2b9b4ece38fb534d1823f01cc303fff6b0653c1166541b5",
-			"size": 17405312
+			"file": "silim-50-android.bin",
+			"sha256": "1a6da60c145cc72515686302656acc742c5c193e13d8e415deb66a5447ab90d7",
+			"size": 17568848
 		},
 		"windows": {
-			"file": "silim-49-windows.bin",
-			"sha256": "8ad17907179fb050c20603cf302811ac3100011f9fd3548bc727722987632bf6",
-			"size": 17405312
+			"file": "silim-50-windows.bin",
+			"sha256": "c21a9d63b6cce96e8befc8e375393b2246dd567f74f2ca7c0b310cc66a8d95de",
+			"size": 17568848
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"People live in Withymere (T301) (pause, WITHYMERE): the broad man and a townswoman talk on the square, the friar walks by the fountain, Father Anselm stands at the church door, Old Piers sways by the alehouse, and Gran Hester waits at her house in the west.",
-		"They notice you. They look at you when you come near, and stop when you stand in their way."
+		"Updates come again (T201): since the watermill went in, no update could be made. That is mended.",
+		"The third mill room is new (T703): the Millstone Room, drawn like the other two. You see it in the nights whose way leads through it.",
+		"One great stone in the middle with a second one upright on it, spare stones along the wall, and the footprints of somebody barefoot who goes round and round.",
+		"The swinging log hangs on two ropes in there and has worn a track into the boards: where the track is, it comes.",
+		"The new rooms get ready behind the start screen, so the first way down into the mill does not wait for that any more.",
+		"The second mill room is new (T702): the Granary, drawn like the Grinding Floor. You see it in the nights whose way leads through it; ROOMS: OLD in the pause menu shows the old one."
 	],
-	"sig": "I8VRuV5ZDRMBQ/XJ168FlomGpFomaHf8j5yvj+EXYlDlBS5pXFfTfywcLFrLReU29uzqbBYHwzLSO1r5NtPDd6KsLi+FezFqW84WxsbPkq0aDNDPSNsXbeb3ib6Q93o6KMy5RoOxeSdyPkqJlDBm3bAV8RW+MRedtXNbOuE7ieO56LYDotDbyosiwtc3Lv3IsCqmxYNGnYUbYAm9CsGMzXQIiTjLcPeZpOyyCjjJuidxRI+JzplKm/a/DLjKHETGxg56PcOFB7K4EmAyYqvGvsODXljTjJ+DZSMljjUQ0tH/MXNv8aN4tyigPP4bgVn9TU0ZneywJQ/28ouMVHT1ww==",
-	"version": "0.20.1"
+	"sig": "PXRvxt7APXxLifiUWVXgkWslBp6/GVJZXQgeeiOFNdh6ihwh47kyyd1GbWw/PVIERhMd0CTN4s3sEARRt8Noc9sqcnUAkVq0K8KZIk8G/I12HKfiDeca6SWBfyjsQWzbHl8OZRl6bPm+z78AMn2pjzgQtzQYA+KQLemvLmtr4INxZhEJrLUilwZNLNiMPJEuCivKBTIqNjRzv1VVA2FAqciUE2w22jo425et28Y7KSi0mOLu/B660P+c2yGmmd2+7lKSGFOueCAm2CUf/gNjgtgAkTQ8/nM9koUYR4xTb9gQi1yasCQwWyq4e1KbtSOq//ZbD8wisT9BuczWkcZxDQ==",
+	"version": "0.21.0"
 }
