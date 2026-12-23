@@ -1,28 +1,24 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 71,
+	"build": 72,
 	"files": {
 		"android": {
-			"file": "silim-71-android.bin",
-			"sha256": "4daeae78510d073ae8d0e9a5d80223ec0cff9c47f1b1eb892834d1f3c1e4271d",
-			"size": 49137264
+			"file": "silim-72-android.bin",
+			"sha256": "b2aae31bf4f2b6e464f2d1059d5845978abad71cb47015c27a474e6d4782d785",
+			"size": 49210160
 		},
 		"windows": {
-			"file": "silim-71-windows.bin",
-			"sha256": "22bc3c9eca300b4edc170343e3d79b82476ce0f86ca87d13a1e1b011487b125b",
-			"size": 49137264
+			"file": "silim-72-windows.bin",
+			"sha256": "d891a125338bdaf7b22ed3c616a9032ae06a843584f68a771fee16ee785cae39",
+			"size": 49210160
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"One font everywhere (T607). Every word in the game is in the medieval letters now: menus, item texts, buttons, numbers, the lines over a fight.",
-		"The number 1 got a proper hook, so 114 no longer reads like II4.",
-		"The drowned chapel (T212). From the quay outside the north gate a strip of old stones leads out into the lake. At its end a door stands in the water.",
-		"The lake took it sixty years ago, with the wedding. The table is still laid.",
-		"Its bell is down there somewhere. The rope is not slack.",
-		"Thistlewick, the other village (T211). The farm road goes on past the orchard, to fourteen houses round a green with a goose pond."
+		"T213 is in.",
+		"T214 is in."
 	],
-	"sig": "QNlY01SUOIhpg0EuA3QovwNIg12GH2mq4UYrT/Q0B0pPry7nEQhC2jdhiYpo/ws/sA2y1p+SQ/osb7T7WTfA2GvEuteiatzxfTse1FoWzrSylqMJItgcxnu6qv1D3XAnkJ7PYTKj37RuCY9qiwzX2MgSLpOeX9zGulw344UQLEsrKeCS4WdQVfNOERyndL+BkKMLS02UplRp6AqNgH4PjjjCa3jZEahc7PyZSX2v8zHMR9FbUIugP6M0cRom9y7jl1BZchQ7AwGMYl/gr6Orpscpr3EoB4sCZLQ/612vlX/SlGHmzdWyB8bBW03gJCqhpMKHg9qsLLenwMfNObVNxw==",
-	"version": "0.35.0"
+	"sig": "ZBsPmJNsm9SDwIZ+NccBo9m1rhXhZ554My7gJDqv5VLSjj1RCkkmn27UqleY9Jw/yb85FGY3ZSDLwetdz7AKt7Rc3JJbDNGLneMgHwGkQDRvi+bWq6MQtHrTZmqiHsQAjbQV9lC6Px9V9ixfgzqbKCj8EcsSHu11Bw9H7dou3tEgAvYDww0/Fn4H03jz4IQsLitZMJ+UkEPl/DU3opFSugtvBA7w2UIhILIidFsy5dPY16Gc7KVyzMgjVIn5PFPUkKemh4DTCzD5RZEyI8OzhwSgLNnX3iRrWlPoOhzAPMe/qo5zrdQ79WhXeXntoNW62e6iLrDE6fgN1qumZl+1WQ==",
+	"version": "0.35.1"
 }
