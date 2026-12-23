@@ -1,23 +1,26 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 61,
+	"build": 62,
 	"files": {
 		"android": {
-			"file": "silim-61-android.bin",
-			"sha256": "15724ff9d9a6f9fef5b8c2875334d6427442ec9c355ee9aadd3ed1a0281f8978",
-			"size": 21418640
+			"file": "silim-62-android.bin",
+			"sha256": "2dd6d3f667d77f72fef1702a339c20925c7656b9fb153b94bd72d9f49edff1c5",
+			"size": 41682896
 		},
 		"windows": {
-			"file": "silim-61-windows.bin",
-			"sha256": "6baa50592134ec30f39388e1dfbeb8b41e660c9338f27f387a13a6f92f93cda5",
-			"size": 21418640
+			"file": "silim-62-windows.bin",
+			"sha256": "0f1c480cdcf5f856e671c185a5c4f719d4b3588bbad73e22aee4b5b7253b5647",
+			"size": 41682896
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"T114 is in."
+		"Everybody lives in Withymere now (T303) (pause, WITHYMERE): 38 more people stand and work at their houses. No two look alike, and you can see from afar what each one does.",
+		"By the square and the shops: Tobin the miller, Margery, Mabel with her buns, Joan and Osric at the alehouse, Matilda, Old Bess with her herbs.",
+		"Hal hammers at the smithy, Ambrose at his coffins, Digby digs by the church. Rafe watches the barracks road, Jory sells apples in the south, Brom stands beyond the river.",
+		"Twelve people without a name live in the cottages."
 	],
-	"sig": "MQRzst7XF/+QdIZ+ZANdBhL1ep6HmvfcpqKOtK2yyYC3Gl5B/rUNRsZ8wGN7TMy4ZikEcG57QR+HEumzTyF2cMgjS3BLoTTik5VVQMgWvm2TxUOEBunx3v6e/+yo3u5cmqhVtvV9enCo8Q71p8Q4CHtmI7kYDGf6Z8BYRwtn6EesFhONmNCA9qmEG+PSa6u+Oka8sXgiMzomtmb2ohrsv4G+38Rvwxh8kvqN7FGaRPZV3ptfnCH0r2ErP/fcU0EGkcZ10VpfMaJk14OtP0SPn1fnVfvJDqY+T3hH8OK2HRL9kvvHK8MhtO6GC35KzSd5sthJETZLqw+eR9jx645dVw==",
-	"version": "0.29.0"
+	"sig": "LTJzucESipFTpVDKQjNrW/QH+DFlnFoT2RtYV6Av34cr8zVL62EQ8oAQQmHPadvvGtBJyzw6ff4pULs6mVxBMX6S9Xpkp6100yz4eVTEyaAEpBDJYEuRp23Pc+qmtI85mzSrTpXaGqakjvjcnnGzLhxuQQx2s/SJESWOufLbOLVq/7aFiZF/YMz9RkjWMauPcsxyBY2OlLQAGcLmaXgIie67c+6yKuSAzYPKu4v1JMHgfEFc+6hXBw3DQ+5TZ7DcglSpcHu/lXV8ayhSrvm0aIfja3rtfOOJhMf1ujUZfl+Vs3MhGOFaw4tRQ/on18tjzyxk+GLrKmDJF5l32Za9Fw==",
+	"version": "0.30.0"
 }
