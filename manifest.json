@@ -1,23 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 63,
+	"build": 64,
 	"files": {
 		"android": {
-			"file": "silim-63-android.bin",
-			"sha256": "c6431b36944c2e62628aa5b67193204f79e533314a0fc1e8e441835e53ff1871",
-			"size": 41772864
+			"file": "silim-64-android.bin",
+			"sha256": "48e2680710b9952cb5a71dbe34e2e30316dbc5c6c1e63ea779f34462e0e83bfb",
+			"size": 41783216
 		},
 		"windows": {
-			"file": "silim-63-windows.bin",
-			"sha256": "b121291aeee3e0355b614c5e786f86b2f63b78a72033af9eb6031c1cd657bb7e",
-			"size": 41772864
+			"file": "silim-64-windows.bin",
+			"sha256": "3773e7a8dfb84852bfe002bd149d214326b1de5b060e93433b75b92de59210ae",
+			"size": 41783216
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"T203 is in."
+		"The game begins in Withymere (T118). You step out at Gran's door in the storybook town, as the one you chose, in what you wear. The old village is gone, and the sailor with it.",
+		"An arrow shows the way through the streets and out of the Eastgate to the watermill. At its door press USE and you are in the Grinding Floor. It gets dark while you walk.",
+		"No hunt for now: it comes back in the new town. Until then Gran packs you a flask, a different blood each night.",
+		"Each new night, after death or victory too, begins at Gran's door again.",
+		"Online play is closed until two of you fit into the new town.",
+		"The words in the world look like the menus (T122): names over people, doors and weapons, coins, damage and speech, all in the same few colours with a dark edge."
 	],
-	"sig": "bYKXBr3EO0ibqwjlmvEFLe4lg73ilaq40AHpJay8Ih7eDqkw1XCCHXh12RpdhHWex7B7451+Jxi079cIrrdCLpkQWimo9xzjoF/XilmxJ8iENAs0Ot9nHkHZ9rfsulk+Gk98Y0I/s6SEScN4t8FHb/Rq/bzuNaFN2U6+dvex2mxceFSvdlDnJH+8FlvXFqsEo52Q1ZatrjCRbQHFfA5JHZCwW/xHgd6d3m2+PkubWh6XrRsOMntUh6mGyM2JbkurdhJ6ujUJ93s+qYf4VpzW6aiPwIfgELawtFgRnFmbe98Rp0fXmpcObZ3VBH8NPGmc8dTQAEvW0NIorb4dQyWUIw==",
-	"version": "0.31.0"
+	"sig": "QQOlNO5a2c383aXJvKMYIx9eu5vztVmR1vL9D5mzFwbm3brOUdKqp8zbvjn5kj54HwJVFR0kp4GVCH1NgLQjAlEc2HgS72e8X81Ufr7s/dEDyfGSLc9QB+rYI2rYgpm4IXUHBwmXEQtnlNuS2jLBKogFcMwXbtZNvhzSpYt/wIh9k8E7tWT1Pd3z9KCkelJ/MYnLgR2YS4sMM7ronByx2kvhh+uwHr4Aq59VQnbg/mtM7P1Yo12wqhYdssMXH5gT2oYun4x4OIxDQYAS8g0G+8Vqo5SHQ9NRw/DH32HgV466i+oks9/Igxu4pc+S1Iqb/2NcBrBZe1s47aRWNWHjvg==",
+	"version": "0.31.1"
 }
