@@ -1,24 +1,27 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 69,
+	"build": 70,
 	"files": {
 		"android": {
-			"file": "silim-69-android.bin",
-			"sha256": "1409834b69eb7dadf633f9cb83aeff33a9ea5120d7af1dc89926bb728ebb633f",
-			"size": 48212256
+			"file": "silim-70-android.bin",
+			"sha256": "8b44bc66df4047add75d666f69ee33339a696d2e1a22b4c20104957766158456",
+			"size": 48875248
 		},
 		"windows": {
-			"file": "silim-69-windows.bin",
-			"sha256": "e3c197a02a63a79c4b4d3942a7545d94db4ec653a1a7ab57d1e206fb9e67490b",
-			"size": 48212256
+			"file": "silim-70-windows.bin",
+			"sha256": "5b418265f2edc14f403ac50a1a0d8a4261c166f0a32e433d3b36af9409a4fce2",
+			"size": 48875248
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"T208 is in.",
-		"T209 is in."
+		"Every screen is medieval now (T606). Behind the menus stands a stone wall with the light of a church window on it. Buttons are oak boards with iron ends.",
+		"What you read stands on parchment, in ink. What you choose gets coloured glass round it.",
+		"Headings hang on chains, and their first letter is painted as in an old book.",
+		"You choose your grandchild under two pointed arches.",
+		"The game code for friends is bigger and easier to read out."
 	],
-	"sig": "xW6Krw6QihY/VBjG9VawrBqSFtXvXX1cSc/Ml+nfcD46/DXh/2QBUcSz8CAS+W4jeSHROqj4en+T5mOA2dI6NonRiMJLdeAmHEhctQtf15s5yPpcHCe+NOwY9Zdo3kUKVaTrg0muTk6Dgx33TiBurnAS+7ltn2zGVInz4m6/BdG3NIV0oQKn/X0YZVawMpYHcLk7T11qUVhbVu8DDfDBZlDd0VrOCWxKGB+Gy5C6M50BFZuFRgQxfx6ufBVF9h/UPY/SRReXJXm+eFBms6C4p52IV3Y1Ne2fD5jXZ/MXO5ykvGYvQWNlnMPTpFfTmhfWC6zjcSaObo9WEZHBDTk5Nw==",
-	"version": "0.34.1"
+	"sig": "knelTjYGfFDRf+aUJdQupq9Eet8i3x27hvcA2kCqNRpw7fS2fOdhyBGeyWxcbCKUDIoOeDUNpQDzcIaGgnH/ObeFAyWXRe8JsiM9bzUnrq1IIlo8tOyfeS3vANuxKcd2B110K4QNZ70P4zOd/M8Pan7t4B6tAHHqvRrZ4DVWHyX0UV8zyGyRjqLAzw4vtBVZrSKjkRvkbl13r1c5QhnE5qu9U6nmiLGL/fjzHBJN7bLEmZ+eXGj0LVHDcD12Z3HjSOdPmynKdbY2qvxPC7qiwFA0RiFU6em4rKt2ieC8YUlJp5xt59XwRo0poHxadgkOQSnGbxsQ0rGJClK9WBSJmw==",
+	"version": "0.34.2"
 }
