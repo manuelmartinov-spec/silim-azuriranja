@@ -1,26 +1,24 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 65,
+	"build": 66,
 	"files": {
 		"android": {
-			"file": "silim-65-android.bin",
-			"sha256": "b28a8a61fa6052029cda0f7e4b4b15c2d1108292cf7a4fbaef39903abdb51754",
-			"size": 44484864
+			"file": "silim-66-android.bin",
+			"sha256": "ffbd4aab8d4e8c43bc31bb2deaf7f226f31cbb1255a80beee12447a98352e42d",
+			"size": 48001920
 		},
 		"windows": {
-			"file": "silim-65-windows.bin",
-			"sha256": "0aa3e61bc18b8df350c2aedf45c9a332385d9ea9d6b8fb215bcc19861892e6c9",
-			"size": 44484864
+			"file": "silim-66-windows.bin",
+			"sha256": "cc90169bc1117b82d2278ffb630a29e00c2ea25617bcc27814375ba5bb70e14e",
+			"size": 48001920
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The hunter and the creatures of the night have bodies (T304), on the card \"The hunter and the creatures\" in the One Tooth app. In the hunt itself you do not see them yet.",
-		"Melehan the witch hunter, with stakes and a crossbow. The Screamer, which cries like a child. The Hollow Bride, who floats above her own skirt. The Bugbear, all hair and two red eyes.",
-		"An ox with half a yoke, and a fox.",
-		"Anybody in Withymere can turn pale now, or turn altogether."
+		"T124 is in.",
+		"T605 is in."
 	],
-	"sig": "sSwb4VPhd9n63pjdxlglQEBD4SRlbCt5gyuUr6iPitYQ4Ga2UYhXGPOOrHURlxRZc/eNYdC41Z7n04lyxhBZYCteZ4R4PzHZ3oFes3Vy4P9jaRqKxysW8d1VQm+qiWF9TuDQ67ZE/D+oQupMIg4mPn3JVtLnVfRNVn2Zv5lfQiuGiSrqfPzxnCrsELOjv8U5lUy/RoNReDewfsGXPHX/zt6x7olHmWoGYVE06UMl5KVfCSjguElLXQNNaDd/fP2Vm9U5cin6IxlpHRvgt7DfAzJLIFGwsaxOoq7WNGJSDNQGbwIt0i/tIuAoZFnsqopNpNpkHoxklZeDZ6ny39F0Rw==",
-	"version": "0.32.0"
+	"sig": "ZW+D+gNJJOTMfF166ElHsUM2sERryAXbskB3l38DBDY+6K3oAE8mjDknTHznUwUP6sZl2uU4j1gelSexHrOUaklV6SjNprR46LT8Wa0wV2dP6x0ijMTPJTMe7VtN/5wsvkrJuC82lcp2ZvcxwJ/zGLfhjEMCuZ1OYEPOO4dChofHOX+i2sqZDUaas03B4aMYFEWK4XkMPiqLYgamtEeIpRqxu7CFHepxwC+SHLkJG4T3kLdYo87EhDsyhs8W2WjeftGt5s3Oj9JdZh77m/5wf3zit1v3iOyqs2i9oZ6slse48u76dvaUI4bDw376DWflPJex22tmT+sal8fwocZasA==",
+	"version": "0.32.1"
 }
