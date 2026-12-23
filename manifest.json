@@ -1,25 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 60,
+	"build": 61,
 	"files": {
 		"android": {
-			"file": "silim-60-android.bin",
-			"sha256": "dcdcd5e378041db515e48187298b57139665a4b72e33326f1cd91a2d680f9196",
-			"size": 21388256
+			"file": "silim-61-android.bin",
+			"sha256": "15724ff9d9a6f9fef5b8c2875334d6427442ec9c355ee9aadd3ed1a0281f8978",
+			"size": 21418640
 		},
 		"windows": {
-			"file": "silim-60-windows.bin",
-			"sha256": "ed638b34fd714d4a9390d1c68d8b6e6e9d6344ea3f933ac619b6f855a433a255",
-			"size": 21388256
+			"file": "silim-61-windows.bin",
+			"sha256": "6baa50592134ec30f39388e1dfbeb8b41e660c9338f27f387a13a6f92f93cda5",
+			"size": 21418640
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"You can go into a house (T202) (pause, WITHYMERE): Gran's, at the west wall. Walk against her door and you are in; out again through the doorway.",
-		"Inside: a fire that burns, her chair and her rug, a long table, shelves full of jars, a patchwork bed, sun on the floor. By night only fire and lanterns light it.",
-		"Gran is at home. Go up to her and she turns round and talks."
+		"T114 is in."
 	],
-	"sig": "aTrgnFtkCM2o+7GpIc8wZ835bY3OJEiwhWVI3Q4reutawdLv/b1jvU9ztR81HvGQc8lu0wrPcagqon2mFxw+V++YkbIsjn8qTkhrAQXn69QaDgKhH2z9wLA6+bAKSQ5dOZ87U82hcOZTWhG9TY2zl5KaC/LQBjtdqYnLIl2y2EPeNPTBNhASJ5/IrVkzPBfURJlHL5iboT8zzVWKmx2Pe1b8wiD2Z1V6Y6x/f74PEYRbcca5WcGW9p8UI6iyD5W0vOxuoGRg8GgopiFdb/hg8oagLoSOFsgfDvUTGlh8rG1tF3CjrYlCWIUiufxkgs9Hey6yCYYqnWfUnbCkQ8o2Sw==",
-	"version": "0.28.0"
+	"sig": "MQRzst7XF/+QdIZ+ZANdBhL1ep6HmvfcpqKOtK2yyYC3Gl5B/rUNRsZ8wGN7TMy4ZikEcG57QR+HEumzTyF2cMgjS3BLoTTik5VVQMgWvm2TxUOEBunx3v6e/+yo3u5cmqhVtvV9enCo8Q71p8Q4CHtmI7kYDGf6Z8BYRwtn6EesFhONmNCA9qmEG+PSa6u+Oka8sXgiMzomtmb2ohrsv4G+38Rvwxh8kvqN7FGaRPZV3ptfnCH0r2ErP/fcU0EGkcZ10VpfMaJk14OtP0SPn1fnVfvJDqY+T3hH8OK2HRL9kvvHK8MhtO6GC35KzSd5sthJETZLqw+eR9jx645dVw==",
+	"version": "0.29.0"
 }
