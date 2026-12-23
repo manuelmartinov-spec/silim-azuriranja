@@ -1,28 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 50,
+	"build": 51,
 	"files": {
 		"android": {
-			"file": "silim-50-android.bin",
-			"sha256": "1a6da60c145cc72515686302656acc742c5c193e13d8e415deb66a5447ab90d7",
-			"size": 17568848
+			"file": "silim-51-android.bin",
+			"sha256": "48a6d3c77becd6933f8eefe57f698de399b9f790d3c6e77150f0167b1417bf7e",
+			"size": 17578688
 		},
 		"windows": {
-			"file": "silim-50-windows.bin",
-			"sha256": "c21a9d63b6cce96e8befc8e375393b2246dd567f74f2ca7c0b310cc66a8d95de",
-			"size": 17568848
+			"file": "silim-51-windows.bin",
+			"sha256": "e6c599340949b99b7fd339f5ccb37c7bb6eb273a76723d1cc87b77c48abdd2b2",
+			"size": 17578688
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Updates come again (T201): since the watermill went in, no update could be made. That is mended.",
-		"The third mill room is new (T703): the Millstone Room, drawn like the other two. You see it in the nights whose way leads through it.",
-		"One great stone in the middle with a second one upright on it, spare stones along the wall, and the footprints of somebody barefoot who goes round and round.",
-		"The swinging log hangs on two ropes in there and has worn a track into the boards: where the track is, it comes.",
-		"The new rooms get ready behind the start screen, so the first way down into the mill does not wait for that any more.",
-		"The second mill room is new (T702): the Granary, drawn like the Grinding Floor. You see it in the nights whose way leads through it; ROOMS: OLD in the pause menu shows the old one."
+		"T704 is in."
 	],
-	"sig": "PXRvxt7APXxLifiUWVXgkWslBp6/GVJZXQgeeiOFNdh6ihwh47kyyd1GbWw/PVIERhMd0CTN4s3sEARRt8Noc9sqcnUAkVq0K8KZIk8G/I12HKfiDeca6SWBfyjsQWzbHl8OZRl6bPm+z78AMn2pjzgQtzQYA+KQLemvLmtr4INxZhEJrLUilwZNLNiMPJEuCivKBTIqNjRzv1VVA2FAqciUE2w22jo425et28Y7KSi0mOLu/B660P+c2yGmmd2+7lKSGFOueCAm2CUf/gNjgtgAkTQ8/nM9koUYR4xTb9gQi1yasCQwWyq4e1KbtSOq//ZbD8wisT9BuczWkcZxDQ==",
-	"version": "0.21.0"
+	"sig": "qB8XlrBV1Lh89iiiytnwYXnKRJXy+sD0ngzevaQaBWcoe1yA1Ny35ToTDY5iMvQ8PoFbQ30BvgfozhUgSrhVc37P30XfN2qaQVLtLnDVJPD1W3ZSV+WM7lcyYalzMxGTooodC+ZJMZ4WpyPQ4PBs4UHH9EgxVrhApS49tU8xBHBkt2GpZp46wrmAyet3TcPmXLwhskCbMJukNV1E3kP2GJ1efSNqlBzoEzaZtr5ogTLwYqi2/PFPugF4c8h0y1ts61h5wIf8n0229oXuvpLPrC9zM1h5Orc671IAQaWKs5NF/VJ9F4NbRQ76azda+LwFGbCHyh+zavEPU/jY6NHsiA==",
+	"version": "0.22.0"
 }
