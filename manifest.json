@@ -1,28 +1,26 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 64,
+	"build": 65,
 	"files": {
 		"android": {
-			"file": "silim-64-android.bin",
-			"sha256": "48e2680710b9952cb5a71dbe34e2e30316dbc5c6c1e63ea779f34462e0e83bfb",
-			"size": 41783216
+			"file": "silim-65-android.bin",
+			"sha256": "b28a8a61fa6052029cda0f7e4b4b15c2d1108292cf7a4fbaef39903abdb51754",
+			"size": 44484864
 		},
 		"windows": {
-			"file": "silim-64-windows.bin",
-			"sha256": "3773e7a8dfb84852bfe002bd149d214326b1de5b060e93433b75b92de59210ae",
-			"size": 41783216
+			"file": "silim-65-windows.bin",
+			"sha256": "0aa3e61bc18b8df350c2aedf45c9a332385d9ea9d6b8fb215bcc19861892e6c9",
+			"size": 44484864
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The game begins in Withymere (T118). You step out at Gran's door in the storybook town, as the one you chose, in what you wear. The old village is gone, and the sailor with it.",
-		"An arrow shows the way through the streets and out of the Eastgate to the watermill. At its door press USE and you are in the Grinding Floor. It gets dark while you walk.",
-		"No hunt for now: it comes back in the new town. Until then Gran packs you a flask, a different blood each night.",
-		"Each new night, after death or victory too, begins at Gran's door again.",
-		"Online play is closed until two of you fit into the new town.",
-		"The words in the world look like the menus (T122): names over people, doors and weapons, coins, damage and speech, all in the same few colours with a dark edge."
+		"The hunter and the creatures of the night have bodies (T304), on the card \"The hunter and the creatures\" in the One Tooth app. In the hunt itself you do not see them yet.",
+		"Melehan the witch hunter, with stakes and a crossbow. The Screamer, which cries like a child. The Hollow Bride, who floats above her own skirt. The Bugbear, all hair and two red eyes.",
+		"An ox with half a yoke, and a fox.",
+		"Anybody in Withymere can turn pale now, or turn altogether."
 	],
-	"sig": "QQOlNO5a2c383aXJvKMYIx9eu5vztVmR1vL9D5mzFwbm3brOUdKqp8zbvjn5kj54HwJVFR0kp4GVCH1NgLQjAlEc2HgS72e8X81Ufr7s/dEDyfGSLc9QB+rYI2rYgpm4IXUHBwmXEQtnlNuS2jLBKogFcMwXbtZNvhzSpYt/wIh9k8E7tWT1Pd3z9KCkelJ/MYnLgR2YS4sMM7ronByx2kvhh+uwHr4Aq59VQnbg/mtM7P1Yo12wqhYdssMXH5gT2oYun4x4OIxDQYAS8g0G+8Vqo5SHQ9NRw/DH32HgV466i+oks9/Igxu4pc+S1Iqb/2NcBrBZe1s47aRWNWHjvg==",
-	"version": "0.31.1"
+	"sig": "sSwb4VPhd9n63pjdxlglQEBD4SRlbCt5gyuUr6iPitYQ4Ga2UYhXGPOOrHURlxRZc/eNYdC41Z7n04lyxhBZYCteZ4R4PzHZ3oFes3Vy4P9jaRqKxysW8d1VQm+qiWF9TuDQ67ZE/D+oQupMIg4mPn3JVtLnVfRNVn2Zv5lfQiuGiSrqfPzxnCrsELOjv8U5lUy/RoNReDewfsGXPHX/zt6x7olHmWoGYVE06UMl5KVfCSjguElLXQNNaDd/fP2Vm9U5cin6IxlpHRvgt7DfAzJLIFGwsaxOoq7WNGJSDNQGbwIt0i/tIuAoZFnsqopNpNpkHoxklZeDZ6ny39F0Rw==",
+	"version": "0.32.0"
 }
