@@ -1,28 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 56,
+	"build": 57,
 	"files": {
 		"android": {
-			"file": "silim-56-android.bin",
-			"sha256": "706b672b476ab381d8c692a36d1ac2692962abd27be52680439c07c743c6ab02",
-			"size": 17648368
+			"file": "silim-57-android.bin",
+			"sha256": "ea5a482f8e696c2b9a79581ad4dff411abdc0a54d833a7b4125bb39ebde73fdb",
+			"size": 17639776
 		},
 		"windows": {
-			"file": "silim-56-windows.bin",
-			"sha256": "83bff149fdbd32aee0f7643c9bba355142bba56a01086a151f096d3c54e67c44",
-			"size": 17648368
+			"file": "silim-57-windows.bin",
+			"sha256": "221ab78234eabaa6c1d9a6674384fcf3c3c09baa4683d5fd765dc2f280e2653b",
+			"size": 17639776
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"New versions come by themselves (T120): when the start screen is open and there is a newer version, it is fetched, one line says how far it is, and the game starts again on it. On the phone too. Nothing to press.",
-		"You need not wait: pick one and play. Then it stops, and comes the next time the start screen is open.",
-		"In the pause menu: UPDATES: BY THEMSELVES, or WHEN I PRESS.",
-		"A slow connection is fine now. A download that took longer than 30 seconds always failed.",
-		"\"Server answered 404\" does not last any more: UPDATE looks anew and brings what is there now.",
-		"The start screen says in the corner which version runs."
+		"T302 is in."
 	],
-	"sig": "v5Rf4cyGDJE2PiwhWzvQQNH3XKoM9PvcRsQS/vxAnZQWQlGvRhuH50+SYuHUD8LUJRrjmqRY49+41+iCf8+gwup9FAZ9nkyUXnfz8nnUdoDiDZg3qIUD5niU3CzcTVkwP+0SKUy/jWq9h3LUR/16zzE9MVDjMiTvMPONzQx4mwsejpQJunKKhbfvhIYANPZyW0Ba/p9Dx7jXpeXAZEMSnnxwz8YgOc41Mdy4NdABYtOrxXox4DDCZMugRZ2YsnO48qXGFvCaC2Kzzos/OGA+z4zoQ5g2oQY08OnjpEMXuP/WCWfID9RliuowdeUPlZU3A5HDxmCmGm2odcDffnO8Og==",
-	"version": "0.26.1"
+	"sig": "JM+OFeCXUEZ4Gy5tlDChJdHg1DqWvyghLQgaRQHoB5Q35PRIwlBaU5T7CR5s6FHhGvA8rFkgwSmOD4SzVoSh5iyraLR5TRL1FKgcqa/q3NRiZ+MI++9s5I0p97V4ggIX7qqwSlBR2nATVsJITKl5aTkMGy20ogwlI/mV8LGGwnYb/5PHpsuFmaLzM2WURTHNqxOLzShFdDtkzQq7UHgoK5pitSUWBuzfKgKL9PcK7ZAuHzXMuxg7ExybEnfBfW2yTRvASyHDqu4WGvkv8N1q9a8CrBhEJHInG7RSZiRmy48bNCywoUSXf7E3jFSvZoZztmw1A9MBsKkvfK2yy9qb2g==",
+	"version": "0.26.2"
 }
