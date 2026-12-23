@@ -1,23 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 53,
+	"build": 54,
 	"files": {
 		"android": {
-			"file": "silim-53-android.bin",
-			"sha256": "5c7897ba740cae54e42acada6e3fc9fddb64e5f3fbe348cef2317b6591f84a26",
-			"size": 17604448
+			"file": "silim-54-android.bin",
+			"sha256": "90eb3e0720e25e5c9764ef275a13e02c7692f27dddcf6c2f7e104ead51cc29b5",
+			"size": 17634640
 		},
 		"windows": {
-			"file": "silim-53-windows.bin",
-			"sha256": "87bfcab4d0ce4f0868354996e0a9bec9996a6eebcf147aac9e222f7a27572808",
-			"size": 17604448
+			"file": "silim-54-windows.bin",
+			"sha256": "8c02bf0af9e652a2415693d5afcd8fb9bbc37abfb4dfbeb30a82d50dfdf138fd",
+			"size": 17634640
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"T707 is in."
+		"The tenth mill room is new (T710): the Cart Passage, the way for the carts right through under the mill. You see it in the nights whose way leads through it.",
+		"A grate with iron points hangs at the back. Somebody let it down in a hurry; the last cart nearly made it.",
+		"Ruts, straw, the winch for the grate, and lanterns on the posts, so that the long room is not dark at its lower end.",
+		"The ninth mill room is new (T709): the Cart Yard, the first one under the open sky. You see it in the nights whose way leads through it.",
+		"The mill from outside: old plaster, shingles, and a light in one window. Nobody lives there.",
+		"Moonlight through the old tree the log hangs in, ruts to a gate with a chain on it, a haystack, and a cart that waits for its wheel."
 	],
-	"sig": "tpd3KaYF+ACIrZ5wi6FyFMnns3qU1jQcicNFN8z+ecKmt7fPcmZXQDi5A99h7Jf4rS+NZzuiXXf6VmDr5tQAy6scCr6P28e4b0cVFICvR2c52QspqDtJ+Pk0fBhTAAU1Nak+AYwMHmrzpw3z1wQ5FvoY++NxKcqJBziXIO2Lf3/PN0DX7BwPkNbt8nxHVtlp4a+FnXhb4wryS2dPMJjwtDSjnjgx+QTNcpreY6uyzeZ+7zPSJuAxQa0gDC3Fs+e48++ZsJ7iXE1flULNGjX/y0bZZbiGAD7Rl9AQhxgl1BD3wjERHhVYmqZMFl0rC6mM/gZrLvArGsC9Z9YkHHQKiQ==",
-	"version": "0.24.0"
+	"sig": "ULuqrW4oZitwBpphhmmA8+CM1a9obZsqf09DCmPBL7Y/hBUHmEJoXZa0L/8YYGUwn9BNySJJkwVAFgpuS/BT3lItbTPoCML8azVCRomt8JO5dmV+M2HTFG8yU3Nol4KGH55/sUAiq16i8Evtt8R2PJGOU6hKx6lMDFJLnZnoKHYD3YRXkc1gjNeGZaIxh5lPZIKs8wP7rGHqR2UvxovZTWLFlE/Hd13gayoh1WRObhBGiX9zW+LPlhBloYEB6QN7hyD79YG/fAzeSAzaVkid7wB4kDGMHiRNP38kyyJLXav2ciJjt71Erm+a7qnH0ZD0j1DGZ71JDxODhkgIH77tHg==",
+	"version": "0.25.0"
 }
