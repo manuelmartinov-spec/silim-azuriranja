@@ -1,28 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 52,
+	"build": 53,
 	"files": {
 		"android": {
-			"file": "silim-52-android.bin",
-			"sha256": "3c1ceb5ca81e6f578326d636fc944effbb3354fa5b535f90843980da32ea1c4b",
-			"size": 17596272
+			"file": "silim-53-android.bin",
+			"sha256": "5c7897ba740cae54e42acada6e3fc9fddb64e5f3fbe348cef2317b6591f84a26",
+			"size": 17604448
 		},
 		"windows": {
-			"file": "silim-52-windows.bin",
-			"sha256": "f338b5d61a64fdc78cd4c5f13fb3d20567f6c5adb59b2f5fe00258e4d70e379e",
-			"size": 17596272
+			"file": "silim-53-windows.bin",
+			"sha256": "87bfcab4d0ce4f0868354996e0a9bec9996a6eebcf147aac9e222f7a27572808",
+			"size": 17604448
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The sixth mill room is new (T706): the Wheel Room, drawn like the other five. You see it in the nights whose way leads through it.",
-		"The water wheel turns in its channel behind the back wall, with water running onto it from a wooden trough, and moss on the stones.",
-		"Spare gears, a tub of water and casks to hide behind. Somebody still mends here, or did until lately.",
-		"The fifth mill room is new (T705): the Long Loading Hall, drawn like the other four. You see it in the nights whose way leads through it.",
-		"The gate where the flour left for the carts is barred from the inside. The last cart still stands in front of it, loaded.",
-		"Four casks, a pile of sacks and a rope winch to hide behind. Something was dragged along the hall, and not to the gate."
+		"T707 is in."
 	],
-	"sig": "ujqz3OxzDYf7G0ICgv5nG+mfHCgyjJ5bxlNq1fxu1CTQNrnOx3do8yeXhF+gyDa76cfIZNjAAXgwD5EoNo2yPDikzVfQL2+63t9ptzcDScLAt+E77+NzU7H97pBdasSL9AbiMBgViBDa332XLfWyytqQwMRUMUMVb7Pui2HgRhEnY51CYNHSv2kz8EqKKeL6to9mtU1sS/CCgzBI6nrP2nx1CSwVGuuO+YgbzkN0LkXsZgQwxoTV6Ky2KI7aP3yQsi2zoI7TUbpKqH56iaCw7UO8EHcUsHBCuMOZep1ozga374F0wMM41gP2vosMEYqRwag0VZmp0M5wPN0G5stXMA==",
-	"version": "0.23.0"
+	"sig": "tpd3KaYF+ACIrZ5wi6FyFMnns3qU1jQcicNFN8z+ecKmt7fPcmZXQDi5A99h7Jf4rS+NZzuiXXf6VmDr5tQAy6scCr6P28e4b0cVFICvR2c52QspqDtJ+Pk0fBhTAAU1Nak+AYwMHmrzpw3z1wQ5FvoY++NxKcqJBziXIO2Lf3/PN0DX7BwPkNbt8nxHVtlp4a+FnXhb4wryS2dPMJjwtDSjnjgx+QTNcpreY6uyzeZ+7zPSJuAxQa0gDC3Fs+e48++ZsJ7iXE1flULNGjX/y0bZZbiGAD7Rl9AQhxgl1BD3wjERHhVYmqZMFl0rC6mM/gZrLvArGsC9Z9YkHHQKiQ==",
+	"version": "0.24.0"
 }
