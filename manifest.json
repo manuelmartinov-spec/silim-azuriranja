@@ -1,25 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 58,
+	"build": 59,
 	"files": {
 		"android": {
-			"file": "silim-58-android.bin",
-			"sha256": "00a36caf6b5adec2606fa42962591984a1faa0926d2ed31cee14785cadfc093b",
-			"size": 21287232
+			"file": "silim-59-android.bin",
+			"sha256": "a34eb797594e9f75e2cc5710e0b917cdd7d062c257a0f5e283f8b4d6263fdbb7",
+			"size": 21311424
 		},
 		"windows": {
-			"file": "silim-58-windows.bin",
-			"sha256": "40924f11d2d68694dbef2b2f639c91984d25bf87774c33da61788f1e00f0a264",
-			"size": 21287232
+			"file": "silim-59-windows.bin",
+			"sha256": "0309d28c07c7907d3ccee142cb2af1a87d714e92bb6ffece9ec7c07e554b28a9",
+			"size": 21311424
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Four more people in Withymere (T115) (pause, WITHYMERE): Rowena sells pies on the square, between the fountain and the small houses. Reeve Godfrey walks on the west side of the square, red beret and gold chain.",
-		"Two guards stand inside the Eastgate, a stout one and a thin one. They look out for something.",
-		"People can do more now: greet, point, watch with a hand over the eyes, sell, sweep, hammer, faint, lie down and get up. In the town you see the first few of these; the rest comes with the hunt."
+		"The night is longer (T019): eight rooms before Maud and eight before the Mislead, instead of five. Now it is about six minutes of fighting if you hurry.",
+		"It keeps getting harder: every room a little more than the last. In the Old Oak they come in three waves, last longer and hit harder.",
+		"Eight new rooms: four in the mill, four in the Old Oak.",
+		"Springs, shops and alphas can turn up twice in an area now.",
+		"Two new sliders in the TUNING panel: Area health and Area damage.",
+		"The mill's four new rooms are furnished (T713): in the Sack Loft somebody built himself a wall of sacks, and what hangs on the hoist is not flour."
 	],
-	"sig": "O3OBJAoq5/08E3PAjont4dNnddRTKGoGmf316VqTuFTxPkPbulcR+kX2D2AL/lTaZMI9xSzvMM2keBphueMFPowjId9i5T5I0kBIAjkc5JJmTassmP2nXgzE1z/Ut2E0EXSAYYr9zMPsb9+MXkvw5e2+G8xxn9zxA2jJwtx6/WxsJUl349ts+eBGJq9atzD6esSqhytILpav5hq/b8THYm4Rn/4mEqfzzKOx/8HnUG/8uZW4rnJkjGcfoWdkloAYELfa1lrvTqn+IWSbEZ+v8/saC177fmaBPPe2sIMd4mAzhZZOdC0neJ15HNXeAzRHUuHHJe/+EaGBSllmefXKGg==",
-	"version": "0.27.0"
+	"sig": "KvwJgE9/CGJDOlm9JnwA/iuUS4dcFhmGYkksSzu7wZbsqFNUXgTGEN+zBu4YfyWe/SIOvtg4ryq3epJ/kqIC4lKcY6nS6gf4H2DnXQ71hzJtRDmJNwfYtIycLDP1HRQgmES2CeyydzguAx0NGhO9HGo41fjGXRPaf20zGMWFeqEk7MEl1MP86DoYDM5pHTLDK6PQVNV52NMQCKf3uVbZUObafRsl7b12sw95np6RaA7e0zkvUoid7IRUA5G8SUppkMHKzesAQzAsJlNttdgrN3wchnLqcS2nkdNRXotOq5ZHf083HCJ5VQ8ZdqX/eyrTJTOgjsfYcBvmFCIyrV1RcQ==",
+	"version": "0.27.1"
 }
