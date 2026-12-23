@@ -1,23 +1,24 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 68,
+	"build": 69,
 	"files": {
 		"android": {
-			"file": "silim-68-android.bin",
-			"sha256": "5ea6026390858a25da51fb6f903ed324becf531d8315c7cd4a9f4681aee6f59a",
-			"size": 48170240
+			"file": "silim-69-android.bin",
+			"sha256": "1409834b69eb7dadf633f9cb83aeff33a9ea5120d7af1dc89926bb728ebb633f",
+			"size": 48212256
 		},
 		"windows": {
-			"file": "silim-68-windows.bin",
-			"sha256": "a2869962846ee4feb5369fad91597041c74dcf3f4cf2d9c089f20073586e104f",
-			"size": 48170240
+			"file": "silim-69-windows.bin",
+			"sha256": "e3c197a02a63a79c4b4d3942a7545d94db4ec653a1a7ab57d1e206fb9e67490b",
+			"size": 48212256
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"T113 is in."
+		"T208 is in.",
+		"T209 is in."
 	],
-	"sig": "Zrm09IG/6UQBDTQQ2Utktk0WBtP72IGIf7f0KfrTloqlc6Woh5YnLUTZAlkQLwTep1Y7pY/tWbalY9CGevqm18q7SBvdb8bu9fujzwBizXbbApxEziIlKk10KCQzYpHHNmE5IriEYbfAl/3PX5TCVVY8btH8QeHZ3TDjmA8nBhuBKBITTzKPhJpM+RD8hnBW50cMuIg2G8yzV57CrKuY7Ivl6atCEZQZmhlpGfsC+hl1FNLpv4OMzAGq5/u0MqnA7fe+q8fbXEYp0642LlB3iCTxBbY5z+2f8QkTrJxg+5Vm0PpxAri06hbfjAhwHlQW5Y9364ipHXV1D+LhyVHvFw==",
-	"version": "0.34.0"
+	"sig": "xW6Krw6QihY/VBjG9VawrBqSFtXvXX1cSc/Ml+nfcD46/DXh/2QBUcSz8CAS+W4jeSHROqj4en+T5mOA2dI6NonRiMJLdeAmHEhctQtf15s5yPpcHCe+NOwY9Zdo3kUKVaTrg0muTk6Dgx33TiBurnAS+7ltn2zGVInz4m6/BdG3NIV0oQKn/X0YZVawMpYHcLk7T11qUVhbVu8DDfDBZlDd0VrOCWxKGB+Gy5C6M50BFZuFRgQxfx6ufBVF9h/UPY/SRReXJXm+eFBms6C4p52IV3Y1Ne2fD5jXZ/MXO5ykvGYvQWNlnMPTpFfTmhfWC6zjcSaObo9WEZHBDTk5Nw==",
+	"version": "0.34.1"
 }
