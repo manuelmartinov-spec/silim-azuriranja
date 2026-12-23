@@ -1,28 +1,25 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 59,
+	"build": 60,
 	"files": {
 		"android": {
-			"file": "silim-59-android.bin",
-			"sha256": "a34eb797594e9f75e2cc5710e0b917cdd7d062c257a0f5e283f8b4d6263fdbb7",
-			"size": 21311424
+			"file": "silim-60-android.bin",
+			"sha256": "dcdcd5e378041db515e48187298b57139665a4b72e33326f1cd91a2d680f9196",
+			"size": 21388256
 		},
 		"windows": {
-			"file": "silim-59-windows.bin",
-			"sha256": "0309d28c07c7907d3ccee142cb2af1a87d714e92bb6ffece9ec7c07e554b28a9",
-			"size": 21311424
+			"file": "silim-60-windows.bin",
+			"sha256": "ed638b34fd714d4a9390d1c68d8b6e6e9d6344ea3f933ac619b6f855a433a255",
+			"size": 21388256
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The night is longer (T019): eight rooms before Maud and eight before the Mislead, instead of five. Now it is about six minutes of fighting if you hurry.",
-		"It keeps getting harder: every room a little more than the last. In the Old Oak they come in three waves, last longer and hit harder.",
-		"Eight new rooms: four in the mill, four in the Old Oak.",
-		"Springs, shops and alphas can turn up twice in an area now.",
-		"Two new sliders in the TUNING panel: Area health and Area damage.",
-		"The mill's four new rooms are furnished (T713): in the Sack Loft somebody built himself a wall of sacks, and what hangs on the hoist is not flour."
+		"You can go into a house (T202) (pause, WITHYMERE): Gran's, at the west wall. Walk against her door and you are in; out again through the doorway.",
+		"Inside: a fire that burns, her chair and her rug, a long table, shelves full of jars, a patchwork bed, sun on the floor. By night only fire and lanterns light it.",
+		"Gran is at home. Go up to her and she turns round and talks."
 	],
-	"sig": "KvwJgE9/CGJDOlm9JnwA/iuUS4dcFhmGYkksSzu7wZbsqFNUXgTGEN+zBu4YfyWe/SIOvtg4ryq3epJ/kqIC4lKcY6nS6gf4H2DnXQ71hzJtRDmJNwfYtIycLDP1HRQgmES2CeyydzguAx0NGhO9HGo41fjGXRPaf20zGMWFeqEk7MEl1MP86DoYDM5pHTLDK6PQVNV52NMQCKf3uVbZUObafRsl7b12sw95np6RaA7e0zkvUoid7IRUA5G8SUppkMHKzesAQzAsJlNttdgrN3wchnLqcS2nkdNRXotOq5ZHf083HCJ5VQ8ZdqX/eyrTJTOgjsfYcBvmFCIyrV1RcQ==",
-	"version": "0.27.1"
+	"sig": "aTrgnFtkCM2o+7GpIc8wZ835bY3OJEiwhWVI3Q4reutawdLv/b1jvU9ztR81HvGQc8lu0wrPcagqon2mFxw+V++YkbIsjn8qTkhrAQXn69QaDgKhH2z9wLA6+bAKSQ5dOZ87U82hcOZTWhG9TY2zl5KaC/LQBjtdqYnLIl2y2EPeNPTBNhASJ5/IrVkzPBfURJlHL5iboT8zzVWKmx2Pe1b8wiD2Z1V6Y6x/f74PEYRbcca5WcGW9p8UI6iyD5W0vOxuoGRg8GgopiFdb/hg8oagLoSOFsgfDvUTGlh8rG1tF3CjrYlCWIUiufxkgs9Hey6yCYYqnWfUnbCkQ8o2Sw==",
+	"version": "0.28.0"
 }
