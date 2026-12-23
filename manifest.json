@@ -1,23 +1,25 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 57,
+	"build": 58,
 	"files": {
 		"android": {
-			"file": "silim-57-android.bin",
-			"sha256": "ea5a482f8e696c2b9a79581ad4dff411abdc0a54d833a7b4125bb39ebde73fdb",
-			"size": 17639776
+			"file": "silim-58-android.bin",
+			"sha256": "00a36caf6b5adec2606fa42962591984a1faa0926d2ed31cee14785cadfc093b",
+			"size": 21287232
 		},
 		"windows": {
-			"file": "silim-57-windows.bin",
-			"sha256": "221ab78234eabaa6c1d9a6674384fcf3c3c09baa4683d5fd765dc2f280e2653b",
-			"size": 17639776
+			"file": "silim-58-windows.bin",
+			"sha256": "40924f11d2d68694dbef2b2f639c91984d25bf87774c33da61788f1e00f0a264",
+			"size": 21287232
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"T302 is in."
+		"Four more people in Withymere (T115) (pause, WITHYMERE): Rowena sells pies on the square, between the fountain and the small houses. Reeve Godfrey walks on the west side of the square, red beret and gold chain.",
+		"Two guards stand inside the Eastgate, a stout one and a thin one. They look out for something.",
+		"People can do more now: greet, point, watch with a hand over the eyes, sell, sweep, hammer, faint, lie down and get up. In the town you see the first few of these; the rest comes with the hunt."
 	],
-	"sig": "JM+OFeCXUEZ4Gy5tlDChJdHg1DqWvyghLQgaRQHoB5Q35PRIwlBaU5T7CR5s6FHhGvA8rFkgwSmOD4SzVoSh5iyraLR5TRL1FKgcqa/q3NRiZ+MI++9s5I0p97V4ggIX7qqwSlBR2nATVsJITKl5aTkMGy20ogwlI/mV8LGGwnYb/5PHpsuFmaLzM2WURTHNqxOLzShFdDtkzQq7UHgoK5pitSUWBuzfKgKL9PcK7ZAuHzXMuxg7ExybEnfBfW2yTRvASyHDqu4WGvkv8N1q9a8CrBhEJHInG7RSZiRmy48bNCywoUSXf7E3jFSvZoZztmw1A9MBsKkvfK2yy9qb2g==",
-	"version": "0.26.2"
+	"sig": "O3OBJAoq5/08E3PAjont4dNnddRTKGoGmf316VqTuFTxPkPbulcR+kX2D2AL/lTaZMI9xSzvMM2keBphueMFPowjId9i5T5I0kBIAjkc5JJmTassmP2nXgzE1z/Ut2E0EXSAYYr9zMPsb9+MXkvw5e2+G8xxn9zxA2jJwtx6/WxsJUl349ts+eBGJq9atzD6esSqhytILpav5hq/b8THYm4Rn/4mEqfzzKOx/8HnUG/8uZW4rnJkjGcfoWdkloAYELfa1lrvTqn+IWSbEZ+v8/saC177fmaBPPe2sIMd4mAzhZZOdC0neJ15HNXeAzRHUuHHJe/+EaGBSllmefXKGg==",
+	"version": "0.27.0"
 }
