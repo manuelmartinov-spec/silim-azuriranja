@@ -1,24 +1,25 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 73,
+	"build": 74,
 	"files": {
 		"android": {
-			"file": "silim-73-android.bin",
-			"sha256": "f995275c9c9824c75ff866535ce72b67a4949f2b8943f389de4948a083dcda2c",
-			"size": 49284976
+			"file": "silim-74-android.bin",
+			"sha256": "0038e9bd7f578585836845f959a293cc0a7878705cec30d0f6101bd99b9d63b5",
+			"size": 51293936
 		},
 		"windows": {
-			"file": "silim-73-windows.bin",
-			"sha256": "4485a6258f2128d3684b376c9d5fc5555e8f077c9aa5d686c11cdc835842d221",
-			"size": 49284976
+			"file": "silim-74-windows.bin",
+			"sha256": "3c7e308728761efc75055c625ed267bc65bef9478c77e37976dd1810ecc2f01e",
+			"size": 51293936
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"T215 is in.",
-		"T602 is in."
+		"The crops have grown up (T217). Corn on the cob stands higher than you do, with yellow cobs and pumpkins at its feet. The wheat comes up to your chest. (In the town you can walk.)",
+		"No two fields are the same any more: wheat, corn, rye, beans on poles, and in Thistlewick barley, oats and, of course, thistles.",
+		"Walk into the high ones and they make way for the eye. For yours, at least."
 	],
-	"sig": "pqD+aU2rKE1hv0Syz4x9K727NCwDwCf9P1WnqcppVlUmLUBgOzCqzsDPz26OyN0DQvlAIThHJPUMoOmqjcpDwKnjb3/dCS7O3UfBfiJygrI7qZmUrYwM6bR5oxFytUDbwYRChv8bQ+NvKy/PlN2UCRdFpNBMsnh96uLrla+C9N8oU9WzexFUjNTxxG7VRqy1UhNkZnZYg/8cmlHaine9KEoZ4zdlFVfMdm1fWcMO/LIh/eXna+nq1WXLIfjpCWtMDy9XYt3i90vQ8pyda2oM5gvlIVfu5RgBypWi+LQqu3Wk26ZevJdo2WgBeoepLV51pim/98C+uSoggoCela+L7g==",
-	"version": "0.35.2"
+	"sig": "iUMEyKCoOcpEMVk7RAFjSzVCXTyEqwtaxTrKy/rrF8qZPlpJSKmKnCNLAE+bl8J8OUK5abU+q9tzPPWppqqn8L0S3CNeSGXkOjlZzjeOgilyhVYTCpTBH78QgXAxdXTX5EkDWVTMzvKrJEoWMDsAmha9CcVPjPp+7gd0A/dQqQwoFgMdsIxP4VDKtQd7rPORYSYcyC5rYG2PJpX4q2dmLPDwX2aky8ovpdZOMBEgfKZRPw/Tfw12QF4ebZtkY4KLjjg+TOfUOrvzL5lNTtS664q7cuFLoNP0/BEnkLNM/I4H+lKgVZ7w4hz8goL4H5/kB06B6bEPu10CyHjOOFNUZg==",
+	"version": "0.35.3"
 }
