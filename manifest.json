@@ -1,25 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 74,
+	"build": 75,
 	"files": {
 		"android": {
-			"file": "silim-74-android.bin",
-			"sha256": "0038e9bd7f578585836845f959a293cc0a7878705cec30d0f6101bd99b9d63b5",
-			"size": 51293936
+			"file": "silim-75-android.bin",
+			"sha256": "ad86337b016c4318d1b2a3e7738efac658984724772b600799d073467428dc14",
+			"size": 51321904
 		},
 		"windows": {
-			"file": "silim-74-windows.bin",
-			"sha256": "3c7e308728761efc75055c625ed267bc65bef9478c77e37976dd1810ecc2f01e",
-			"size": 51293936
+			"file": "silim-75-windows.bin",
+			"sha256": "4f1943cefc835f8a174337c9fba6b7d16adbcb26e15482a480fa6ac9197e1059",
+			"size": 51321904
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"The crops have grown up (T217). Corn on the cob stands higher than you do, with yellow cobs and pumpkins at its feet. The wheat comes up to your chest. (In the town you can walk.)",
-		"No two fields are the same any more: wheat, corn, rye, beans on poles, and in Thistlewick barley, oats and, of course, thistles.",
-		"Walk into the high ones and they make way for the eye. For yours, at least."
+		"The fields go from seed to yield (T219). Ploughed, sown, shoots, green, high, ripe, cut: six days from the seed to the harvest, and every field is at another point of it. It counts in the hunt too.",
+		"Cut corn hides nobody. Look where you mean to disappear before you need to.",
+		"Sheaves stand on the stubble, and the pumpkins stay when the corn has gone. Nobody asked them to leave.",
+		"Upstairs (T218). Every house in Withymere that has a second floor outside has one inside now: 47 of them. Walk up to the stairs and up you go. (In the town you can walk.)",
+		"Low houses have a loft right under the roof, high ones a proper floor with beds, windows and a rail round the hole. Mind the hole.",
+		"The reeve sits upstairs with his papers. The inns have beds, and one guest who has not left yet."
 	],
-	"sig": "iUMEyKCoOcpEMVk7RAFjSzVCXTyEqwtaxTrKy/rrF8qZPlpJSKmKnCNLAE+bl8J8OUK5abU+q9tzPPWppqqn8L0S3CNeSGXkOjlZzjeOgilyhVYTCpTBH78QgXAxdXTX5EkDWVTMzvKrJEoWMDsAmha9CcVPjPp+7gd0A/dQqQwoFgMdsIxP4VDKtQd7rPORYSYcyC5rYG2PJpX4q2dmLPDwX2aky8ovpdZOMBEgfKZRPw/Tfw12QF4ebZtkY4KLjjg+TOfUOrvzL5lNTtS664q7cuFLoNP0/BEnkLNM/I4H+lKgVZ7w4hz8goL4H5/kB06B6bEPu10CyHjOOFNUZg==",
-	"version": "0.35.3"
+	"sig": "Jt4Otw06GY197Jc+2NC0Gg6dPvUdLy6jZ3sPDKOCt4fqoAg5qwR5qfU8E9R50LpsLBG6tpjaVxNx5vx4dicHLk8bKF631p9Dw5+mgXTwH1XGdc+/TH0F7o/+9Z58StqwJFFG9XD7YQ27el0lYZC4NHwoffBWnXBX3Hz6us3X16nTQTMhQKcXZ132UHLUYtGSdMETN+eQS+WOpACLHT69sQq7CxpcN4h1eyRvzmnTxKGafJIzpbhfCN2nLzQ7LPwMx5k+7vLZhtH+HckHQre+Q/K/rBZsAx+zZ+myoBqNfJB/kdx8Mjn2+7m3uFFAD+RE7p/cuEt/vfZN5NKC8A6JgQ==",
+	"version": "0.35.4"
 }
