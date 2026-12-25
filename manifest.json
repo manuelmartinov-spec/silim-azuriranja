@@ -1,25 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 76,
+	"build": 77,
 	"files": {
 		"android": {
-			"file": "silim-76-android.bin",
-			"sha256": "8faa2403c60a2c8c15226d71d6adfc6b3e5ffc568e6496952104a3a794d31787",
-			"size": 51601248
+			"file": "silim-77-android.bin",
+			"sha256": "2f7ba4d947836310d14ec5752ad0034e96ad39bb9db19269cd6f0607e70bbf69",
+			"size": 56325408
 		},
 		"windows": {
-			"file": "silim-76-windows.bin",
-			"sha256": "f0187044dc6620077aae8dcb2d19c821afe699b1d07d38dcc9ecb74acd525b48",
-			"size": 51601248
+			"file": "silim-77-windows.bin",
+			"sha256": "6d298a3e823930674f3f82e7cd61cf5e05f81783477e6cf78ee6a2480f2ccf00",
+			"size": 56325408
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Farmers work in the fields (T220). By day Will, Tom and Alys go over the farm's fields side by side. What is ripe falls behind them, what is stubble gets ploughed, what is ploughed gets sown.",
-		"If nobody is left to do it, nobody does it. The wheat stands there and waits.",
-		"The day is longer now: five minutes instead of two. The night stays as long as you like it, which is four."
+		"Everybody moves like a person now (T313). Falling, getting up, sweeping, hammering, waving, every blow: all recorded from real people, none made by hand.",
+		"You see a guard's blow coming: he stands there with his arm up. The hunter raises his stake, the Bugbear both fists.",
+		"The turned ones drag themselves along, bent double. It does wonders for avoiding small talk.",
+		"Everybody in Withymere looks new, in the hunt too: 49 people, each drawn from their own description, no two alike.",
+		"Everybody drawn again (T311). 49 people of Withymere made anew, each with a face, a figure and clothes of their own. For now only in the app, under \"The people of Withymere\"; the hunt still has the old ones.",
+		"Old and new stand one button apart there. Say who should be done again; nobody is offended."
 	],
-	"sig": "ghh1ns27metqkawm1fCkr0UDQG9YS9QZwo0PXKLPPYhsYWcE0neceAOni2DGyagIDXuab40HcWhY/pgAwf+fWks800+RbqAcTT5wAzMgZvwswlSCO2rc/lH4RZlURMmc2CL67I0/zTxZdFKfb5acKQ+8MGW3fK3Sbq4Ek+dCbn5qbKw9xuP30O1swjYtNaTuOlEoFgiOx3VDDUyV0+b9Y432UlzdvylkYbxvgisWM1cZHDIQJ0JQL+5sIQ67uv5rxUFJQVdr+rtaKV1A7dxjkKtBVgRVmyvhDli5xSMJO9uNpHP63egyYbZxLFfxM9Uc/8+0stCCyiYVUr5H240nFQ==",
-	"version": "0.35.5"
+	"sig": "JZq/1+9/OkqeZ1Ki+64fS3+8JYet9l3FLc4fI+7R87qql+Wk5vJgJQWWFBiRToXGWK6/vg21rcjfLoFQuVr59NBJbtPaoJcatIN98BZCxvKRN4Pee7x9TxSSkpVr+EO11BkckGuyBvkFx4Uqw2cgsLpq6TCIa5Vpsckm2x27l8UrisFf+YV+S7SSI24G1awT2nFM1ORHQeIVsJS3nC5ZXELVY5JMPMMIPe5kCtC5vCwDGqnaBLss8tweHvBtLFdQkg/+YeD5Qdx4HYaRDHohcqVTCsXisBMvLdlcnxLYSoFDWGi51pgcib8d03D4NGZSsglS1dwfBagE/BmVK0NPvg==",
+	"version": "0.35.6"
 }
