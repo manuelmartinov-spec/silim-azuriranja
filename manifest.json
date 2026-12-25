@@ -1,28 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 77,
+	"build": 78,
 	"files": {
 		"android": {
-			"file": "silim-77-android.bin",
-			"sha256": "2f7ba4d947836310d14ec5752ad0034e96ad39bb9db19269cd6f0607e70bbf69",
-			"size": 56325408
+			"file": "silim-78-android.bin",
+			"sha256": "5cca71dbc37d1ba6e22ee3d2d7884fb9fb5eb4862f81e98722f9ae67792ce1c0",
+			"size": 57205232
 		},
 		"windows": {
-			"file": "silim-77-windows.bin",
-			"sha256": "6d298a3e823930674f3f82e7cd61cf5e05f81783477e6cf78ee6a2480f2ccf00",
-			"size": 56325408
+			"file": "silim-78-windows.bin",
+			"sha256": "407c504be07584ffb3266c2bea07fdc19b166beb40c41ab05d04c0b4ca32b22b",
+			"size": 57205232
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Everybody moves like a person now (T313). Falling, getting up, sweeping, hammering, waving, every blow: all recorded from real people, none made by hand.",
-		"You see a guard's blow coming: he stands there with his arm up. The hunter raises his stake, the Bugbear both fists.",
-		"The turned ones drag themselves along, bent double. It does wonders for avoiding small talk.",
-		"Everybody in Withymere looks new, in the hunt too: 49 people, each drawn from their own description, no two alike.",
-		"Everybody drawn again (T311). 49 people of Withymere made anew, each with a face, a figure and clothes of their own. For now only in the app, under \"The people of Withymere\"; the hunt still has the old ones.",
-		"Old and new stand one button apart there. Say who should be done again; nobody is offended."
+		"Lanterns are eyes (T147). Every guard carries one by night, and it shines where he looks. It ends at the walls. Stand behind him and he sees nothing.",
+		"Street lanterns can be put out: USE, and stand still for two seconds. It stays dark until a guard comes by. He will complain.",
+		"When the alarm is loud the windows light up, one after the other, and with them the street.",
+		"You leave tracks (T147). After drinking your feet are bloody for twelve steps: shoes as a person, a paw with claws as the beast. Think about where you walk home.",
+		"A wound bleeds too. A scratch does not count; nobody wants to hear about it.",
+		"At the water your feet get clean. At dawn the streets are swept."
 	],
-	"sig": "JZq/1+9/OkqeZ1Ki+64fS3+8JYet9l3FLc4fI+7R87qql+Wk5vJgJQWWFBiRToXGWK6/vg21rcjfLoFQuVr59NBJbtPaoJcatIN98BZCxvKRN4Pee7x9TxSSkpVr+EO11BkckGuyBvkFx4Uqw2cgsLpq6TCIa5Vpsckm2x27l8UrisFf+YV+S7SSI24G1awT2nFM1ORHQeIVsJS3nC5ZXELVY5JMPMMIPe5kCtC5vCwDGqnaBLss8tweHvBtLFdQkg/+YeD5Qdx4HYaRDHohcqVTCsXisBMvLdlcnxLYSoFDWGi51pgcib8d03D4NGZSsglS1dwfBagE/BmVK0NPvg==",
-	"version": "0.35.6"
+	"sig": "OPc6ObqexsTAUoWh5sG4rDoQSNDcv996rjSqmGCCuN8xSZegYkay1XRsjvLQ+MpN+7gqKZHdXcNlxGSM57S8xizSlkXPX0tXYFK3D7RcCOq5MyozmMPCOELgyIcCrayAU+lrLhkAnu6xP6AjtYhOrNGo7lSYcZQDc+thYJQq9BMnYSHmmNPc5BP+oqBloeRxSOFO+TXMkGHM4XQWXgel5Vku7yoDSSKDJgze4hynDC0UPmCAf8ZUVPKALv8JKL8CXMwqb1bnywwHK96nbMcccwcbWsRqvZTjwmcAWEeTaZMMy71iLtQVNATXuLBuo5JOdaFGffJyQcSJYIzX58qqxw==",
+	"version": "0.36.0"
 }
