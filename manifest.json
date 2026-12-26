@@ -1,28 +1,23 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 78,
+	"build": 79,
 	"files": {
 		"android": {
-			"file": "silim-78-android.bin",
-			"sha256": "5cca71dbc37d1ba6e22ee3d2d7884fb9fb5eb4862f81e98722f9ae67792ce1c0",
-			"size": 57205232
+			"file": "silim-79-android.bin",
+			"sha256": "09a64030efc523a7169a2630a7b032b932a3665ce05c7f3d796bdbfa85e54957",
+			"size": 57205216
 		},
 		"windows": {
-			"file": "silim-78-windows.bin",
-			"sha256": "407c504be07584ffb3266c2bea07fdc19b166beb40c41ab05d04c0b4ca32b22b",
-			"size": 57205232
+			"file": "silim-79-windows.bin",
+			"sha256": "60d5b46beab33725ba5936e4f1e7b8c501db6045b76399fe8397358f9d90b303",
+			"size": 57205216
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Lanterns are eyes (T147). Every guard carries one by night, and it shines where he looks. It ends at the walls. Stand behind him and he sees nothing.",
-		"Street lanterns can be put out: USE, and stand still for two seconds. It stays dark until a guard comes by. He will complain.",
-		"When the alarm is loud the windows light up, one after the other, and with them the street.",
-		"You leave tracks (T147). After drinking your feet are bloody for twelve steps: shoes as a person, a paw with claws as the beast. Think about where you walk home.",
-		"A wound bleeds too. A scratch does not count; nobody wants to hear about it.",
-		"At the water your feet get clean. At dawn the streets are swept."
+		"Guards hurt now. When one catches you, his spear does something. Until tonight he stabbed and stabbed, and nobody had told the spear."
 	],
-	"sig": "OPc6ObqexsTAUoWh5sG4rDoQSNDcv996rjSqmGCCuN8xSZegYkay1XRsjvLQ+MpN+7gqKZHdXcNlxGSM57S8xizSlkXPX0tXYFK3D7RcCOq5MyozmMPCOELgyIcCrayAU+lrLhkAnu6xP6AjtYhOrNGo7lSYcZQDc+thYJQq9BMnYSHmmNPc5BP+oqBloeRxSOFO+TXMkGHM4XQWXgel5Vku7yoDSSKDJgze4hynDC0UPmCAf8ZUVPKALv8JKL8CXMwqb1bnywwHK96nbMcccwcbWsRqvZTjwmcAWEeTaZMMy71iLtQVNATXuLBuo5JOdaFGffJyQcSJYIzX58qqxw==",
-	"version": "0.36.0"
+	"sig": "AsbtOacGc1MGqXsGSY/WgtZNERXHLcSAkr0I4k7brSMB1KCu67Ddfe3O2KfyoSR7imy326w09Ofh7DWN8Tqk3FE1xvq2lKTjxdXw0u5kv0I9ymZMYGmHVrmPbtoxr1pYtwHcdPw3MWwwC1xpKCxGmUQHRR/vZru+dvpEvIt20eb6ARdpzfS8MxYiKtg6spjRfDYrJamEO1aBoDNgCpCUDatdxNG2X7DWS83d3C3ruzO8OakdHHyEr0XeWex1cjv+VJso4LX32YGComKwxwh3wYQOTUiCxz7CSU7Rs4R+GCM5edx9nAetfeqQgZereiWnPTAb3JWci4ub+CmEr08h9g==",
+	"version": "0.36.1"
 }
