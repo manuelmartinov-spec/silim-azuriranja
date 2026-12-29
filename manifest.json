@@ -1,23 +1,25 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 79,
+	"build": 80,
 	"files": {
 		"android": {
-			"file": "silim-79-android.bin",
-			"sha256": "09a64030efc523a7169a2630a7b032b932a3665ce05c7f3d796bdbfa85e54957",
-			"size": 57205216
+			"file": "silim-80-android.bin",
+			"sha256": "2c9f7c1815fa5307d00c661c4fc49a8c74d7da9824abd6223227934b71d3ead1",
+			"size": 57210464
 		},
 		"windows": {
-			"file": "silim-79-windows.bin",
-			"sha256": "60d5b46beab33725ba5936e4f1e7b8c501db6045b76399fe8397358f9d90b303",
-			"size": 57205216
+			"file": "silim-80-windows.bin",
+			"sha256": "5c890fe0662bb3975db00d8507137d5e4f2f8c3afdd753d505ed1e6bc903547b",
+			"size": 57210464
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"Guards hurt now. When one catches you, his spear does something. Until tonight he stabbed and stabbed, and nobody had told the spear."
+		"You can sneak (T144). Push the stick only half way, there is a ring to show you. On a keyboard hold C or CTRL. A blow or a dash and it is over.",
+		"One eye at the edge of the screen says what they know of you. Shut is good. Red is not. It looks to where the trouble stands.",
+		"Names and signs stay over the heads they belong to while the view turns. Some had wandered off."
 	],
-	"sig": "AsbtOacGc1MGqXsGSY/WgtZNERXHLcSAkr0I4k7brSMB1KCu67Ddfe3O2KfyoSR7imy326w09Ofh7DWN8Tqk3FE1xvq2lKTjxdXw0u5kv0I9ymZMYGmHVrmPbtoxr1pYtwHcdPw3MWwwC1xpKCxGmUQHRR/vZru+dvpEvIt20eb6ARdpzfS8MxYiKtg6spjRfDYrJamEO1aBoDNgCpCUDatdxNG2X7DWS83d3C3ruzO8OakdHHyEr0XeWex1cjv+VJso4LX32YGComKwxwh3wYQOTUiCxz7CSU7Rs4R+GCM5edx9nAetfeqQgZereiWnPTAb3JWci4ub+CmEr08h9g==",
-	"version": "0.36.1"
+	"sig": "slUK0mG9rrM5o9IZMlED4khBkVQjsPIhN2PMMpsaXl1HB1mYR5G9takPDSHTmUghQmEZMsLKCqpsWvU7hya19yJmCn768MIuHoMNaoxGjGowBU4hff8PbeP2bM+S48KCWA4fdObK4A9ZJ+lQPiW6xeND4QVr/wsomDDRRafn1w/cHpb6ru2qDMAmmQnh6YuLZoRUbx6ZVUH3GRj2xz3k2vCkZOGhngsUMoMyTrjseqjJQwdLvg7xAPGWJIOXk7VgRMDI7CK9T5L9leNia9Mbdc/llVWdHMEu2+WqXVorBMmX70vxAQX6EbZnGX1JUB/GGy0ItYr6YoJ7ZG8W+KwD4g==",
+	"version": "0.37.0"
 }
