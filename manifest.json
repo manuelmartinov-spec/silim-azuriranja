@@ -1,25 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 80,
+	"build": 81,
 	"files": {
 		"android": {
-			"file": "silim-80-android.bin",
-			"sha256": "2c9f7c1815fa5307d00c661c4fc49a8c74d7da9824abd6223227934b71d3ead1",
-			"size": 57210464
+			"file": "silim-81-android.bin",
+			"sha256": "445538babf95bb6b7c3d859d251a840139bdc6cc2346faab7740e5912ca0e400",
+			"size": 58421712
 		},
 		"windows": {
-			"file": "silim-80-windows.bin",
-			"sha256": "5c890fe0662bb3975db00d8507137d5e4f2f8c3afdd753d505ed1e6bc903547b",
-			"size": 57210464
+			"file": "silim-81-windows.bin",
+			"sha256": "5ea93b8a4e3b7c4bebb173311acf6cd519ea29d0fb007614b43bff988c3ff44b",
+			"size": 58421712
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"You can sneak (T144). Push the stick only half way, there is a ring to show you. On a keyboard hold C or CTRL. A blow or a dash and it is over.",
-		"One eye at the edge of the screen says what they know of you. Shut is good. Red is not. It looks to where the trouble stands.",
-		"Names and signs stay over the heads they belong to while the view turns. Some had wandered off."
+		"You are wanted (T138). Boards stand on the square, by the alehouse, the church, the barracks and the gates. The better they know you, the better the drawing. It begins with a turnip.",
+		"The beast has sheets of its own. Until somebody sees you change.",
+		"When they know your face, nobody sells you bread, and at night they run for the guard. A hood helps.",
+		"Tear the sheets off at night: stand before a board, USE, two seconds. It is not a quiet thing to do.",
+		"You can hide (T616). USE at haystacks, carts, barrels, upturned boats and privies, all over Withymere. Three breaths, then you have to look out. If a guard saw you climb in, it was not a hiding place.",
+		"You can put somebody away. Hold USE at one who lies there and walk. In the hay nobody finds him before morning. In the brook he floats."
 	],
-	"sig": "slUK0mG9rrM5o9IZMlED4khBkVQjsPIhN2PMMpsaXl1HB1mYR5G9takPDSHTmUghQmEZMsLKCqpsWvU7hya19yJmCn768MIuHoMNaoxGjGowBU4hff8PbeP2bM+S48KCWA4fdObK4A9ZJ+lQPiW6xeND4QVr/wsomDDRRafn1w/cHpb6ru2qDMAmmQnh6YuLZoRUbx6ZVUH3GRj2xz3k2vCkZOGhngsUMoMyTrjseqjJQwdLvg7xAPGWJIOXk7VgRMDI7CK9T5L9leNia9Mbdc/llVWdHMEu2+WqXVorBMmX70vxAQX6EbZnGX1JUB/GGy0ItYr6YoJ7ZG8W+KwD4g==",
-	"version": "0.37.0"
+	"sig": "N51SAQEx5LJ0FDiPR3+FwM9Xc1VocaGiu86+K+G8i0uhpLl2/tQDNaNqLOGg8x980s3S9BZFl0/mQihUfYEbh5QVw8WMO0LYlTX5hTXgHZ6qfv0MPtbb4DA55zMS9BgGTuW8JSQBqVTQITwvjB6xrbSMIa6jt1DxYXWRFrqt+oEAUsDcOpOC42J80GsfY0yEaMUP1pEakXTupwNi0LLOV7cGnVwbSSAwFOWzOnidzbLn8ULvAW1wFRcyBbE8KgAn+YBdH+MF8U71yXW/jS+4S/Hu4PGzQJi7rBtaLhid2TiKV+MqVgfDZOt3YRX0I3V/Mf8pkOmn5ii4RaTyHmA4bw==",
+	"version": "0.38.0"
 }
