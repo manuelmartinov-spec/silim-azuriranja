@@ -1,28 +1,28 @@
 {
 	"apk_url": "https://github.com/manuelmartinov-spec/silim-azuriranja/raw/main/silim-test.apk",
-	"build": 81,
+	"build": 82,
 	"files": {
 		"android": {
-			"file": "silim-81-android.bin",
-			"sha256": "445538babf95bb6b7c3d859d251a840139bdc6cc2346faab7740e5912ca0e400",
-			"size": 58421712
+			"file": "silim-82-android.bin",
+			"sha256": "51e8a7a26240eef38383c461ab84d6fcd40a2351534fcfdd226104a2a979ca96",
+			"size": 58547200
 		},
 		"windows": {
-			"file": "silim-81-windows.bin",
-			"sha256": "5ea93b8a4e3b7c4bebb173311acf6cd519ea29d0fb007614b43bff988c3ff44b",
-			"size": 58421712
+			"file": "silim-82-windows.bin",
+			"sha256": "0e1639696cf35dd34a8e606285f372c39e32c0e41681e3ace7897bdf4b4e92fe",
+			"size": 58547200
 		}
 	},
 	"format": "silim-update-1",
 	"min_app_build": 6,
 	"notes": [
-		"You are wanted (T138). Boards stand on the square, by the alehouse, the church, the barracks and the gates. The better they know you, the better the drawing. It begins with a turnip.",
-		"The beast has sheets of its own. Until somebody sees you change.",
-		"When they know your face, nobody sells you bread, and at night they run for the guard. A hood helps.",
-		"Tear the sheets off at night: stand before a board, USE, two seconds. It is not a quiet thing to do.",
-		"You can hide (T616). USE at haystacks, carts, barrels, upturned boats and privies, all over Withymere. Three breaths, then you have to look out. If a guard saw you climb in, it was not a hiding place.",
-		"You can put somebody away. Hold USE at one who lies there and walk. In the hay nobody finds him before morning. In the brook he floats."
+		"One whole night (T152). At dusk one line says who is out alone tonight, and why. Old Piers is sleeping it off by the hay.",
+		"Not everybody goes to bed at once any more. A few are out late, and each night there are fewer.",
+		"The first night is kind: the first guard has his back to you. After that each night brings one new thing.",
+		"The bell rings before it gets light. Go home: Gran holds up a sheet with what you drank, what they know, and what a witness says. He is wrong in one point.",
+		"The red eye closes when nobody is after you. It used to stay open because somebody was hiding under a bed.",
+		"Guards catch you (T153). They sprint, thrust from two and a half metres, and hold on to you when you are close. Standing about costs life. Running does not, and neither does a step aside at the last moment."
 	],
-	"sig": "N51SAQEx5LJ0FDiPR3+FwM9Xc1VocaGiu86+K+G8i0uhpLl2/tQDNaNqLOGg8x980s3S9BZFl0/mQihUfYEbh5QVw8WMO0LYlTX5hTXgHZ6qfv0MPtbb4DA55zMS9BgGTuW8JSQBqVTQITwvjB6xrbSMIa6jt1DxYXWRFrqt+oEAUsDcOpOC42J80GsfY0yEaMUP1pEakXTupwNi0LLOV7cGnVwbSSAwFOWzOnidzbLn8ULvAW1wFRcyBbE8KgAn+YBdH+MF8U71yXW/jS+4S/Hu4PGzQJi7rBtaLhid2TiKV+MqVgfDZOt3YRX0I3V/Mf8pkOmn5ii4RaTyHmA4bw==",
-	"version": "0.38.0"
+	"sig": "JvGQg6VWXMlda5/DnbvCwqgu23NDgOgmiO6JHqSHJxzhUB9LBwhoMDiBByBGU+sXkAXRJmZkmmoHw7CrYzpCWo2dQbhW1E01IckNAnfQxWCPxQv4g7/FM3XISdou/U1bx1lf+kUCANvzLBGJJaI75JPOiDsXmL+6EK647H8afH4pRnlV8wF8uo4/kdP34FGtzhM3+oAxD90izZ9rcdMSVrLITOMhRyqmrNBFjB9AYbxsiAep067D5jTVrydv6w3uEBwtelE5lzpgpSBQ5Eovhu5RGt1Iwv1zZFahALNwtWjQuWsc97SFcfHiPka0//Prtm05y1S9jEPMKEV4jkIk7w==",
+	"version": "0.39.0"
 }
